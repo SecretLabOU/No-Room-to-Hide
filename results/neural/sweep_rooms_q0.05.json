@@ -1,0 +1,5917 @@
+{
+ "experiment": "D2 grid-step sweep (neural/SWEEP_PLAN.md)",
+ "post_hoc": true,
+ "smoke": false,
+ "sweep_plan_sha256": "cd98def9650f250fc3e6b266181d4de2491f28d2f622b07f99b40e206d708c7b",
+ "plan_sha256": "1204caec88051b4ce5081cc10eca55e9e2f5f5a25e3f638364360c12830e32b4",
+ "provenance": {
+  "argv": [
+   "data/arkitscenes",
+   "data/3dod_train_val_splits.csv",
+   "results/neural/sweep_rooms_q0.05.json",
+   "--steps",
+   "0.05",
+   "--check",
+   "--private-dir",
+   "neural/private"
+  ],
+  "started_utc": "2026-11-10T05:22:27+00:00",
+  "code_sha256": {
+   "neural/rooms_sweep.py": "b8e0072334e8d06ed7792001ebcbfd04f72b7fce27db5f0149c3877442175764",
+   "neural/rooms_attack.py": "e107b9bbbb323d4de191bc5a0fc5091d2900fe4f38f576c96753a94cb0880dd9",
+   "rooms/analysis.py": "cb85aeae2f5dea16476b40e0d2630a87fa99a9d64b83ee04671f82214b5a5cf6"
+  },
+  "finished_utc": "2026-11-10T05:38:47+00:00",
+  "predictions_sha256": "54d3e9c81a104e804eac08815c0d3e8d4d721e3d1549f610af8fee9369c5fbdd"
+ },
+ "software": {
+  "python": "3.14.4",
+  "torch": "2.15.0+cu132",
+  "numpy": "2.5.4"
+ },
+ "hardware": "NVIDIA GeForce RTX 4090",
+ "context": {
+  "q0.05": {
+   "per_seed": [
+    {
+     "accuracy": 0.8260009886307464,
+     "accuracy_ci": [
+      0.8050803525142561,
+      0.8457894861325499
+     ],
+     "macro_f1": 0.7585604245089743,
+     "macro_f1_ci": [
+      0.7363991624082632,
+      0.7781537730243143
+     ],
+     "per_class": {
+      "cabinet": {
+       "support": 772,
+       "n_predicted": 747,
+       "recall": 0.8290155440414507,
+       "recall_ci": [
+        0.7944810957465429,
+        0.8606778960660315
+       ],
+       "precision": 0.856760374832664,
+       "precision_ci": [
+        0.8287202447040014,
+        0.8836898818256184
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "refrigerator": {
+       "support": 28,
+       "n_predicted": 33,
+       "recall": 0.8571428571428571,
+       "recall_ci": [
+        0.7142857142857143,
+        0.9696969696969697
+       ],
+       "precision": 0.7272727272727273,
+       "precision_ci": [
+        0.5714285714285714,
+        0.875
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "shelf": {
+       "support": 62,
+       "n_predicted": 46,
+       "recall": 0.3225806451612903,
+       "recall_ci": [
+        0.21212121212121213,
+        0.44001694915254214
+       ],
+       "precision": 0.43478260869565216,
+       "precision_ci": [
+        0.2830188679245283,
+        0.6
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "stove": {
+       "support": 35,
+       "n_predicted": 35,
+       "recall": 1.0,
+       "recall_ci": [
+        1.0,
+        1.0
+       ],
+       "precision": 1.0,
+       "precision_ci": [
+        1.0,
+        1.0
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "bed": {
+       "support": 58,
+       "n_predicted": 59,
+       "recall": 0.9655172413793104,
+       "recall_ci": [
+        0.9107142857142857,
+        1.0
+       ],
+       "precision": 0.9491525423728814,
+       "precision_ci": [
+        0.864406779661017,
+        1.0
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "sink": {
+       "support": 107,
+       "n_predicted": 108,
+       "recall": 1.0,
+       "recall_ci": [
+        1.0,
+        1.0
+       ],
+       "precision": 0.9907407407407407,
+       "precision_ci": [
+        0.9696969696969697,
+        1.0
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "washer": {
+       "support": 38,
+       "n_predicted": 34,
+       "recall": 0.5526315789473685,
+       "recall_ci": [
+        0.3783783783783784,
+        0.717948717948718
+       ],
+       "precision": 0.6176470588235294,
+       "precision_ci": [
+        0.46153846153846156,
+        0.7741935483870968
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "toilet": {
+       "support": 38,
+       "n_predicted": 42,
+       "recall": 0.868421052631579,
+       "recall_ci": [
+        0.7575757575757576,
+        0.9687736742424239
+       ],
+       "precision": 0.7857142857142857,
+       "precision_ci": [
+        0.6666666666666666,
+        0.9
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "bathtub": {
+       "support": 33,
+       "n_predicted": 33,
+       "recall": 1.0,
+       "recall_ci": [
+        1.0,
+        1.0
+       ],
+       "precision": 1.0,
+       "precision_ci": [
+        1.0,
+        1.0
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "oven": {
+       "support": 57,
+       "n_predicted": 63,
+       "recall": 0.8596491228070176,
+       "recall_ci": [
+        0.7678571428571429,
+        0.9423076923076923
+       ],
+       "precision": 0.7777777777777778,
+       "precision_ci": [
+        0.6721311475409836,
+        0.8813559322033898
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "dishwasher": {
+       "support": 8,
+       "n_predicted": 3,
+       "recall": 0.0,
+       "recall_ci": [
+        0.0,
+        0.0
+       ],
+       "precision": 0.0,
+       "precision_ci": [
+        0.0,
+        0.0
+       ],
+       "boot_reps_with_support": 9998
+      },
+      "fireplace": {
+       "support": 19,
+       "n_predicted": 19,
+       "recall": 0.6842105263157895,
+       "recall_ci": [
+        0.44995689655172416,
+        0.8888888888888888
+       ],
+       "precision": 0.6842105263157895,
+       "precision_ci": [
+        0.46153846153846156,
+        0.8823529411764706
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "stool": {
+       "support": 64,
+       "n_predicted": 63,
+       "recall": 0.625,
+       "recall_ci": [
+        0.48484848484848486,
+        0.7666666666666667
+       ],
+       "precision": 0.6349206349206349,
+       "precision_ci": [
+        0.5079304029304029,
+        0.7580645161290323
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "chair": {
+       "support": 276,
+       "n_predicted": 311,
+       "recall": 0.9347826086956522,
+       "recall_ci": [
+        0.8986784140969163,
+        0.9657326206631673
+       ],
+       "precision": 0.8295819935691319,
+       "precision_ci": [
+        0.7746031746031746,
+        0.8821428571428571
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "table": {
+       "support": 207,
+       "n_predicted": 212,
+       "recall": 0.6908212560386473,
+       "recall_ci": [
+        0.6255501921454681,
+        0.7558773036227313
+       ],
+       "precision": 0.6745283018867925,
+       "precision_ci": [
+        0.613206576597562,
+        0.7376276127612761
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "tv_monitor": {
+       "support": 92,
+       "n_predicted": 91,
+       "recall": 0.967391304347826,
+       "recall_ci": [
+        0.9292929292929293,
+        1.0
+       ],
+       "precision": 0.978021978021978,
+       "precision_ci": [
+        0.9438202247191011,
+        1.0
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "sofa": {
+       "support": 129,
+       "n_predicted": 124,
+       "recall": 0.8527131782945736,
+       "recall_ci": [
+        0.7913043478260869,
+        0.9097744360902256
+       ],
+       "precision": 0.8870967741935484,
+       "precision_ci": [
+        0.8307692307692308,
+        0.9428571428571428
+       ],
+       "boot_reps_with_support": 10000
+      }
+     },
+     "room_level": {
+      "bedroom (bed)": {
+       "n_scenes": 183,
+       "n_true": 54,
+       "n_predicted": 54,
+       "n_true_positive": 52,
+       "prevalence": 0.29508196721311475,
+       "precision": 0.9629629629629629,
+       "precision_ci": [
+        0.9038461538461539,
+        1.0
+       ],
+       "recall": 0.9629629629629629,
+       "recall_ci": [
+        0.9056603773584906,
+        1.0
+       ]
+      },
+      "bathroom (toilet or bathtub)": {
+       "n_scenes": 183,
+       "n_true": 43,
+       "n_predicted": 45,
+       "n_true_positive": 42,
+       "prevalence": 0.23497267759562843,
+       "precision": 0.9333333333333333,
+       "precision_ci": [
+        0.8518518518518519,
+        1.0
+       ],
+       "recall": 0.9767441860465116,
+       "recall_ci": [
+        0.9230769230769231,
+        1.0
+       ]
+      }
+     },
+     "seed": 0,
+     "train_log": [
+      {
+       "epoch": 1,
+       "train_loss": 1.717908257574547,
+       "val_acc": 0.5828980460437222
+      },
+      {
+       "epoch": 2,
+       "train_loss": 1.0891124399628227,
+       "val_acc": 0.6962662023602244
+      },
+      {
+       "epoch": 3,
+       "train_loss": 0.9088203925786056,
+       "val_acc": 0.7318630295995356
+      },
+      {
+       "epoch": 4,
+       "train_loss": 0.8209103805812326,
+       "val_acc": 0.7537241245888954
+      },
+      {
+       "epoch": 5,
+       "train_loss": 0.7736809488356583,
+       "val_acc": 0.7662990907332172
+      },
+      {
+       "epoch": 6,
+       "train_loss": 0.734507414299672,
+       "val_acc": 0.7883536467401818
+      },
+      {
+       "epoch": 7,
+       "train_loss": 0.6948302308405478,
+       "val_acc": 0.779841361965564
+      },
+      {
+       "epoch": 8,
+       "train_loss": 0.6707247284453685,
+       "val_acc": 0.7970593925324048
+      },
+      {
+       "epoch": 9,
+       "train_loss": 0.6670420266042544,
+       "val_acc": 0.7929967111627008
+      },
+      {
+       "epoch": 10,
+       "train_loss": 0.6311971047731835,
+       "val_acc": 0.8046043722189978
+      },
+      {
+       "epoch": 11,
+       "train_loss": 0.6135006227831202,
+       "val_acc": 0.8127297349584058
+      },
+      {
+       "epoch": 12,
+       "train_loss": 0.5972736663236393,
+       "val_acc": 0.812342812923196
+      },
+      {
+       "epoch": 13,
+       "train_loss": 0.5839707281176499,
+       "val_acc": 0.8104082027471464
+      },
+      {
+       "epoch": 14,
+       "train_loss": 0.5730034741829699,
+       "val_acc": 0.8059585993422326
+      },
+      {
+       "epoch": 15,
+       "train_loss": 0.5581943782295767,
+       "val_acc": 0.8127297349584058
+      },
+      {
+       "epoch": 16,
+       "train_loss": 0.5415148390090372,
+       "val_acc": 0.8175662603985296
+      },
+      {
+       "epoch": 17,
+       "train_loss": 0.5360154352319522,
+       "val_acc": 0.81601857225769
+      },
+      {
+       "epoch": 18,
+       "train_loss": 0.5247093439102173,
+       "val_acc": 0.8146643451344554
+      },
+      {
+       "epoch": 19,
+       "train_loss": 0.5157025346136469,
+       "val_acc": 0.8156316502224802
+      },
+      {
+       "epoch": 20,
+       "train_loss": 0.505143286909644,
+       "val_acc": 0.8220158638034436
+      },
+      {
+       "epoch": 21,
+       "train_loss": 0.49846046130488236,
+       "val_acc": 0.8152447281872702
+      },
+      {
+       "epoch": 22,
+       "train_loss": 0.4859816490665195,
+       "val_acc": 0.8191139485393694
+      },
+      {
+       "epoch": 23,
+       "train_loss": 0.4900103711237119,
+       "val_acc": 0.8187270265041594
+      },
+      {
+       "epoch": 24,
+       "train_loss": 0.4796182855846375,
+       "val_acc": 0.8278196943315922
+      },
+      {
+       "epoch": 25,
+       "train_loss": 0.46821214153072027,
+       "val_acc": 0.8270458502611724
+      },
+      {
+       "epoch": 26,
+       "train_loss": 0.4642598915287829,
+       "val_acc": 0.8227897078738634
+      },
+      {
+       "epoch": 27,
+       "train_loss": 0.4537414148097902,
+       "val_acc": 0.8179531824337396
+      },
+      {
+       "epoch": 28,
+       "train_loss": 0.4413289821992709,
+       "val_acc": 0.8291739214548268
+      },
+      {
+       "epoch": 29,
+       "train_loss": 0.4427599193542961,
+       "val_acc": 0.8318823757012962
+      },
+      {
+       "epoch": 30,
+       "train_loss": 0.43468107858042077,
+       "val_acc": 0.8225962468562584
+      },
+      {
+       "epoch": 31,
+       "train_loss": 0.4303063754960308,
+       "val_acc": 0.8291739214548268
+      },
+      {
+       "epoch": 32,
+       "train_loss": 0.4219035628273731,
+       "val_acc": 0.8260785451731476
+      },
+      {
+       "epoch": 33,
+       "train_loss": 0.41671258633530983,
+       "val_acc": 0.8293673824724318
+      },
+      {
+       "epoch": 34,
+       "train_loss": 0.4083347717138726,
+       "val_acc": 0.8272393112787774
+      },
+      {
+       "epoch": 35,
+       "train_loss": 0.4023717350847139,
+       "val_acc": 0.828206616366802
+      },
+      {
+       "epoch": 36,
+       "train_loss": 0.40586706655701316,
+       "val_acc": 0.828206616366802
+      },
+      {
+       "epoch": 37,
+       "train_loss": 0.39177969297555487,
+       "val_acc": 0.8305281485780616
+      },
+      {
+       "epoch": 38,
+       "train_loss": 0.38921204537857235,
+       "val_acc": 0.828593538402012
+      },
+      {
+       "epoch": 39,
+       "train_loss": 0.383985602714884,
+       "val_acc": 0.8268523892435674
+      },
+      {
+       "epoch": 40,
+       "train_loss": 0.3841967397318112,
+       "val_acc": 0.8191139485393694
+      },
+      {
+       "epoch": 41,
+       "train_loss": 0.38232534865694723,
+       "val_acc": 0.8280131553491972
+      },
+      {
+       "epoch": 42,
+       "train_loss": 0.3770811842886482,
+       "val_acc": 0.8311085316308764
+      },
+      {
+       "epoch": 43,
+       "train_loss": 0.3755098313797177,
+       "val_acc": 0.828593538402012
+      },
+      {
+       "epoch": 44,
+       "train_loss": 0.3675163198174454,
+       "val_acc": 0.8272393112787774
+      },
+      {
+       "epoch": 45,
+       "train_loss": 0.3578999399200199,
+       "val_acc": 0.8374927452118398
+      },
+      {
+       "epoch": 46,
+       "train_loss": 0.35589695117605014,
+       "val_acc": 0.828593538402012
+      },
+      {
+       "epoch": 47,
+       "train_loss": 0.35434577127141276,
+       "val_acc": 0.8297543045076418
+      },
+      {
+       "epoch": 48,
+       "train_loss": 0.3553030152959148,
+       "val_acc": 0.8336235248597408
+      },
+      {
+       "epoch": 49,
+       "train_loss": 0.35066722216099266,
+       "val_acc": 0.8316889146836912
+      },
+      {
+       "epoch": 50,
+       "train_loss": 0.3462334172580186,
+       "val_acc": 0.828786999419617
+      },
+      {
+       "epoch": 51,
+       "train_loss": 0.3393460399522556,
+       "val_acc": 0.8314954536660862
+      },
+      {
+       "epoch": 52,
+       "train_loss": 0.33814825000256066,
+       "val_acc": 0.8280131553491972
+      },
+      {
+       "epoch": 53,
+       "train_loss": 0.3377933344972415,
+       "val_acc": 0.8320758367189012
+      },
+      {
+       "epoch": 54,
+       "train_loss": 0.32750653798185936,
+       "val_acc": 0.8297543045076418
+      },
+      {
+       "epoch": 55,
+       "train_loss": 0.3268502471953865,
+       "val_acc": 0.832462758754111
+      },
+      {
+       "epoch": 56,
+       "train_loss": 0.32260246305015144,
+       "val_acc": 0.8295608434900368
+      },
+      {
+       "epoch": 57,
+       "train_loss": 0.32113688638595145,
+       "val_acc": 0.8291739214548268
+      },
+      {
+       "epoch": 58,
+       "train_loss": 0.31969366932478477,
+       "val_acc": 0.832269297736506
+      },
+      {
+       "epoch": 59,
+       "train_loss": 0.3147602916702511,
+       "val_acc": 0.8303346875604566
+      },
+      {
+       "epoch": 60,
+       "train_loss": 0.31648821823709594,
+       "val_acc": 0.8314954536660862
+      },
+      {
+       "epoch": 61,
+       "train_loss": 0.3118994314604857,
+       "val_acc": 0.8272393112787774
+      },
+      {
+       "epoch": 62,
+       "train_loss": 0.31656470484151616,
+       "val_acc": 0.8338169858773458
+      },
+      {
+       "epoch": 63,
+       "train_loss": 0.3065692790615277,
+       "val_acc": 0.8307216095956664
+      },
+      {
+       "epoch": 64,
+       "train_loss": 0.308120979685483,
+       "val_acc": 0.8340104468949506
+      },
+      {
+       "epoch": 65,
+       "train_loss": 0.3125359973334891,
+       "val_acc": 0.8345908299477656
+      },
+      {
+       "epoch": 66,
+       "train_loss": 0.30868063221766256,
+       "val_acc": 0.8357515960533952
+      },
+      {
+       "epoch": 67,
+       "train_loss": 0.30093272194618315,
+       "val_acc": 0.8349777519829754
+      },
+      {
+       "epoch": 68,
+       "train_loss": 0.3007538821988218,
+       "val_acc": 0.8357515960533952
+      },
+      {
+       "epoch": 69,
+       "train_loss": 0.30706820654587486,
+       "val_acc": 0.836525440123815
+      },
+      {
+       "epoch": 70,
+       "train_loss": 0.30289004168172523,
+       "val_acc": 0.8355581350357902
+      },
+      {
+       "epoch": 71,
+       "train_loss": 0.29633506487204336,
+       "val_acc": 0.8355581350357902
+      },
+      {
+       "epoch": 72,
+       "train_loss": 0.29674690867972187,
+       "val_acc": 0.8357515960533952
+      },
+      {
+       "epoch": 73,
+       "train_loss": 0.2992945863740651,
+       "val_acc": 0.8353646740181854
+      },
+      {
+       "epoch": 74,
+       "train_loss": 0.29973371878383664,
+       "val_acc": 0.83633197910621
+      },
+      {
+       "epoch": 75,
+       "train_loss": 0.30062076132597887,
+       "val_acc": 0.8355581350357902
+      },
+      {
+       "epoch": 76,
+       "train_loss": 0.2983473673110872,
+       "val_acc": 0.8351712130005804
+      },
+      {
+       "epoch": 77,
+       "train_loss": 0.2994510700383524,
+       "val_acc": 0.8353646740181854
+      },
+      {
+       "epoch": 78,
+       "train_loss": 0.2941540666217879,
+       "val_acc": 0.8351712130005804
+      },
+      {
+       "epoch": 79,
+       "train_loss": 0.2931557241387255,
+       "val_acc": 0.8355581350357902
+      },
+      {
+       "epoch": 80,
+       "train_loss": 0.297161505212934,
+       "val_acc": 0.8353646740181854
+      }
+     ]
+    },
+    {
+     "accuracy": 0.8358872960949085,
+     "accuracy_ci": [
+      0.8168867856009274,
+      0.8539546975410662
+     ],
+     "macro_f1": 0.7923658165616376,
+     "macro_f1_ci": [
+      0.7687700354370678,
+      0.8148715419292129
+     ],
+     "per_class": {
+      "cabinet": {
+       "support": 772,
+       "n_predicted": 736,
+       "recall": 0.832901554404145,
+       "recall_ci": [
+        0.8027584625118633,
+        0.8614613725633544
+       ],
+       "precision": 0.873641304347826,
+       "precision_ci": [
+        0.8475781686208822,
+        0.8979598685111628
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "refrigerator": {
+       "support": 28,
+       "n_predicted": 26,
+       "recall": 0.8214285714285714,
+       "recall_ci": [
+        0.6785714285714286,
+        0.9583333333333334
+       ],
+       "precision": 0.8846153846153846,
+       "precision_ci": [
+        0.75,
+        1.0
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "shelf": {
+       "support": 62,
+       "n_predicted": 51,
+       "recall": 0.41935483870967744,
+       "recall_ci": [
+        0.3076923076923077,
+        0.5384615384615384
+       ],
+       "precision": 0.5098039215686274,
+       "precision_ci": [
+        0.3777672955974843,
+        0.65
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "stove": {
+       "support": 35,
+       "n_predicted": 35,
+       "recall": 1.0,
+       "recall_ci": [
+        1.0,
+        1.0
+       ],
+       "precision": 1.0,
+       "precision_ci": [
+        1.0,
+        1.0
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "bed": {
+       "support": 58,
+       "n_predicted": 57,
+       "recall": 0.9827586206896551,
+       "recall_ci": [
+        0.9423076923076923,
+        1.0
+       ],
+       "precision": 1.0,
+       "precision_ci": [
+        1.0,
+        1.0
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "sink": {
+       "support": 107,
+       "n_predicted": 109,
+       "recall": 1.0,
+       "recall_ci": [
+        1.0,
+        1.0
+       ],
+       "precision": 0.981651376146789,
+       "precision_ci": [
+        0.954015006385696,
+        1.0
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "washer": {
+       "support": 38,
+       "n_predicted": 35,
+       "recall": 0.6052631578947368,
+       "recall_ci": [
+        0.4444444444444444,
+        0.75
+       ],
+       "precision": 0.6571428571428571,
+       "precision_ci": [
+        0.5263157894736842,
+        0.7916666666666666
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "toilet": {
+       "support": 38,
+       "n_predicted": 41,
+       "recall": 0.8421052631578947,
+       "recall_ci": [
+        0.725,
+        0.9487179487179487
+       ],
+       "precision": 0.7804878048780488,
+       "precision_ci": [
+        0.6521739130434783,
+        0.9019727403156383
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "bathtub": {
+       "support": 33,
+       "n_predicted": 33,
+       "recall": 1.0,
+       "recall_ci": [
+        1.0,
+        1.0
+       ],
+       "precision": 1.0,
+       "precision_ci": [
+        1.0,
+        1.0
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "oven": {
+       "support": 57,
+       "n_predicted": 64,
+       "recall": 0.8771929824561403,
+       "recall_ci": [
+        0.7903225806451613,
+        0.9565217391304348
+       ],
+       "precision": 0.78125,
+       "precision_ci": [
+        0.6825396825396826,
+        0.8823529411764706
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "dishwasher": {
+       "support": 8,
+       "n_predicted": 5,
+       "recall": 0.125,
+       "recall_ci": [
+        0.0,
+        0.42857142857142855
+       ],
+       "precision": 0.2,
+       "precision_ci": [
+        0.0,
+        0.6666666666666666
+       ],
+       "boot_reps_with_support": 9998
+      },
+      "fireplace": {
+       "support": 19,
+       "n_predicted": 20,
+       "recall": 0.8421052631578947,
+       "recall_ci": [
+        0.6521195652173913,
+        1.0
+       ],
+       "precision": 0.8,
+       "precision_ci": [
+        0.6296296296296297,
+        0.9545454545454546
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "stool": {
+       "support": 64,
+       "n_predicted": 62,
+       "recall": 0.671875,
+       "recall_ci": [
+        0.5454545454545454,
+        0.7878787878787878
+       ],
+       "precision": 0.6935483870967742,
+       "precision_ci": [
+        0.5737704918032787,
+        0.8076923076923077
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "chair": {
+       "support": 276,
+       "n_predicted": 294,
+       "recall": 0.9130434782608695,
+       "recall_ci": [
+        0.8666666666666667,
+        0.9516144022064996
+       ],
+       "precision": 0.8571428571428571,
+       "precision_ci": [
+        0.8076923076923077,
+        0.9025160070839862
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "table": {
+       "support": 207,
+       "n_predicted": 237,
+       "recall": 0.7246376811594203,
+       "recall_ci": [
+        0.6591928251121076,
+        0.7884615384615384
+       ],
+       "precision": 0.6329113924050633,
+       "precision_ci": [
+        0.5742952277861446,
+        0.6919831223628692
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "tv_monitor": {
+       "support": 92,
+       "n_predicted": 91,
+       "recall": 0.967391304347826,
+       "recall_ci": [
+        0.9292035398230089,
+        1.0
+       ],
+       "precision": 0.978021978021978,
+       "precision_ci": [
+        0.9438202247191011,
+        1.0
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "sofa": {
+       "support": 129,
+       "n_predicted": 127,
+       "recall": 0.8604651162790697,
+       "recall_ci": [
+        0.7981651376146789,
+        0.916030534351145
+       ],
+       "precision": 0.8740157480314961,
+       "precision_ci": [
+        0.8166666666666667,
+        0.927007299270073
+       ],
+       "boot_reps_with_support": 10000
+      }
+     },
+     "room_level": {
+      "bedroom (bed)": {
+       "n_scenes": 183,
+       "n_true": 54,
+       "n_predicted": 53,
+       "n_true_positive": 53,
+       "prevalence": 0.29508196721311475,
+       "precision": 1.0,
+       "precision_ci": [
+        1.0,
+        1.0
+       ],
+       "recall": 0.9814814814814815,
+       "recall_ci": [
+        0.9384615384615385,
+        1.0
+       ]
+      },
+      "bathroom (toilet or bathtub)": {
+       "n_scenes": 183,
+       "n_true": 43,
+       "n_predicted": 45,
+       "n_true_positive": 41,
+       "prevalence": 0.23497267759562843,
+       "precision": 0.9111111111111111,
+       "precision_ci": [
+        0.8205128205128205,
+        0.9795918367346939
+       ],
+       "recall": 0.9534883720930233,
+       "recall_ci": [
+        0.8837209302325582,
+        1.0
+       ]
+      }
+     },
+     "seed": 1,
+     "train_log": [
+      {
+       "epoch": 1,
+       "train_loss": 1.7462194087937122,
+       "val_acc": 0.6034049139098472
+      },
+      {
+       "epoch": 2,
+       "train_loss": 1.0856409729935053,
+       "val_acc": 0.7036177210292126
+      },
+      {
+       "epoch": 3,
+       "train_loss": 0.9169364585651187,
+       "val_acc": 0.7281872702650416
+      },
+      {
+       "epoch": 4,
+       "train_loss": 0.8404061442285072,
+       "val_acc": 0.7504352872896112
+      },
+      {
+       "epoch": 5,
+       "train_loss": 0.7912096446893346,
+       "val_acc": 0.763203714451538
+      },
+      {
+       "epoch": 6,
+       "train_loss": 0.7468201691710105,
+       "val_acc": 0.779841361965564
+      },
+      {
+       "epoch": 7,
+       "train_loss": 0.7081626259435819,
+       "val_acc": 0.7871928806345522
+      },
+      {
+       "epoch": 8,
+       "train_loss": 0.682345040905194,
+       "val_acc": 0.792029406074676
+      },
+      {
+       "epoch": 9,
+       "train_loss": 0.6546720888201646,
+       "val_acc": 0.800348229831689
+      },
+      {
+       "epoch": 10,
+       "train_loss": 0.6351874238393438,
+       "val_acc": 0.8026697620429484
+      },
+      {
+       "epoch": 11,
+       "train_loss": 0.6261111941393904,
+       "val_acc": 0.8036370671309732
+      },
+      {
+       "epoch": 12,
+       "train_loss": 0.5972473682381036,
+       "val_acc": 0.8086670535887018
+      },
+      {
+       "epoch": 13,
+       "train_loss": 0.5868677426510909,
+       "val_acc": 0.8067324434126524
+      },
+      {
+       "epoch": 14,
+       "train_loss": 0.5703122015074482,
+       "val_acc": 0.804023989166183
+      },
+      {
+       "epoch": 15,
+       "train_loss": 0.5608221078951527,
+       "val_acc": 0.811955890887986
+      },
+      {
+       "epoch": 16,
+       "train_loss": 0.5543762893657985,
+       "val_acc": 0.8150512671696654
+      },
+      {
+       "epoch": 17,
+       "train_loss": 0.5479669169647488,
+       "val_acc": 0.8140839620816406
+      },
+      {
+       "epoch": 18,
+       "train_loss": 0.5315271655874928,
+       "val_acc": 0.8131166569936158
+      },
+      {
+       "epoch": 19,
+       "train_loss": 0.5247324493926341,
+       "val_acc": 0.8195008705745792
+      },
+      {
+       "epoch": 20,
+       "train_loss": 0.5131197379330011,
+       "val_acc": 0.8185335654865544
+      },
+      {
+       "epoch": 21,
+       "train_loss": 0.5118397584580999,
+       "val_acc": 0.811955890887986
+      },
+      {
+       "epoch": 22,
+       "train_loss": 0.48972657199685027,
+       "val_acc": 0.8187270265041594
+      },
+      {
+       "epoch": 23,
+       "train_loss": 0.48316601176900187,
+       "val_acc": 0.8152447281872702
+      },
+      {
+       "epoch": 24,
+       "train_loss": 0.4876437999132111,
+       "val_acc": 0.8249177790675178
+      },
+      {
+       "epoch": 25,
+       "train_loss": 0.47002536199224276,
+       "val_acc": 0.8313019926484814
+      },
+      {
+       "epoch": 26,
+       "train_loss": 0.46579265007822535,
+       "val_acc": 0.8218224027858386
+      },
+      {
+       "epoch": 27,
+       "train_loss": 0.463976481533426,
+       "val_acc": 0.8264654672083576
+      },
+      {
+       "epoch": 28,
+       "train_loss": 0.45781433746570677,
+       "val_acc": 0.8311085316308764
+      },
+      {
+       "epoch": 29,
+       "train_loss": 0.4539541646720856,
+       "val_acc": 0.8309150706132714
+      },
+      {
+       "epoch": 30,
+       "train_loss": 0.446001065293635,
+       "val_acc": 0.8301412265428516
+      },
+      {
+       "epoch": 31,
+       "train_loss": 0.4364677041065036,
+       "val_acc": 0.8268523892435674
+      },
+      {
+       "epoch": 32,
+       "train_loss": 0.4335013252543652,
+       "val_acc": 0.832269297736506
+      },
+      {
+       "epoch": 33,
+       "train_loss": 0.4217672291703112,
+       "val_acc": 0.8303346875604566
+      },
+      {
+       "epoch": 34,
+       "train_loss": 0.4200665619898969,
+       "val_acc": 0.8229831688914684
+      },
+      {
+       "epoch": 35,
+       "train_loss": 0.4098118888580893,
+       "val_acc": 0.8289804604372218
+      },
+      {
+       "epoch": 36,
+       "train_loss": 0.4089866763963474,
+       "val_acc": 0.8349777519829754
+      },
+      {
+       "epoch": 37,
+       "train_loss": 0.4115420931906212,
+       "val_acc": 0.8334300638421358
+      },
+      {
+       "epoch": 38,
+       "train_loss": 0.4020172682568783,
+       "val_acc": 0.8293673824724318
+      },
+      {
+       "epoch": 39,
+       "train_loss": 0.39866146539139935,
+       "val_acc": 0.8307216095956664
+      },
+      {
+       "epoch": 40,
+       "train_loss": 0.39055907233493536,
+       "val_acc": 0.8342039079125556
+      },
+      {
+       "epoch": 41,
+       "train_loss": 0.3817200982195186,
+       "val_acc": 0.8349777519829754
+      },
+      {
+       "epoch": 42,
+       "train_loss": 0.38172665285313223,
+       "val_acc": 0.8345908299477656
+      },
+      {
+       "epoch": 43,
+       "train_loss": 0.3740141689777374,
+       "val_acc": 0.8320758367189012
+      },
+      {
+       "epoch": 44,
+       "train_loss": 0.372575049794565,
+       "val_acc": 0.832462758754111
+      },
+      {
+       "epoch": 45,
+       "train_loss": 0.3667843293721282,
+       "val_acc": 0.8347842909653704
+      },
+      {
+       "epoch": 46,
+       "train_loss": 0.3695652366388501,
+       "val_acc": 0.8309150706132714
+      },
+      {
+       "epoch": 47,
+       "train_loss": 0.3648701155279565,
+       "val_acc": 0.8320758367189012
+      },
+      {
+       "epoch": 48,
+       "train_loss": 0.357142851812633,
+       "val_acc": 0.833043141806926
+      },
+      {
+       "epoch": 49,
+       "train_loss": 0.3597311616882565,
+       "val_acc": 0.8355581350357902
+      },
+      {
+       "epoch": 50,
+       "train_loss": 0.34919986668534164,
+       "val_acc": 0.8318823757012962
+      },
+      {
+       "epoch": 51,
+       "train_loss": 0.3466641630713395,
+       "val_acc": 0.8353646740181854
+      },
+      {
+       "epoch": 52,
+       "train_loss": 0.3482103385324553,
+       "val_acc": 0.8355581350357902
+      },
+      {
+       "epoch": 53,
+       "train_loss": 0.34058445293133655,
+       "val_acc": 0.8355581350357902
+      },
+      {
+       "epoch": 54,
+       "train_loss": 0.3415288710453379,
+       "val_acc": 0.832269297736506
+      },
+      {
+       "epoch": 55,
+       "train_loss": 0.3411975568673742,
+       "val_acc": 0.8361385180886052
+      },
+      {
+       "epoch": 56,
+       "train_loss": 0.3402991196301978,
+       "val_acc": 0.8342039079125556
+      },
+      {
+       "epoch": 57,
+       "train_loss": 0.33182890302552953,
+       "val_acc": 0.832269297736506
+      },
+      {
+       "epoch": 58,
+       "train_loss": 0.32694731277274336,
+       "val_acc": 0.8293673824724318
+      },
+      {
+       "epoch": 59,
+       "train_loss": 0.3219930208104802,
+       "val_acc": 0.8338169858773458
+      },
+      {
+       "epoch": 60,
+       "train_loss": 0.32605435458693915,
+       "val_acc": 0.8307216095956664
+      },
+      {
+       "epoch": 61,
+       "train_loss": 0.3259739121348839,
+       "val_acc": 0.8361385180886052
+      },
+      {
+       "epoch": 62,
+       "train_loss": 0.3211123621839238,
+       "val_acc": 0.8313019926484814
+      },
+      {
+       "epoch": 63,
+       "train_loss": 0.32060925885448305,
+       "val_acc": 0.8301412265428516
+      },
+      {
+       "epoch": 64,
+       "train_loss": 0.322061544328224,
+       "val_acc": 0.8318823757012962
+      },
+      {
+       "epoch": 65,
+       "train_loss": 0.32492198472417244,
+       "val_acc": 0.832849680789321
+      },
+      {
+       "epoch": 66,
+       "train_loss": 0.31564440595822074,
+       "val_acc": 0.8316889146836912
+      },
+      {
+       "epoch": 67,
+       "train_loss": 0.31386302775285374,
+       "val_acc": 0.832462758754111
+      },
+      {
+       "epoch": 68,
+       "train_loss": 0.311093201552789,
+       "val_acc": 0.8357515960533952
+      },
+      {
+       "epoch": 69,
+       "train_loss": 0.31163016137645,
+       "val_acc": 0.8345908299477656
+      },
+      {
+       "epoch": 70,
+       "train_loss": 0.3140380904665144,
+       "val_acc": 0.832849680789321
+      },
+      {
+       "epoch": 71,
+       "train_loss": 0.3122276383356785,
+       "val_acc": 0.832462758754111
+      },
+      {
+       "epoch": 72,
+       "train_loss": 0.3096611094991053,
+       "val_acc": 0.8343973689301606
+      },
+      {
+       "epoch": 73,
+       "train_loss": 0.30890634491687685,
+       "val_acc": 0.8338169858773458
+      },
+      {
+       "epoch": 74,
+       "train_loss": 0.3076483968674667,
+       "val_acc": 0.8342039079125556
+      },
+      {
+       "epoch": 75,
+       "train_loss": 0.3100183687106831,
+       "val_acc": 0.832849680789321
+      },
+      {
+       "epoch": 76,
+       "train_loss": 0.30701312023823657,
+       "val_acc": 0.8334300638421358
+      },
+      {
+       "epoch": 77,
+       "train_loss": 0.3076288072377678,
+       "val_acc": 0.8332366028245308
+      },
+      {
+       "epoch": 78,
+       "train_loss": 0.3137116879224777,
+       "val_acc": 0.8338169858773458
+      },
+      {
+       "epoch": 79,
+       "train_loss": 0.3058915162884344,
+       "val_acc": 0.8336235248597408
+      },
+      {
+       "epoch": 80,
+       "train_loss": 0.3088120683206348,
+       "val_acc": 0.8336235248597408
+      }
+     ]
+    },
+    {
+     "accuracy": 0.8329214038556599,
+     "accuracy_ci": [
+      0.811442139455627,
+      0.8530336028340924
+     ],
+     "macro_f1": 0.7844463566911779,
+     "macro_f1_ci": [
+      0.7566508002121153,
+      0.8086095767632928
+     ],
+     "per_class": {
+      "cabinet": {
+       "support": 772,
+       "n_predicted": 755,
+       "recall": 0.8406735751295337,
+       "recall_ci": [
+        0.8073264459702859,
+        0.8721526125440182
+       ],
+       "precision": 0.8596026490066225,
+       "precision_ci": [
+        0.8301610541727672,
+        0.8863636363636364
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "refrigerator": {
+       "support": 28,
+       "n_predicted": 35,
+       "recall": 0.8928571428571429,
+       "recall_ci": [
+        0.7749798387096775,
+        1.0
+       ],
+       "precision": 0.7142857142857143,
+       "precision_ci": [
+        0.5681818181818182,
+        0.8536585365853658
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "shelf": {
+       "support": 62,
+       "n_predicted": 42,
+       "recall": 0.3870967741935484,
+       "recall_ci": [
+        0.2711864406779661,
+        0.5084745762711864
+       ],
+       "precision": 0.5714285714285714,
+       "precision_ci": [
+        0.41025641025641024,
+        0.7428571428571429
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "stove": {
+       "support": 35,
+       "n_predicted": 35,
+       "recall": 1.0,
+       "recall_ci": [
+        1.0,
+        1.0
+       ],
+       "precision": 1.0,
+       "precision_ci": [
+        1.0,
+        1.0
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "bed": {
+       "support": 58,
+       "n_predicted": 56,
+       "recall": 0.9310344827586207,
+       "recall_ci": [
+        0.8421052631578947,
+        1.0
+       ],
+       "precision": 0.9642857142857143,
+       "precision_ci": [
+        0.90625,
+        1.0
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "sink": {
+       "support": 107,
+       "n_predicted": 109,
+       "recall": 1.0,
+       "recall_ci": [
+        1.0,
+        1.0
+       ],
+       "precision": 0.981651376146789,
+       "precision_ci": [
+        0.9528301886792453,
+        1.0
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "washer": {
+       "support": 38,
+       "n_predicted": 32,
+       "recall": 0.47368421052631576,
+       "recall_ci": [
+        0.2972972972972973,
+        0.6538461538461539
+       ],
+       "precision": 0.5625,
+       "precision_ci": [
+        0.425,
+        0.7083333333333334
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "toilet": {
+       "support": 38,
+       "n_predicted": 42,
+       "recall": 0.8421052631578947,
+       "recall_ci": [
+        0.7222222222222222,
+        0.9459459459459459
+       ],
+       "precision": 0.7619047619047619,
+       "precision_ci": [
+        0.6341463414634146,
+        0.8823529411764706
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "bathtub": {
+       "support": 33,
+       "n_predicted": 33,
+       "recall": 1.0,
+       "recall_ci": [
+        1.0,
+        1.0
+       ],
+       "precision": 1.0,
+       "precision_ci": [
+        1.0,
+        1.0
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "oven": {
+       "support": 57,
+       "n_predicted": 58,
+       "recall": 0.8771929824561403,
+       "recall_ci": [
+        0.7903225806451613,
+        0.9565217391304348
+       ],
+       "precision": 0.8620689655172413,
+       "precision_ci": [
+        0.78125,
+        0.9411764705882353
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "dishwasher": {
+       "support": 8,
+       "n_predicted": 9,
+       "recall": 0.25,
+       "recall_ci": [
+        0.0,
+        0.6
+       ],
+       "precision": 0.2222222222222222,
+       "precision_ci": [
+        0.0,
+        0.5
+       ],
+       "boot_reps_with_support": 9998
+      },
+      "fireplace": {
+       "support": 19,
+       "n_predicted": 21,
+       "recall": 0.8421052631578947,
+       "recall_ci": [
+        0.6521195652173913,
+        1.0
+       ],
+       "precision": 0.7619047619047619,
+       "precision_ci": [
+        0.5714285714285714,
+        0.9375
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "stool": {
+       "support": 64,
+       "n_predicted": 56,
+       "recall": 0.625,
+       "recall_ci": [
+        0.47885793018983464,
+        0.7727272727272727
+       ],
+       "precision": 0.7142857142857143,
+       "precision_ci": [
+        0.5925925925925926,
+        0.8253968253968254
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "chair": {
+       "support": 276,
+       "n_predicted": 295,
+       "recall": 0.9021739130434783,
+       "recall_ci": [
+        0.8566961444410947,
+        0.9400035211267604
+       ],
+       "precision": 0.8440677966101695,
+       "precision_ci": [
+        0.7905138339920948,
+        0.8932047472618595
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "table": {
+       "support": 207,
+       "n_predicted": 222,
+       "recall": 0.714975845410628,
+       "recall_ci": [
+        0.6534620462046205,
+        0.7757094528816197
+       ],
+       "precision": 0.6666666666666666,
+       "precision_ci": [
+        0.6020395471621485,
+        0.7339460839698106
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "tv_monitor": {
+       "support": 92,
+       "n_predicted": 92,
+       "recall": 0.967391304347826,
+       "recall_ci": [
+        0.9292929292929293,
+        1.0
+       ],
+       "precision": 0.967391304347826,
+       "precision_ci": [
+        0.9263157894736842,
+        1.0
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "sofa": {
+       "support": 129,
+       "n_predicted": 131,
+       "recall": 0.8837209302325582,
+       "recall_ci": [
+        0.8306417441224714,
+        0.932339864083285
+       ],
+       "precision": 0.8702290076335878,
+       "precision_ci": [
+        0.8046875,
+        0.9327746770349931
+       ],
+       "boot_reps_with_support": 10000
+      }
+     },
+     "room_level": {
+      "bedroom (bed)": {
+       "n_scenes": 183,
+       "n_true": 54,
+       "n_predicted": 53,
+       "n_true_positive": 51,
+       "prevalence": 0.29508196721311475,
+       "precision": 0.9622641509433962,
+       "precision_ci": [
+        0.9016393442622951,
+        1.0
+       ],
+       "recall": 0.9444444444444444,
+       "recall_ci": [
+        0.875,
+        1.0
+       ]
+      },
+      "bathroom (toilet or bathtub)": {
+       "n_scenes": 183,
+       "n_true": 43,
+       "n_predicted": 46,
+       "n_true_positive": 42,
+       "prevalence": 0.23497267759562843,
+       "precision": 0.9130434782608695,
+       "precision_ci": [
+        0.825,
+        0.9800098039215684
+       ],
+       "recall": 0.9767441860465116,
+       "recall_ci": [
+        0.9230769230769231,
+        1.0
+       ]
+      }
+     },
+     "seed": 2,
+     "train_log": [
+      {
+       "epoch": 1,
+       "train_loss": 1.775578839572396,
+       "val_acc": 0.6136583478429096
+      },
+      {
+       "epoch": 2,
+       "train_loss": 1.0870693677992334,
+       "val_acc": 0.701683110853163
+      },
+      {
+       "epoch": 3,
+       "train_loss": 0.9059780366777435,
+       "val_acc": 0.7450183787966724
+      },
+      {
+       "epoch": 4,
+       "train_loss": 0.8153725566826467,
+       "val_acc": 0.7697813890501064
+      },
+      {
+       "epoch": 5,
+       "train_loss": 0.7511379915898241,
+       "val_acc": 0.7860321145289224
+      },
+      {
+       "epoch": 6,
+       "train_loss": 0.7246202267999724,
+       "val_acc": 0.7808086670535888
+      },
+      {
+       "epoch": 7,
+       "train_loss": 0.6837821586394873,
+       "val_acc": 0.8022828400077384
+      },
+      {
+       "epoch": 8,
+       "train_loss": 0.6589955208808418,
+       "val_acc": 0.8024763010253434
+      },
+      {
+       "epoch": 9,
+       "train_loss": 0.6404771349561496,
+       "val_acc": 0.807893209518282
+      },
+      {
+       "epoch": 10,
+       "train_loss": 0.6259778827194153,
+       "val_acc": 0.8115689688527762
+      },
+      {
+       "epoch": 11,
+       "train_loss": 0.5990321875557186,
+       "val_acc": 0.8065389823950474
+      },
+      {
+       "epoch": 12,
+       "train_loss": 0.6089289354996419,
+       "val_acc": 0.8183401044689496
+      },
+      {
+       "epoch": 13,
+       "train_loss": 0.5811942973005491,
+       "val_acc": 0.8191139485393694
+      },
+      {
+       "epoch": 14,
+       "train_loss": 0.5725523456344455,
+       "val_acc": 0.8131166569936158
+      },
+      {
+       "epoch": 15,
+       "train_loss": 0.5570523429104662,
+       "val_acc": 0.8253047011027278
+      },
+      {
+       "epoch": 16,
+       "train_loss": 0.5509212591986018,
+       "val_acc": 0.8235635519442832
+      },
+      {
+       "epoch": 17,
+       "train_loss": 0.5341928458119941,
+       "val_acc": 0.8260785451731476
+      },
+      {
+       "epoch": 18,
+       "train_loss": 0.519266888147264,
+       "val_acc": 0.8254981621203328
+      },
+      {
+       "epoch": 19,
+       "train_loss": 0.5159477692420088,
+       "val_acc": 0.8251112400851228
+      },
+      {
+       "epoch": 20,
+       "train_loss": 0.5119015278778677,
+       "val_acc": 0.8303346875604566
+      },
+      {
+       "epoch": 21,
+       "train_loss": 0.4962527399926674,
+       "val_acc": 0.8295608434900368
+      },
+      {
+       "epoch": 22,
+       "train_loss": 0.4974352665773527,
+       "val_acc": 0.8342039079125556
+      },
+      {
+       "epoch": 23,
+       "train_loss": 0.4881129555814848,
+       "val_acc": 0.8342039079125556
+      },
+      {
+       "epoch": 24,
+       "train_loss": 0.47411314685513656,
+       "val_acc": 0.8338169858773458
+      },
+      {
+       "epoch": 25,
+       "train_loss": 0.47222671429003316,
+       "val_acc": 0.8400077384407042
+      },
+      {
+       "epoch": 26,
+       "train_loss": 0.47065350647986404,
+       "val_acc": 0.8347842909653704
+      },
+      {
+       "epoch": 27,
+       "train_loss": 0.46156386643882813,
+       "val_acc": 0.832462758754111
+      },
+      {
+       "epoch": 28,
+       "train_loss": 0.44524719701038573,
+       "val_acc": 0.8307216095956664
+      },
+      {
+       "epoch": 29,
+       "train_loss": 0.44292960134078196,
+       "val_acc": 0.8355581350357902
+      },
+      {
+       "epoch": 30,
+       "train_loss": 0.43648397640919123,
+       "val_acc": 0.8340104468949506
+      },
+      {
+       "epoch": 31,
+       "train_loss": 0.4331285391501554,
+       "val_acc": 0.8417488875991488
+      },
+      {
+       "epoch": 32,
+       "train_loss": 0.42779140233054874,
+       "val_acc": 0.8376862062294448
+      },
+      {
+       "epoch": 33,
+       "train_loss": 0.4189135730266571,
+       "val_acc": 0.83671890114142
+      },
+      {
+       "epoch": 34,
+       "train_loss": 0.41699238532171473,
+       "val_acc": 0.8342039079125556
+      },
+      {
+       "epoch": 35,
+       "train_loss": 0.40551086192525276,
+       "val_acc": 0.8291739214548268
+      },
+      {
+       "epoch": 36,
+       "train_loss": 0.4040297980852953,
+       "val_acc": 0.8303346875604566
+      },
+      {
+       "epoch": 37,
+       "train_loss": 0.3981815693885323,
+       "val_acc": 0.8340104468949506
+      },
+      {
+       "epoch": 38,
+       "train_loss": 0.3918042173535805,
+       "val_acc": 0.8338169858773458
+      },
+      {
+       "epoch": 39,
+       "train_loss": 0.3918081491481601,
+       "val_acc": 0.8386535113174696
+      },
+      {
+       "epoch": 40,
+       "train_loss": 0.38439018191315055,
+       "val_acc": 0.8374927452118398
+      },
+      {
+       "epoch": 41,
+       "train_loss": 0.37835631807019393,
+       "val_acc": 0.8394273553878894
+      },
+      {
+       "epoch": 42,
+       "train_loss": 0.37739788969670696,
+       "val_acc": 0.8392338943702844
+      },
+      {
+       "epoch": 43,
+       "train_loss": 0.3737310198113674,
+       "val_acc": 0.8376862062294448
+      },
+      {
+       "epoch": 44,
+       "train_loss": 0.3596710151164081,
+       "val_acc": 0.83671890114142
+      },
+      {
+       "epoch": 45,
+       "train_loss": 0.36203860567779994,
+       "val_acc": 0.840781582511124
+      },
+      {
+       "epoch": 46,
+       "train_loss": 0.36019579233147025,
+       "val_acc": 0.8434900367575934
+      },
+      {
+       "epoch": 47,
+       "train_loss": 0.3533442167081232,
+       "val_acc": 0.8429096537047784
+      },
+      {
+       "epoch": 48,
+       "train_loss": 0.35287831653290846,
+       "val_acc": 0.840588121493519
+      },
+      {
+       "epoch": 49,
+       "train_loss": 0.34589484498256773,
+       "val_acc": 0.8338169858773458
+      },
+      {
+       "epoch": 50,
+       "train_loss": 0.34590153953456504,
+       "val_acc": 0.8376862062294448
+      },
+      {
+       "epoch": 51,
+       "train_loss": 0.3407051329772303,
+       "val_acc": 0.8403946604759142
+      },
+      {
+       "epoch": 52,
+       "train_loss": 0.3375594627669477,
+       "val_acc": 0.8417488875991488
+      },
+      {
+       "epoch": 53,
+       "train_loss": 0.33291167865587973,
+       "val_acc": 0.8403946604759142
+      },
+      {
+       "epoch": 54,
+       "train_loss": 0.33467808964214923,
+       "val_acc": 0.8458115689688528
+      },
+      {
+       "epoch": 55,
+       "train_loss": 0.32600542844280483,
+       "val_acc": 0.8423292706519636
+      },
+      {
+       "epoch": 56,
+       "train_loss": 0.32786908428969347,
+       "val_acc": 0.840975043528729
+      },
+      {
+       "epoch": 57,
+       "train_loss": 0.32679704007670635,
+       "val_acc": 0.8390404333526794
+      },
+      {
+       "epoch": 58,
+       "train_loss": 0.3224923827751415,
+       "val_acc": 0.836525440123815
+      },
+      {
+       "epoch": 59,
+       "train_loss": 0.31627724208231045,
+       "val_acc": 0.8394273553878894
+      },
+      {
+       "epoch": 60,
+       "train_loss": 0.31632609489395863,
+       "val_acc": 0.8402011994583092
+      },
+      {
+       "epoch": 61,
+       "train_loss": 0.3141728015396539,
+       "val_acc": 0.8392338943702844
+      },
+      {
+       "epoch": 62,
+       "train_loss": 0.3121606808478438,
+       "val_acc": 0.8380731282646546
+      },
+      {
+       "epoch": 63,
+       "train_loss": 0.3098318085191757,
+       "val_acc": 0.8419423486167538
+      },
+      {
+       "epoch": 64,
+       "train_loss": 0.3033399226393287,
+       "val_acc": 0.8380731282646546
+      },
+      {
+       "epoch": 65,
+       "train_loss": 0.3041944879833169,
+       "val_acc": 0.8388469723350744
+      },
+      {
+       "epoch": 66,
+       "train_loss": 0.30512643247608123,
+       "val_acc": 0.840781582511124
+      },
+      {
+       "epoch": 67,
+       "train_loss": 0.3019149423114897,
+       "val_acc": 0.8415554265815438
+      },
+      {
+       "epoch": 68,
+       "train_loss": 0.300021103634609,
+       "val_acc": 0.8392338943702844
+      },
+      {
+       "epoch": 69,
+       "train_loss": 0.2964404012685216,
+       "val_acc": 0.8419423486167538
+      },
+      {
+       "epoch": 70,
+       "train_loss": 0.29758849933626147,
+       "val_acc": 0.8392338943702844
+      },
+      {
+       "epoch": 71,
+       "train_loss": 0.30440954406430404,
+       "val_acc": 0.840781582511124
+      },
+      {
+       "epoch": 72,
+       "train_loss": 0.29451344625687037,
+       "val_acc": 0.8396208164054942
+      },
+      {
+       "epoch": 73,
+       "train_loss": 0.29575839005117344,
+       "val_acc": 0.8394273553878894
+      },
+      {
+       "epoch": 74,
+       "train_loss": 0.29916969633947205,
+       "val_acc": 0.8396208164054942
+      },
+      {
+       "epoch": 75,
+       "train_loss": 0.30077837536654134,
+       "val_acc": 0.840588121493519
+      },
+      {
+       "epoch": 76,
+       "train_loss": 0.2937631177620625,
+       "val_acc": 0.8392338943702844
+      },
+      {
+       "epoch": 77,
+       "train_loss": 0.29811467605782305,
+       "val_acc": 0.8396208164054942
+      },
+      {
+       "epoch": 78,
+       "train_loss": 0.2973244537518719,
+       "val_acc": 0.8396208164054942
+      },
+      {
+       "epoch": 79,
+       "train_loss": 0.2960410639057009,
+       "val_acc": 0.8398142774230992
+      },
+      {
+       "epoch": 80,
+       "train_loss": 0.2995920336152625,
+       "val_acc": 0.8400077384407042
+      }
+     ]
+    }
+   ],
+   "accuracy": 0.8260009886307464,
+   "accuracy_ci": [
+    0.8050803525142561,
+    0.8457894861325499
+   ],
+   "macro_f1": 0.7585604245089743,
+   "macro_f1_ci": [
+    0.7363991624082632,
+    0.7781537730243143
+   ],
+   "per_class": {
+    "cabinet": {
+     "support": 772,
+     "n_predicted": 747,
+     "recall": 0.8290155440414507,
+     "recall_ci": [
+      0.7944810957465429,
+      0.8606778960660315
+     ],
+     "precision": 0.856760374832664,
+     "precision_ci": [
+      0.8287202447040014,
+      0.8836898818256184
+     ],
+     "boot_reps_with_support": 10000
+    },
+    "refrigerator": {
+     "support": 28,
+     "n_predicted": 33,
+     "recall": 0.8571428571428571,
+     "recall_ci": [
+      0.7142857142857143,
+      0.9696969696969697
+     ],
+     "precision": 0.7272727272727273,
+     "precision_ci": [
+      0.5714285714285714,
+      0.875
+     ],
+     "boot_reps_with_support": 10000
+    },
+    "shelf": {
+     "support": 62,
+     "n_predicted": 46,
+     "recall": 0.3225806451612903,
+     "recall_ci": [
+      0.21212121212121213,
+      0.44001694915254214
+     ],
+     "precision": 0.43478260869565216,
+     "precision_ci": [
+      0.2830188679245283,
+      0.6
+     ],
+     "boot_reps_with_support": 10000
+    },
+    "stove": {
+     "support": 35,
+     "n_predicted": 35,
+     "recall": 1.0,
+     "recall_ci": [
+      1.0,
+      1.0
+     ],
+     "precision": 1.0,
+     "precision_ci": [
+      1.0,
+      1.0
+     ],
+     "boot_reps_with_support": 10000
+    },
+    "bed": {
+     "support": 58,
+     "n_predicted": 59,
+     "recall": 0.9655172413793104,
+     "recall_ci": [
+      0.9107142857142857,
+      1.0
+     ],
+     "precision": 0.9491525423728814,
+     "precision_ci": [
+      0.864406779661017,
+      1.0
+     ],
+     "boot_reps_with_support": 10000
+    },
+    "sink": {
+     "support": 107,
+     "n_predicted": 108,
+     "recall": 1.0,
+     "recall_ci": [
+      1.0,
+      1.0
+     ],
+     "precision": 0.9907407407407407,
+     "precision_ci": [
+      0.9696969696969697,
+      1.0
+     ],
+     "boot_reps_with_support": 10000
+    },
+    "washer": {
+     "support": 38,
+     "n_predicted": 34,
+     "recall": 0.5526315789473685,
+     "recall_ci": [
+      0.3783783783783784,
+      0.717948717948718
+     ],
+     "precision": 0.6176470588235294,
+     "precision_ci": [
+      0.46153846153846156,
+      0.7741935483870968
+     ],
+     "boot_reps_with_support": 10000
+    },
+    "toilet": {
+     "support": 38,
+     "n_predicted": 42,
+     "recall": 0.868421052631579,
+     "recall_ci": [
+      0.7575757575757576,
+      0.9687736742424239
+     ],
+     "precision": 0.7857142857142857,
+     "precision_ci": [
+      0.6666666666666666,
+      0.9
+     ],
+     "boot_reps_with_support": 10000
+    },
+    "bathtub": {
+     "support": 33,
+     "n_predicted": 33,
+     "recall": 1.0,
+     "recall_ci": [
+      1.0,
+      1.0
+     ],
+     "precision": 1.0,
+     "precision_ci": [
+      1.0,
+      1.0
+     ],
+     "boot_reps_with_support": 10000
+    },
+    "oven": {
+     "support": 57,
+     "n_predicted": 63,
+     "recall": 0.8596491228070176,
+     "recall_ci": [
+      0.7678571428571429,
+      0.9423076923076923
+     ],
+     "precision": 0.7777777777777778,
+     "precision_ci": [
+      0.6721311475409836,
+      0.8813559322033898
+     ],
+     "boot_reps_with_support": 10000
+    },
+    "dishwasher": {
+     "support": 8,
+     "n_predicted": 3,
+     "recall": 0.0,
+     "recall_ci": [
+      0.0,
+      0.0
+     ],
+     "precision": 0.0,
+     "precision_ci": [
+      0.0,
+      0.0
+     ],
+     "boot_reps_with_support": 9998
+    },
+    "fireplace": {
+     "support": 19,
+     "n_predicted": 19,
+     "recall": 0.6842105263157895,
+     "recall_ci": [
+      0.44995689655172416,
+      0.8888888888888888
+     ],
+     "precision": 0.6842105263157895,
+     "precision_ci": [
+      0.46153846153846156,
+      0.8823529411764706
+     ],
+     "boot_reps_with_support": 10000
+    },
+    "stool": {
+     "support": 64,
+     "n_predicted": 63,
+     "recall": 0.625,
+     "recall_ci": [
+      0.48484848484848486,
+      0.7666666666666667
+     ],
+     "precision": 0.6349206349206349,
+     "precision_ci": [
+      0.5079304029304029,
+      0.7580645161290323
+     ],
+     "boot_reps_with_support": 10000
+    },
+    "chair": {
+     "support": 276,
+     "n_predicted": 311,
+     "recall": 0.9347826086956522,
+     "recall_ci": [
+      0.8986784140969163,
+      0.9657326206631673
+     ],
+     "precision": 0.8295819935691319,
+     "precision_ci": [
+      0.7746031746031746,
+      0.8821428571428571
+     ],
+     "boot_reps_with_support": 10000
+    },
+    "table": {
+     "support": 207,
+     "n_predicted": 212,
+     "recall": 0.6908212560386473,
+     "recall_ci": [
+      0.6255501921454681,
+      0.7558773036227313
+     ],
+     "precision": 0.6745283018867925,
+     "precision_ci": [
+      0.613206576597562,
+      0.7376276127612761
+     ],
+     "boot_reps_with_support": 10000
+    },
+    "tv_monitor": {
+     "support": 92,
+     "n_predicted": 91,
+     "recall": 0.967391304347826,
+     "recall_ci": [
+      0.9292929292929293,
+      1.0
+     ],
+     "precision": 0.978021978021978,
+     "precision_ci": [
+      0.9438202247191011,
+      1.0
+     ],
+     "boot_reps_with_support": 10000
+    },
+    "sofa": {
+     "support": 129,
+     "n_predicted": 124,
+     "recall": 0.8527131782945736,
+     "recall_ci": [
+      0.7913043478260869,
+      0.9097744360902256
+     ],
+     "precision": 0.8870967741935484,
+     "precision_ci": [
+      0.8307692307692308,
+      0.9428571428571428
+     ],
+     "boot_reps_with_support": 10000
+    }
+   },
+   "room_level": {
+    "bedroom (bed)": {
+     "n_scenes": 183,
+     "n_true": 54,
+     "n_predicted": 54,
+     "n_true_positive": 52,
+     "prevalence": 0.29508196721311475,
+     "precision": 0.9629629629629629,
+     "precision_ci": [
+      0.9038461538461539,
+      1.0
+     ],
+     "recall": 0.9629629629629629,
+     "recall_ci": [
+      0.9056603773584906,
+      1.0
+     ]
+    },
+    "bathroom (toilet or bathtub)": {
+     "n_scenes": 183,
+     "n_true": 43,
+     "n_predicted": 45,
+     "n_true_positive": 42,
+     "prevalence": 0.23497267759562843,
+     "precision": 0.9333333333333333,
+     "precision_ci": [
+      0.8518518518518519,
+      1.0
+     ],
+     "recall": 0.9767441860465116,
+     "recall_ci": [
+      0.9230769230769231,
+      1.0
+     ]
+    }
+   }
+  }
+ },
+ "per_box": {
+  "q0.05": {
+   "per_seed": [
+    {
+     "accuracy": 0.7572911517548195,
+     "accuracy_ci": [
+      0.7375298417787476,
+      0.7765853772297051
+     ],
+     "macro_f1": 0.6950096972066332,
+     "macro_f1_ci": [
+      0.6718800676578908,
+      0.7150362008604817
+     ],
+     "per_class": {
+      "cabinet": {
+       "support": 772,
+       "n_predicted": 749,
+       "recall": 0.7772020725388601,
+       "recall_ci": [
+        0.745832078313253,
+        0.8072983403702952
+       ],
+       "precision": 0.8010680907877169,
+       "precision_ci": [
+        0.7718574336888452,
+        0.8287237969271466
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "refrigerator": {
+       "support": 28,
+       "n_predicted": 33,
+       "recall": 0.8571428571428571,
+       "recall_ci": [
+        0.7142857142857143,
+        0.96875
+       ],
+       "precision": 0.7272727272727273,
+       "precision_ci": [
+        0.5769230769230769,
+        0.8709677419354839
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "shelf": {
+       "support": 62,
+       "n_predicted": 58,
+       "recall": 0.3548387096774194,
+       "recall_ci": [
+        0.23076923076923078,
+        0.48484848484848486
+       ],
+       "precision": 0.3793103448275862,
+       "precision_ci": [
+        0.2444308943089431,
+        0.5185185185185185
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "stove": {
+       "support": 35,
+       "n_predicted": 34,
+       "recall": 0.9428571428571428,
+       "recall_ci": [
+        0.8529411764705882,
+        1.0
+       ],
+       "precision": 0.9705882352941176,
+       "precision_ci": [
+        0.9024390243902439,
+        1.0
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "bed": {
+       "support": 58,
+       "n_predicted": 53,
+       "recall": 0.9137931034482759,
+       "recall_ci": [
+        0.8181818181818182,
+        0.9836065573770492
+       ],
+       "precision": 1.0,
+       "precision_ci": [
+        1.0,
+        1.0
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "sink": {
+       "support": 107,
+       "n_predicted": 109,
+       "recall": 0.9906542056074766,
+       "recall_ci": [
+        0.9690721649484536,
+        1.0
+       ],
+       "precision": 0.9724770642201835,
+       "precision_ci": [
+        0.9396551724137931,
+        1.0
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "washer": {
+       "support": 38,
+       "n_predicted": 26,
+       "recall": 0.3684210526315789,
+       "recall_ci": [
+        0.21621621621621623,
+        0.5294417767106838
+       ],
+       "precision": 0.5384615384615384,
+       "precision_ci": [
+        0.3333333333333333,
+        0.7407407407407407
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "toilet": {
+       "support": 38,
+       "n_predicted": 42,
+       "recall": 0.631578947368421,
+       "recall_ci": [
+        0.46875,
+        0.7894736842105263
+       ],
+       "precision": 0.5714285714285714,
+       "precision_ci": [
+        0.43243243243243246,
+        0.7115384615384616
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "bathtub": {
+       "support": 33,
+       "n_predicted": 35,
+       "recall": 0.9393939393939394,
+       "recall_ci": [
+        0.84375,
+        1.0
+       ],
+       "precision": 0.8857142857142857,
+       "precision_ci": [
+        0.7692307692307693,
+        0.9743589743589743
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "oven": {
+       "support": 57,
+       "n_predicted": 58,
+       "recall": 0.6140350877192983,
+       "recall_ci": [
+        0.4915254237288136,
+        0.7307692307692307
+       ],
+       "precision": 0.603448275862069,
+       "precision_ci": [
+        0.5,
+        0.7101544622425628
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "dishwasher": {
+       "support": 8,
+       "n_predicted": 0,
+       "recall": 0.0,
+       "recall_ci": [
+        0.0,
+        0.0
+       ],
+       "precision": null,
+       "precision_ci": [
+        null,
+        null
+       ],
+       "boot_reps_with_support": 9998
+      },
+      "fireplace": {
+       "support": 19,
+       "n_predicted": 20,
+       "recall": 0.7368421052631579,
+       "recall_ci": [
+        0.5,
+        0.9473684210526315
+       ],
+       "precision": 0.7,
+       "precision_ci": [
+        0.5,
+        0.8888888888888888
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "stool": {
+       "support": 64,
+       "n_predicted": 54,
+       "recall": 0.53125,
+       "recall_ci": [
+        0.38235294117647056,
+        0.6857142857142857
+       ],
+       "precision": 0.6296296296296297,
+       "precision_ci": [
+        0.49090051457975986,
+        0.7647058823529411
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "chair": {
+       "support": 276,
+       "n_predicted": 306,
+       "recall": 0.822463768115942,
+       "recall_ci": [
+        0.7552433044134289,
+        0.87890625
+       ],
+       "precision": 0.7418300653594772,
+       "precision_ci": [
+        0.6790112067787345,
+        0.7966706349206348
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "table": {
+       "support": 207,
+       "n_predicted": 232,
+       "recall": 0.6038647342995169,
+       "recall_ci": [
+        0.5368421052631579,
+        0.6716417910447762
+       ],
+       "precision": 0.5387931034482759,
+       "precision_ci": [
+        0.48174931360075,
+        0.5956521739130435
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "tv_monitor": {
+       "support": 92,
+       "n_predicted": 92,
+       "recall": 0.9891304347826086,
+       "recall_ci": [
+        0.9651162790697675,
+        1.0
+       ],
+       "precision": 0.9891304347826086,
+       "precision_ci": [
+        0.9647058823529412,
+        1.0
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "sofa": {
+       "support": 129,
+       "n_predicted": 122,
+       "recall": 0.7674418604651163,
+       "recall_ci": [
+        0.6854838709677419,
+        0.8434797397219758
+       ],
+       "precision": 0.8114754098360656,
+       "precision_ci": [
+        0.7373715973292244,
+        0.8809523809523809
+       ],
+       "boot_reps_with_support": 10000
+      }
+     },
+     "room_level": {
+      "bedroom (bed)": {
+       "n_scenes": 183,
+       "n_true": 54,
+       "n_predicted": 50,
+       "n_true_positive": 50,
+       "prevalence": 0.29508196721311475,
+       "precision": 1.0,
+       "precision_ci": [
+        1.0,
+        1.0
+       ],
+       "recall": 0.9259259259259259,
+       "recall_ci": [
+        0.8461538461538461,
+        0.9830508474576272
+       ]
+      },
+      "bathroom (toilet or bathtub)": {
+       "n_scenes": 183,
+       "n_true": 43,
+       "n_predicted": 56,
+       "n_true_positive": 40,
+       "prevalence": 0.23497267759562843,
+       "precision": 0.7142857142857143,
+       "precision_ci": [
+        0.5961538461538461,
+        0.8292682926829268
+       ],
+       "recall": 0.9302325581395349,
+       "recall_ci": [
+        0.8461538461538461,
+        1.0
+       ]
+      }
+     },
+     "seed": 0,
+     "train_log": [
+      {
+       "epoch": 1,
+       "train_loss": 1.2648571250945564,
+       "val_acc": 0.669762042948346
+      },
+      {
+       "epoch": 2,
+       "train_loss": 0.9215204828367458,
+       "val_acc": 0.677887405687754
+      },
+      {
+       "epoch": 3,
+       "train_loss": 0.8767664911240105,
+       "val_acc": 0.697620429483459
+      },
+      {
+       "epoch": 4,
+       "train_loss": 0.8255495612076887,
+       "val_acc": 0.722770361772103
+      },
+      {
+       "epoch": 5,
+       "train_loss": 0.8014132624536049,
+       "val_acc": 0.7171599922615592
+      },
+      {
+       "epoch": 6,
+       "train_loss": 0.7828179799665617,
+       "val_acc": 0.7403753143741536
+      },
+      {
+       "epoch": 7,
+       "train_loss": 0.7662547700048432,
+       "val_acc": 0.7351518668988198
+      },
+      {
+       "epoch": 8,
+       "train_loss": 0.7622440128814517,
+       "val_acc": 0.726446121106597
+      },
+      {
+       "epoch": 9,
+       "train_loss": 0.7558313382892158,
+       "val_acc": 0.7322499516347456
+      },
+      {
+       "epoch": 10,
+       "train_loss": 0.7477427706943722,
+       "val_acc": 0.7314761075643258
+      },
+      {
+       "epoch": 11,
+       "train_loss": 0.7380774537409385,
+       "val_acc": 0.7357322499516348
+      },
+      {
+       "epoch": 12,
+       "train_loss": 0.7388858499489431,
+       "val_acc": 0.7415360804797834
+      },
+      {
+       "epoch": 13,
+       "train_loss": 0.7346745654353946,
+       "val_acc": 0.7322499516347456
+      },
+      {
+       "epoch": 14,
+       "train_loss": 0.7302170348918344,
+       "val_acc": 0.7452118398142774
+      },
+      {
+       "epoch": 15,
+       "train_loss": 0.7236852350197439,
+       "val_acc": 0.7394080092861288
+      },
+      {
+       "epoch": 16,
+       "train_loss": 0.7152469571181169,
+       "val_acc": 0.7359257109692396
+      },
+      {
+       "epoch": 17,
+       "train_loss": 0.7210502178650203,
+       "val_acc": 0.7276068872122268
+      },
+      {
+       "epoch": 18,
+       "train_loss": 0.709476224784776,
+       "val_acc": 0.7394080092861288
+      },
+      {
+       "epoch": 19,
+       "train_loss": 0.7155899902967018,
+       "val_acc": 0.726639582124202
+      },
+      {
+       "epoch": 20,
+       "train_loss": 0.7089504942180603,
+       "val_acc": 0.746566066937512
+      },
+      {
+       "epoch": 21,
+       "train_loss": 0.702867366197541,
+       "val_acc": 0.7355387889340298
+      },
+      {
+       "epoch": 22,
+       "train_loss": 0.7014222942938017,
+       "val_acc": 0.7419230025149932
+      },
+      {
+       "epoch": 23,
+       "train_loss": 0.7042722162299269,
+       "val_acc": 0.7276068872122268
+      },
+      {
+       "epoch": 24,
+       "train_loss": 0.7024335577262668,
+       "val_acc": 0.7343780228284
+      },
+      {
+       "epoch": 25,
+       "train_loss": 0.6976229013420465,
+       "val_acc": 0.7455987618494874
+      },
+      {
+       "epoch": 26,
+       "train_loss": 0.6976146299069322,
+       "val_acc": 0.7392145482685238
+      },
+      {
+       "epoch": 27,
+       "train_loss": 0.6929401755332947,
+       "val_acc": 0.742696846585413
+      },
+      {
+       "epoch": 28,
+       "train_loss": 0.6868773942857277,
+       "val_acc": 0.743083768620623
+      },
+      {
+       "epoch": 29,
+       "train_loss": 0.6903332786297235,
+       "val_acc": 0.7452118398142774
+      },
+      {
+       "epoch": 30,
+       "train_loss": 0.6852188931675408,
+       "val_acc": 0.7394080092861288
+      },
+      {
+       "epoch": 31,
+       "train_loss": 0.6853929687672713,
+       "val_acc": 0.7409556974269684
+      },
+      {
+       "epoch": 32,
+       "train_loss": 0.6863668549248553,
+       "val_acc": 0.7457922228670922
+      },
+      {
+       "epoch": 33,
+       "train_loss": 0.6777938041161364,
+       "val_acc": 0.7481137550783518
+      },
+      {
+       "epoch": 34,
+       "train_loss": 0.6788635160040668,
+       "val_acc": 0.7457922228670922
+      },
+      {
+       "epoch": 35,
+       "train_loss": 0.6799548906604136,
+       "val_acc": 0.7436641516734378
+      },
+      {
+       "epoch": 36,
+       "train_loss": 0.6748702563638762,
+       "val_acc": 0.7454053008318824
+      },
+      {
+       "epoch": 37,
+       "train_loss": 0.6748724049470556,
+       "val_acc": 0.7436641516734378
+      },
+      {
+       "epoch": 38,
+       "train_loss": 0.6815964570195656,
+       "val_acc": 0.7446314567614626
+      },
+      {
+       "epoch": 39,
+       "train_loss": 0.6751359299881252,
+       "val_acc": 0.7432772296382278
+      },
+      {
+       "epoch": 40,
+       "train_loss": 0.6734801045083624,
+       "val_acc": 0.7444379957438576
+      },
+      {
+       "epoch": 41,
+       "train_loss": 0.6706205869284202,
+       "val_acc": 0.7492745211839814
+      },
+      {
+       "epoch": 42,
+       "train_loss": 0.6690442341519153,
+       "val_acc": 0.7440510737086478
+      },
+      {
+       "epoch": 43,
+       "train_loss": 0.6691432454454618,
+       "val_acc": 0.7455987618494874
+      },
+      {
+       "epoch": 44,
+       "train_loss": 0.6637984342931762,
+       "val_acc": 0.7477268330431418
+      },
+      {
+       "epoch": 45,
+       "train_loss": 0.6609923440640367,
+       "val_acc": 0.7490810601663764
+      },
+      {
+       "epoch": 46,
+       "train_loss": 0.6629331008655819,
+       "val_acc": 0.7486941381311666
+      },
+      {
+       "epoch": 47,
+       "train_loss": 0.6633735552547485,
+       "val_acc": 0.7502418262720062
+      },
+      {
+       "epoch": 48,
+       "train_loss": 0.6621384986742275,
+       "val_acc": 0.7446314567614626
+      },
+      {
+       "epoch": 49,
+       "train_loss": 0.6614309070617195,
+       "val_acc": 0.7481137550783518
+      },
+      {
+       "epoch": 50,
+       "train_loss": 0.6554173242858076,
+       "val_acc": 0.7485006771135616
+      },
+      {
+       "epoch": 51,
+       "train_loss": 0.6568439124137397,
+       "val_acc": 0.7454053008318824
+      },
+      {
+       "epoch": 52,
+       "train_loss": 0.6595982822376912,
+       "val_acc": 0.7515960533952408
+      },
+      {
+       "epoch": 53,
+       "train_loss": 0.6542788725199662,
+       "val_acc": 0.7543045076417102
+      },
+      {
+       "epoch": 54,
+       "train_loss": 0.653673784704659,
+       "val_acc": 0.7455987618494874
+      },
+      {
+       "epoch": 55,
+       "train_loss": 0.6524107057278551,
+       "val_acc": 0.7521764364480558
+      },
+      {
+       "epoch": 56,
+       "train_loss": 0.6489995652296412,
+       "val_acc": 0.751402592377636
+      },
+      {
+       "epoch": 57,
+       "train_loss": 0.6518496230361969,
+       "val_acc": 0.746566066937512
+      },
+      {
+       "epoch": 58,
+       "train_loss": 0.6463747418771578,
+       "val_acc": 0.7541110466241052
+      },
+      {
+       "epoch": 59,
+       "train_loss": 0.6483132574032611,
+       "val_acc": 0.751015670342426
+      },
+      {
+       "epoch": 60,
+       "train_loss": 0.6443678173493212,
+       "val_acc": 0.7564325788353646
+      },
+      {
+       "epoch": 61,
+       "train_loss": 0.6429981056630142,
+       "val_acc": 0.7502418262720062
+      },
+      {
+       "epoch": 62,
+       "train_loss": 0.6452135889548954,
+       "val_acc": 0.7521764364480558
+      },
+      {
+       "epoch": 63,
+       "train_loss": 0.6458683379991786,
+       "val_acc": 0.7517895144128458
+      },
+      {
+       "epoch": 64,
+       "train_loss": 0.6420619511228847,
+       "val_acc": 0.7477268330431418
+      },
+      {
+       "epoch": 65,
+       "train_loss": 0.6469686275392067,
+       "val_acc": 0.7527568195008706
+      },
+      {
+       "epoch": 66,
+       "train_loss": 0.6411804162611173,
+       "val_acc": 0.751015670342426
+      },
+      {
+       "epoch": 67,
+       "train_loss": 0.6431363276609285,
+       "val_acc": 0.7517895144128458
+      },
+      {
+       "epoch": 68,
+       "train_loss": 0.6406505671073133,
+       "val_acc": 0.7515960533952408
+      },
+      {
+       "epoch": 69,
+       "train_loss": 0.6408917453345351,
+       "val_acc": 0.750628748307216
+      },
+      {
+       "epoch": 70,
+       "train_loss": 0.6420472067172133,
+       "val_acc": 0.7500483652544012
+      },
+      {
+       "epoch": 71,
+       "train_loss": 0.6384978428131013,
+       "val_acc": 0.7546914296769202
+      },
+      {
+       "epoch": 72,
+       "train_loss": 0.6418416610383612,
+       "val_acc": 0.7525633584832656
+      },
+      {
+       "epoch": 73,
+       "train_loss": 0.6357864333888678,
+       "val_acc": 0.751402592377636
+      },
+      {
+       "epoch": 74,
+       "train_loss": 0.6389907284045783,
+       "val_acc": 0.7525633584832656
+      },
+      {
+       "epoch": 75,
+       "train_loss": 0.6378294039429642,
+       "val_acc": 0.7531437415360804
+      },
+      {
+       "epoch": 76,
+       "train_loss": 0.6386096221724833,
+       "val_acc": 0.7523698974656606
+      },
+      {
+       "epoch": 77,
+       "train_loss": 0.6398194052102998,
+       "val_acc": 0.7527568195008706
+      },
+      {
+       "epoch": 78,
+       "train_loss": 0.6379515840781955,
+       "val_acc": 0.7521764364480558
+      },
+      {
+       "epoch": 79,
+       "train_loss": 0.6380456129866322,
+       "val_acc": 0.7523698974656606
+      },
+      {
+       "epoch": 80,
+       "train_loss": 0.6382198753788715,
+       "val_acc": 0.7525633584832656
+      }
+     ]
+    },
+    {
+     "accuracy": 0.7582797825012358,
+     "accuracy_ci": [
+      0.7391071139689794,
+      0.7772277227722773
+     ],
+     "macro_f1": 0.6888895171189134,
+     "macro_f1_ci": [
+      0.6662417931318637,
+      0.7079895455982975
+     ],
+     "per_class": {
+      "cabinet": {
+       "support": 772,
+       "n_predicted": 777,
+       "recall": 0.7953367875647669,
+       "recall_ci": [
+        0.7633969504576863,
+        0.8253349206349206
+       ],
+       "precision": 0.7902187902187903,
+       "precision_ci": [
+        0.7621545807126545,
+        0.81781415748674
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "refrigerator": {
+       "support": 28,
+       "n_predicted": 30,
+       "recall": 0.7857142857142857,
+       "recall_ci": [
+        0.6190476190476191,
+        0.9310344827586207
+       ],
+       "precision": 0.7333333333333333,
+       "precision_ci": [
+        0.5714285714285714,
+        0.8846153846153846
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "shelf": {
+       "support": 62,
+       "n_predicted": 65,
+       "recall": 0.4032258064516129,
+       "recall_ci": [
+        0.27450980392156865,
+        0.5344827586206896
+       ],
+       "precision": 0.38461538461538464,
+       "precision_ci": [
+        0.25925925925925924,
+        0.5111458333333327
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "stove": {
+       "support": 35,
+       "n_predicted": 33,
+       "recall": 0.9142857142857143,
+       "recall_ci": [
+        0.8108108108108109,
+        1.0
+       ],
+       "precision": 0.9696969696969697,
+       "precision_ci": [
+        0.9,
+        1.0
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "bed": {
+       "support": 58,
+       "n_predicted": 53,
+       "recall": 0.9137931034482759,
+       "recall_ci": [
+        0.8181818181818182,
+        0.9836065573770492
+       ],
+       "precision": 1.0,
+       "precision_ci": [
+        1.0,
+        1.0
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "sink": {
+       "support": 107,
+       "n_predicted": 112,
+       "recall": 0.9906542056074766,
+       "recall_ci": [
+        0.9690721649484536,
+        1.0
+       ],
+       "precision": 0.9464285714285714,
+       "precision_ci": [
+        0.9051724137931034,
+        0.9823008849557522
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "washer": {
+       "support": 38,
+       "n_predicted": 25,
+       "recall": 0.3684210526315789,
+       "recall_ci": [
+        0.21621621621621623,
+        0.5294417767106838
+       ],
+       "precision": 0.56,
+       "precision_ci": [
+        0.3528676470588236,
+        0.7619047619047619
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "toilet": {
+       "support": 38,
+       "n_predicted": 41,
+       "recall": 0.6052631578947368,
+       "recall_ci": [
+        0.4418604651162791,
+        0.7692307692307693
+       ],
+       "precision": 0.5609756097560976,
+       "precision_ci": [
+        0.42424242424242425,
+        0.697685388328214
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "bathtub": {
+       "support": 33,
+       "n_predicted": 36,
+       "recall": 0.9696969696969697,
+       "recall_ci": [
+        0.9,
+        1.0
+       ],
+       "precision": 0.8888888888888888,
+       "precision_ci": [
+        0.775,
+        0.975609756097561
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "oven": {
+       "support": 57,
+       "n_predicted": 38,
+       "recall": 0.47368421052631576,
+       "recall_ci": [
+        0.3404255319148936,
+        0.6
+       ],
+       "precision": 0.7105263157894737,
+       "precision_ci": [
+        0.5714285714285714,
+        0.8421052631578947
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "dishwasher": {
+       "support": 8,
+       "n_predicted": 0,
+       "recall": 0.0,
+       "recall_ci": [
+        0.0,
+        0.0
+       ],
+       "precision": null,
+       "precision_ci": [
+        null,
+        null
+       ],
+       "boot_reps_with_support": 9998
+      },
+      "fireplace": {
+       "support": 19,
+       "n_predicted": 21,
+       "recall": 0.7368421052631579,
+       "recall_ci": [
+        0.5,
+        0.9473684210526315
+       ],
+       "precision": 0.6666666666666666,
+       "precision_ci": [
+        0.4666666666666667,
+        0.8571428571428571
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "stool": {
+       "support": 64,
+       "n_predicted": 56,
+       "recall": 0.515625,
+       "recall_ci": [
+        0.36585365853658536,
+        0.6666666666666666
+       ],
+       "precision": 0.5892857142857143,
+       "precision_ci": [
+        0.4482758620689655,
+        0.7258064516129032
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "chair": {
+       "support": 276,
+       "n_predicted": 308,
+       "recall": 0.8333333333333334,
+       "recall_ci": [
+        0.7655502392344498,
+        0.8884469556717368
+       ],
+       "precision": 0.7467532467532467,
+       "precision_ci": [
+        0.6793873387733614,
+        0.8052337573873666
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "table": {
+       "support": 207,
+       "n_predicted": 213,
+       "recall": 0.5748792270531401,
+       "recall_ci": [
+        0.5052083333333334,
+        0.6467667396960154
+       ],
+       "precision": 0.5586854460093896,
+       "precision_ci": [
+        0.5,
+        0.6190476190476191
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "tv_monitor": {
+       "support": 92,
+       "n_predicted": 92,
+       "recall": 0.9891304347826086,
+       "recall_ci": [
+        0.9651162790697675,
+        1.0
+       ],
+       "precision": 0.9891304347826086,
+       "precision_ci": [
+        0.9647058823529412,
+        1.0
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "sofa": {
+       "support": 129,
+       "n_predicted": 123,
+       "recall": 0.7674418604651163,
+       "recall_ci": [
+        0.6857142857142857,
+        0.8448309275594761
+       ],
+       "precision": 0.8048780487804879,
+       "precision_ci": [
+        0.7318796394485685,
+        0.8742334905660375
+       ],
+       "boot_reps_with_support": 10000
+      }
+     },
+     "room_level": {
+      "bedroom (bed)": {
+       "n_scenes": 183,
+       "n_true": 54,
+       "n_predicted": 50,
+       "n_true_positive": 50,
+       "prevalence": 0.29508196721311475,
+       "precision": 1.0,
+       "precision_ci": [
+        1.0,
+        1.0
+       ],
+       "recall": 0.9259259259259259,
+       "recall_ci": [
+        0.8461538461538461,
+        0.9830508474576272
+       ]
+      },
+      "bathroom (toilet or bathtub)": {
+       "n_scenes": 183,
+       "n_true": 43,
+       "n_predicted": 55,
+       "n_true_positive": 40,
+       "prevalence": 0.23497267759562843,
+       "precision": 0.7272727272727273,
+       "precision_ci": [
+        0.6078431372549019,
+        0.84
+       ],
+       "recall": 0.9302325581395349,
+       "recall_ci": [
+        0.8461538461538461,
+        1.0
+       ]
+      }
+     },
+     "seed": 1,
+     "train_log": [
+      {
+       "epoch": 1,
+       "train_loss": 1.2656637256539713,
+       "val_acc": 0.6722770361772102
+      },
+      {
+       "epoch": 2,
+       "train_loss": 0.9216502229059775,
+       "val_acc": 0.702070032888373
+      },
+      {
+       "epoch": 3,
+       "train_loss": 0.8539853438617676,
+       "val_acc": 0.7086477074869414
+      },
+      {
+       "epoch": 4,
+       "train_loss": 0.8267740142627025,
+       "val_acc": 0.7076804023989166
+      },
+      {
+       "epoch": 5,
+       "train_loss": 0.8029547690406559,
+       "val_acc": 0.7278003482298316
+      },
+      {
+       "epoch": 6,
+       "train_loss": 0.7772660675480609,
+       "val_acc": 0.7299284194234862
+      },
+      {
+       "epoch": 7,
+       "train_loss": 0.7667220117538933,
+       "val_acc": 0.7330237957051654
+      },
+      {
+       "epoch": 8,
+       "train_loss": 0.7569917360628684,
+       "val_acc": 0.730702263493906
+      },
+      {
+       "epoch": 9,
+       "train_loss": 0.7492675133577482,
+       "val_acc": 0.7332172567227704
+      },
+      {
+       "epoch": 10,
+       "train_loss": 0.739952691427366,
+       "val_acc": 0.7293480363706714
+      },
+      {
+       "epoch": 11,
+       "train_loss": 0.7359518052086117,
+       "val_acc": 0.7419230025149932
+      },
+      {
+       "epoch": 12,
+       "train_loss": 0.725431910649998,
+       "val_acc": 0.7405687753917586
+      },
+      {
+       "epoch": 13,
+       "train_loss": 0.7296422123908997,
+       "val_acc": 0.7336041787579802
+      },
+      {
+       "epoch": 14,
+       "train_loss": 0.7269060386447456,
+       "val_acc": 0.7382472431804992
+      },
+      {
+       "epoch": 15,
+       "train_loss": 0.7190673351287842,
+       "val_acc": 0.739021087250919
+      },
+      {
+       "epoch": 16,
+       "train_loss": 0.7175784176728857,
+       "val_acc": 0.718127297349584
+      },
+      {
+       "epoch": 17,
+       "train_loss": 0.7167894262967147,
+       "val_acc": 0.742696846585413
+      },
+      {
+       "epoch": 18,
+       "train_loss": 0.7096742232014813,
+       "val_acc": 0.7419230025149932
+      },
+      {
+       "epoch": 19,
+       "train_loss": 0.7068303438622182,
+       "val_acc": 0.7239311278777326
+      },
+      {
+       "epoch": 20,
+       "train_loss": 0.7104438407214608,
+       "val_acc": 0.7438576126910428
+      },
+      {
+       "epoch": 21,
+       "train_loss": 0.7126336032011378,
+       "val_acc": 0.7368930160572644
+      },
+      {
+       "epoch": 22,
+       "train_loss": 0.6926632718307766,
+       "val_acc": 0.7463726059199072
+      },
+      {
+       "epoch": 23,
+       "train_loss": 0.6983207032436461,
+       "val_acc": 0.742696846585413
+      },
+      {
+       "epoch": 24,
+       "train_loss": 0.6993197789342385,
+       "val_acc": 0.7477268330431418
+      },
+      {
+       "epoch": 25,
+       "train_loss": 0.694315731994749,
+       "val_acc": 0.7370864770748694
+      },
+      {
+       "epoch": 26,
+       "train_loss": 0.6944556325439393,
+       "val_acc": 0.7440510737086478
+      },
+      {
+       "epoch": 27,
+       "train_loss": 0.6946077797356554,
+       "val_acc": 0.7496614432191914
+      },
+      {
+       "epoch": 28,
+       "train_loss": 0.693895745465136,
+       "val_acc": 0.742890307603018
+      },
+      {
+       "epoch": 29,
+       "train_loss": 0.6919196820634557,
+       "val_acc": 0.7488875991487716
+      },
+      {
+       "epoch": 30,
+       "train_loss": 0.6873483991059731,
+       "val_acc": 0.742503385567808
+      },
+      {
+       "epoch": 31,
+       "train_loss": 0.6819072743569772,
+       "val_acc": 0.7351518668988198
+      },
+      {
+       "epoch": 32,
+       "train_loss": 0.6878893572514452,
+       "val_acc": 0.7397949313213388
+      },
+      {
+       "epoch": 33,
+       "train_loss": 0.6783350748339976,
+       "val_acc": 0.7490810601663764
+      },
+      {
+       "epoch": 34,
+       "train_loss": 0.680371556695052,
+       "val_acc": 0.7438576126910428
+      },
+      {
+       "epoch": 35,
+       "train_loss": 0.6747048121737683,
+       "val_acc": 0.742696846585413
+      },
+      {
+       "epoch": 36,
+       "train_loss": 0.6735307466326736,
+       "val_acc": 0.7486941381311666
+      },
+      {
+       "epoch": 37,
+       "train_loss": 0.679046020263762,
+       "val_acc": 0.7515960533952408
+      },
+      {
+       "epoch": 38,
+       "train_loss": 0.6740846357007665,
+       "val_acc": 0.7463726059199072
+      },
+      {
+       "epoch": 39,
+       "train_loss": 0.6692959159377991,
+       "val_acc": 0.7423099245502032
+      },
+      {
+       "epoch": 40,
+       "train_loss": 0.6694711397482654,
+       "val_acc": 0.747339911007932
+      },
+      {
+       "epoch": 41,
+       "train_loss": 0.6629843897237553,
+       "val_acc": 0.7409556974269684
+      },
+      {
+       "epoch": 42,
+       "train_loss": 0.670267068494962,
+       "val_acc": 0.7477268330431418
+      },
+      {
+       "epoch": 43,
+       "train_loss": 0.6621532308773732,
+       "val_acc": 0.7419230025149932
+      },
+      {
+       "epoch": 44,
+       "train_loss": 0.662374925895,
+       "val_acc": 0.7490810601663764
+      },
+      {
+       "epoch": 45,
+       "train_loss": 0.6633159771678955,
+       "val_acc": 0.7537241245888954
+      },
+      {
+       "epoch": 46,
+       "train_loss": 0.6625029482240752,
+       "val_acc": 0.7529502805184756
+      },
+      {
+       "epoch": 47,
+       "train_loss": 0.6590272272665669,
+       "val_acc": 0.7486941381311666
+      },
+      {
+       "epoch": 48,
+       "train_loss": 0.6548620326312509,
+       "val_acc": 0.7494679822015864
+      },
+      {
+       "epoch": 49,
+       "train_loss": 0.6601790832722281,
+       "val_acc": 0.7531437415360804
+      },
+      {
+       "epoch": 50,
+       "train_loss": 0.6522350254959948,
+       "val_acc": 0.7500483652544012
+      },
+      {
+       "epoch": 51,
+       "train_loss": 0.652547527955273,
+       "val_acc": 0.7500483652544012
+      },
+      {
+       "epoch": 52,
+       "train_loss": 0.6545158488543954,
+       "val_acc": 0.7492745211839814
+      },
+      {
+       "epoch": 53,
+       "train_loss": 0.6515628986471281,
+       "val_acc": 0.7566260398529696
+      },
+      {
+       "epoch": 54,
+       "train_loss": 0.6558683143825982,
+       "val_acc": 0.751209131360031
+      },
+      {
+       "epoch": 55,
+       "train_loss": 0.6513043491859135,
+       "val_acc": 0.7523698974656606
+      },
+      {
+       "epoch": 56,
+       "train_loss": 0.6468981696864752,
+       "val_acc": 0.751015670342426
+      },
+      {
+       "epoch": 57,
+       "train_loss": 0.6495036391292032,
+       "val_acc": 0.750822209324821
+      },
+      {
+       "epoch": 58,
+       "train_loss": 0.6468719305015924,
+       "val_acc": 0.7496614432191914
+      },
+      {
+       "epoch": 59,
+       "train_loss": 0.6460014626266449,
+       "val_acc": 0.751209131360031
+      },
+      {
+       "epoch": 60,
+       "train_loss": 0.6487526311649112,
+       "val_acc": 0.7502418262720062
+      },
+      {
+       "epoch": 61,
+       "train_loss": 0.6480628425680747,
+       "val_acc": 0.7521764364480558
+      },
+      {
+       "epoch": 62,
+       "train_loss": 0.645412107386927,
+       "val_acc": 0.7498549042367962
+      },
+      {
+       "epoch": 63,
+       "train_loss": 0.6426216823848214,
+       "val_acc": 0.751209131360031
+      },
+      {
+       "epoch": 64,
+       "train_loss": 0.6450280821698857,
+       "val_acc": 0.7525633584832656
+      },
+      {
+       "epoch": 65,
+       "train_loss": 0.6456233708877263,
+       "val_acc": 0.751209131360031
+      },
+      {
+       "epoch": 66,
+       "train_loss": 0.6410229257711275,
+       "val_acc": 0.7541110466241052
+      },
+      {
+       "epoch": 67,
+       "train_loss": 0.6424749472479182,
+       "val_acc": 0.7537241245888954
+      },
+      {
+       "epoch": 68,
+       "train_loss": 0.6396120798400068,
+       "val_acc": 0.7517895144128458
+      },
+      {
+       "epoch": 69,
+       "train_loss": 0.6432466464718496,
+       "val_acc": 0.7558521957825498
+      },
+      {
+       "epoch": 70,
+       "train_loss": 0.638982833370449,
+       "val_acc": 0.751015670342426
+      },
+      {
+       "epoch": 71,
+       "train_loss": 0.6393578580514653,
+       "val_acc": 0.7517895144128458
+      },
+      {
+       "epoch": 72,
+       "train_loss": 0.6350842437406224,
+       "val_acc": 0.7531437415360804
+      },
+      {
+       "epoch": 73,
+       "train_loss": 0.633251003862366,
+       "val_acc": 0.7544979686593152
+      },
+      {
+       "epoch": 74,
+       "train_loss": 0.6349613286378816,
+       "val_acc": 0.7533372025536854
+      },
+      {
+       "epoch": 75,
+       "train_loss": 0.6406823204258295,
+       "val_acc": 0.7523698974656606
+      },
+      {
+       "epoch": 76,
+       "train_loss": 0.6343902851652912,
+       "val_acc": 0.7529502805184756
+      },
+      {
+       "epoch": 77,
+       "train_loss": 0.6321720701503003,
+       "val_acc": 0.7529502805184756
+      },
+      {
+       "epoch": 78,
+       "train_loss": 0.634797279055663,
+       "val_acc": 0.7529502805184756
+      },
+      {
+       "epoch": 79,
+       "train_loss": 0.6366232225275416,
+       "val_acc": 0.7523698974656606
+      },
+      {
+       "epoch": 80,
+       "train_loss": 0.6360243753654751,
+       "val_acc": 0.7525633584832656
+      }
+     ]
+    },
+    {
+     "accuracy": 0.7563025210084033,
+     "accuracy_ci": [
+      0.7359029311592857,
+      0.7763485008397053
+     ],
+     "macro_f1": 0.6913874994180529,
+     "macro_f1_ci": [
+      0.6683448631761781,
+      0.7121453244650068
+     ],
+     "per_class": {
+      "cabinet": {
+       "support": 772,
+       "n_predicted": 759,
+       "recall": 0.7849740932642487,
+       "recall_ci": [
+        0.7516769704292304,
+        0.8166449934980494
+       ],
+       "precision": 0.7984189723320159,
+       "precision_ci": [
+        0.7691234293084797,
+        0.8259669432795639
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "refrigerator": {
+       "support": 28,
+       "n_predicted": 33,
+       "recall": 0.8571428571428571,
+       "recall_ci": [
+        0.7142857142857143,
+        0.96875
+       ],
+       "precision": 0.7272727272727273,
+       "precision_ci": [
+        0.5769230769230769,
+        0.8709677419354839
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "shelf": {
+       "support": 62,
+       "n_predicted": 50,
+       "recall": 0.3548387096774194,
+       "recall_ci": [
+        0.23076923076923078,
+        0.48484848484848486
+       ],
+       "precision": 0.44,
+       "precision_ci": [
+        0.2857142857142857,
+        0.5918367346938775
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "stove": {
+       "support": 35,
+       "n_predicted": 34,
+       "recall": 0.9428571428571428,
+       "recall_ci": [
+        0.8529411764705882,
+        1.0
+       ],
+       "precision": 0.9705882352941176,
+       "precision_ci": [
+        0.9024390243902439,
+        1.0
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "bed": {
+       "support": 58,
+       "n_predicted": 53,
+       "recall": 0.9137931034482759,
+       "recall_ci": [
+        0.8181818181818182,
+        0.9836065573770492
+       ],
+       "precision": 1.0,
+       "precision_ci": [
+        1.0,
+        1.0
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "sink": {
+       "support": 107,
+       "n_predicted": 110,
+       "recall": 0.9906542056074766,
+       "recall_ci": [
+        0.9690721649484536,
+        1.0
+       ],
+       "precision": 0.9636363636363636,
+       "precision_ci": [
+        0.926605504587156,
+        0.9914529914529915
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "washer": {
+       "support": 38,
+       "n_predicted": 27,
+       "recall": 0.3684210526315789,
+       "recall_ci": [
+        0.21621621621621623,
+        0.5294417767106838
+       ],
+       "precision": 0.5185185185185185,
+       "precision_ci": [
+        0.32,
+        0.7142857142857143
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "toilet": {
+       "support": 38,
+       "n_predicted": 42,
+       "recall": 0.6578947368421053,
+       "recall_ci": [
+        0.5,
+        0.8
+       ],
+       "precision": 0.5952380952380952,
+       "precision_ci": [
+        0.4594594594594595,
+        0.7333333333333333
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "bathtub": {
+       "support": 33,
+       "n_predicted": 34,
+       "recall": 0.9393939393939394,
+       "recall_ci": [
+        0.84375,
+        1.0
+       ],
+       "precision": 0.9117647058823529,
+       "precision_ci": [
+        0.8048780487804879,
+        1.0
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "oven": {
+       "support": 57,
+       "n_predicted": 55,
+       "recall": 0.5789473684210527,
+       "recall_ci": [
+        0.45098039215686275,
+        0.7058823529411765
+       ],
+       "precision": 0.6,
+       "precision_ci": [
+        0.4888888888888889,
+        0.7142857142857143
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "dishwasher": {
+       "support": 8,
+       "n_predicted": 0,
+       "recall": 0.0,
+       "recall_ci": [
+        0.0,
+        0.0
+       ],
+       "precision": null,
+       "precision_ci": [
+        null,
+        null
+       ],
+       "boot_reps_with_support": 9998
+      },
+      "fireplace": {
+       "support": 19,
+       "n_predicted": 23,
+       "recall": 0.7368421052631579,
+       "recall_ci": [
+        0.5,
+        0.9473684210526315
+       ],
+       "precision": 0.6086956521739131,
+       "precision_ci": [
+        0.4090909090909091,
+        0.8
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "stool": {
+       "support": 64,
+       "n_predicted": 57,
+       "recall": 0.53125,
+       "recall_ci": [
+        0.38235294117647056,
+        0.6857142857142857
+       ],
+       "precision": 0.5964912280701754,
+       "precision_ci": [
+        0.46296296296296297,
+        0.7285774818401936
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "chair": {
+       "support": 276,
+       "n_predicted": 314,
+       "recall": 0.8297101449275363,
+       "recall_ci": [
+        0.7628440466230058,
+        0.8852459016393442
+       ],
+       "precision": 0.7292993630573248,
+       "precision_ci": [
+        0.6632293456471936,
+        0.7874270209580838
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "table": {
+       "support": 207,
+       "n_predicted": 215,
+       "recall": 0.5603864734299517,
+       "recall_ci": [
+        0.4946794211850835,
+        0.6284403669724771
+       ],
+       "precision": 0.5395348837209303,
+       "precision_ci": [
+        0.4789915966386555,
+        0.6009191259547159
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "tv_monitor": {
+       "support": 92,
+       "n_predicted": 92,
+       "recall": 0.9891304347826086,
+       "recall_ci": [
+        0.9651162790697675,
+        1.0
+       ],
+       "precision": 0.9891304347826086,
+       "precision_ci": [
+        0.9647058823529412,
+        1.0
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "sofa": {
+       "support": 129,
+       "n_predicted": 125,
+       "recall": 0.7674418604651163,
+       "recall_ci": [
+        0.6890756302521008,
+        0.8412698412698413
+       ],
+       "precision": 0.792,
+       "precision_ci": [
+        0.7203305084745762,
+        0.8596491228070176
+       ],
+       "boot_reps_with_support": 10000
+      }
+     },
+     "room_level": {
+      "bedroom (bed)": {
+       "n_scenes": 183,
+       "n_true": 54,
+       "n_predicted": 50,
+       "n_true_positive": 50,
+       "prevalence": 0.29508196721311475,
+       "precision": 1.0,
+       "precision_ci": [
+        1.0,
+        1.0
+       ],
+       "recall": 0.9259259259259259,
+       "recall_ci": [
+        0.8461538461538461,
+        0.9830508474576272
+       ]
+      },
+      "bathroom (toilet or bathtub)": {
+       "n_scenes": 183,
+       "n_true": 43,
+       "n_predicted": 54,
+       "n_true_positive": 40,
+       "prevalence": 0.23497267759562843,
+       "precision": 0.7407407407407407,
+       "precision_ci": [
+        0.625,
+        0.8518518518518519
+       ],
+       "recall": 0.9302325581395349,
+       "recall_ci": [
+        0.8461538461538461,
+        1.0
+       ]
+      }
+     },
+     "seed": 2,
+     "train_log": [
+      {
+       "epoch": 1,
+       "train_loss": 1.2270483107078733,
+       "val_acc": 0.669375120913136
+      },
+      {
+       "epoch": 2,
+       "train_loss": 0.8971279080458513,
+       "val_acc": 0.710388856645386
+      },
+      {
+       "epoch": 3,
+       "train_loss": 0.8447136245374605,
+       "val_acc": 0.7200619075256336
+      },
+      {
+       "epoch": 4,
+       "train_loss": 0.8076468020912231,
+       "val_acc": 0.7111627007158058
+      },
+      {
+       "epoch": 5,
+       "train_loss": 0.7834621940072127,
+       "val_acc": 0.7080673244341266
+      },
+      {
+       "epoch": 6,
+       "train_loss": 0.779854538872486,
+       "val_acc": 0.7322499516347456
+      },
+      {
+       "epoch": 7,
+       "train_loss": 0.7541351074308861,
+       "val_acc": 0.7250918939833624
+      },
+      {
+       "epoch": 8,
+       "train_loss": 0.7534032661145128,
+       "val_acc": 0.726833043141807
+      },
+      {
+       "epoch": 9,
+       "train_loss": 0.7468117850971973,
+       "val_acc": 0.714644999032695
+      },
+      {
+       "epoch": 10,
+       "train_loss": 0.742663493775946,
+       "val_acc": 0.7359257109692396
+      },
+      {
+       "epoch": 11,
+       "train_loss": 0.7330538480300602,
+       "val_acc": 0.7382472431804992
+      },
+      {
+       "epoch": 12,
+       "train_loss": 0.7362245269647734,
+       "val_acc": 0.7409556974269684
+      },
+      {
+       "epoch": 13,
+       "train_loss": 0.7250169717420744,
+       "val_acc": 0.7214161346488682
+      },
+      {
+       "epoch": 14,
+       "train_loss": 0.7255304962631286,
+       "val_acc": 0.7415360804797834
+      },
+      {
+       "epoch": 15,
+       "train_loss": 0.7232359826095461,
+       "val_acc": 0.734571483846005
+      },
+      {
+       "epoch": 16,
+       "train_loss": 0.7140864330952562,
+       "val_acc": 0.7278003482298316
+      },
+      {
+       "epoch": 17,
+       "train_loss": 0.715689459184962,
+       "val_acc": 0.742503385567808
+      },
+      {
+       "epoch": 18,
+       "train_loss": 0.7022940948253541,
+       "val_acc": 0.7423099245502032
+      },
+      {
+       "epoch": 19,
+       "train_loss": 0.7083083625853531,
+       "val_acc": 0.742890307603018
+      },
+      {
+       "epoch": 20,
+       "train_loss": 0.7020854734060332,
+       "val_acc": 0.7419230025149932
+      },
+      {
+       "epoch": 21,
+       "train_loss": 0.6998497646624647,
+       "val_acc": 0.7380537821628942
+      },
+      {
+       "epoch": 22,
+       "train_loss": 0.7051531390880975,
+       "val_acc": 0.7407622364093636
+      },
+      {
+       "epoch": 23,
+       "train_loss": 0.7042811583346269,
+       "val_acc": 0.7382472431804992
+      },
+      {
+       "epoch": 24,
+       "train_loss": 0.6930256488285665,
+       "val_acc": 0.7446314567614626
+      },
+      {
+       "epoch": 25,
+       "train_loss": 0.6975429489856629,
+       "val_acc": 0.7411491584445734
+      },
+      {
+       "epoch": 26,
+       "train_loss": 0.687309370500835,
+       "val_acc": 0.7399883923389438
+      },
+      {
+       "epoch": 27,
+       "train_loss": 0.6921108050609198,
+       "val_acc": 0.746952988972722
+      },
+      {
+       "epoch": 28,
+       "train_loss": 0.6847797294301311,
+       "val_acc": 0.742696846585413
+      },
+      {
+       "epoch": 29,
+       "train_loss": 0.6897204227334871,
+       "val_acc": 0.7372799380924744
+      },
+      {
+       "epoch": 30,
+       "train_loss": 0.6860609697544668,
+       "val_acc": 0.7438576126910428
+      },
+      {
+       "epoch": 31,
+       "train_loss": 0.6804701531027245,
+       "val_acc": 0.747146449990327
+      },
+      {
+       "epoch": 32,
+       "train_loss": 0.6816095240472808,
+       "val_acc": 0.7444379957438576
+      },
+      {
+       "epoch": 33,
+       "train_loss": 0.6766027618111587,
+       "val_acc": 0.7423099245502032
+      },
+      {
+       "epoch": 34,
+       "train_loss": 0.6801551725920729,
+       "val_acc": 0.746759527955117
+      },
+      {
+       "epoch": 35,
+       "train_loss": 0.6726612260961157,
+       "val_acc": 0.7432772296382278
+      },
+      {
+       "epoch": 36,
+       "train_loss": 0.6745171828532782,
+       "val_acc": 0.7479202940607468
+      },
+      {
+       "epoch": 37,
+       "train_loss": 0.6718718254660058,
+       "val_acc": 0.7485006771135616
+      },
+      {
+       "epoch": 38,
+       "train_loss": 0.67011373155699,
+       "val_acc": 0.750822209324821
+      },
+      {
+       "epoch": 39,
+       "train_loss": 0.6737601799289072,
+       "val_acc": 0.7475333720255368
+      },
+      {
+       "epoch": 40,
+       "train_loss": 0.6659416828568526,
+       "val_acc": 0.7432772296382278
+      },
+      {
+       "epoch": 41,
+       "train_loss": 0.6707309367149834,
+       "val_acc": 0.7488875991487716
+      },
+      {
+       "epoch": 42,
+       "train_loss": 0.6691566288001894,
+       "val_acc": 0.7486941381311666
+      },
+      {
+       "epoch": 43,
+       "train_loss": 0.6649229836276197,
+       "val_acc": 0.751209131360031
+      },
+      {
+       "epoch": 44,
+       "train_loss": 0.6606793952739145,
+       "val_acc": 0.7415360804797834
+      },
+      {
+       "epoch": 45,
+       "train_loss": 0.6627136975761474,
+       "val_acc": 0.7413426194621784
+      },
+      {
+       "epoch": 46,
+       "train_loss": 0.6623239625157333,
+       "val_acc": 0.751015670342426
+      },
+      {
+       "epoch": 47,
+       "train_loss": 0.6615465210648034,
+       "val_acc": 0.751402592377636
+      },
+      {
+       "epoch": 48,
+       "train_loss": 0.6593158104288297,
+       "val_acc": 0.7483072160959566
+      },
+      {
+       "epoch": 49,
+       "train_loss": 0.651307070818473,
+       "val_acc": 0.7432772296382278
+      },
+      {
+       "epoch": 50,
+       "train_loss": 0.6531661692566759,
+       "val_acc": 0.7490810601663764
+      },
+      {
+       "epoch": 51,
+       "train_loss": 0.6535197639559197,
+       "val_acc": 0.747339911007932
+      },
+      {
+       "epoch": 52,
+       "train_loss": 0.653400846353666,
+       "val_acc": 0.747339911007932
+      },
+      {
+       "epoch": 53,
+       "train_loss": 0.6490958450347419,
+       "val_acc": 0.751015670342426
+      },
+      {
+       "epoch": 54,
+       "train_loss": 0.6513174251308591,
+       "val_acc": 0.7452118398142774
+      },
+      {
+       "epoch": 55,
+       "train_loss": 0.6497149390029157,
+       "val_acc": 0.7500483652544012
+      },
+      {
+       "epoch": 56,
+       "train_loss": 0.6482804896324639,
+       "val_acc": 0.7455987618494874
+      },
+      {
+       "epoch": 57,
+       "train_loss": 0.6440763766840687,
+       "val_acc": 0.7483072160959566
+      },
+      {
+       "epoch": 58,
+       "train_loss": 0.6471682219054755,
+       "val_acc": 0.7531437415360804
+      },
+      {
+       "epoch": 59,
+       "train_loss": 0.6451042186556839,
+       "val_acc": 0.7498549042367962
+      },
+      {
+       "epoch": 60,
+       "train_loss": 0.6460313203297262,
+       "val_acc": 0.7461791449023022
+      },
+      {
+       "epoch": 61,
+       "train_loss": 0.6448112463387917,
+       "val_acc": 0.7504352872896112
+      },
+      {
+       "epoch": 62,
+       "train_loss": 0.6402313218811365,
+       "val_acc": 0.7461791449023022
+      },
+      {
+       "epoch": 63,
+       "train_loss": 0.6395189079243367,
+       "val_acc": 0.7498549042367962
+      },
+      {
+       "epoch": 64,
+       "train_loss": 0.6388233393196046,
+       "val_acc": 0.7492745211839814
+      },
+      {
+       "epoch": 65,
+       "train_loss": 0.6398680674748158,
+       "val_acc": 0.7535306635712904
+      },
+      {
+       "epoch": 66,
+       "train_loss": 0.6371598461950858,
+       "val_acc": 0.746952988972722
+      },
+      {
+       "epoch": 67,
+       "train_loss": 0.6357211339192128,
+       "val_acc": 0.7488875991487716
+      },
+      {
+       "epoch": 68,
+       "train_loss": 0.6387629124123281,
+       "val_acc": 0.7494679822015864
+      },
+      {
+       "epoch": 69,
+       "train_loss": 0.6327843466612297,
+       "val_acc": 0.7504352872896112
+      },
+      {
+       "epoch": 70,
+       "train_loss": 0.6361186232153825,
+       "val_acc": 0.7500483652544012
+      },
+      {
+       "epoch": 71,
+       "train_loss": 0.6376685992939266,
+       "val_acc": 0.7504352872896112
+      },
+      {
+       "epoch": 72,
+       "train_loss": 0.6364805550556484,
+       "val_acc": 0.7492745211839814
+      },
+      {
+       "epoch": 73,
+       "train_loss": 0.6353574615763867,
+       "val_acc": 0.7502418262720062
+      },
+      {
+       "epoch": 74,
+       "train_loss": 0.6363479333130393,
+       "val_acc": 0.7500483652544012
+      },
+      {
+       "epoch": 75,
+       "train_loss": 0.6358649819854676,
+       "val_acc": 0.7504352872896112
+      },
+      {
+       "epoch": 76,
+       "train_loss": 0.6364347873710272,
+       "val_acc": 0.7496614432191914
+      },
+      {
+       "epoch": 77,
+       "train_loss": 0.6357868686905057,
+       "val_acc": 0.7496614432191914
+      },
+      {
+       "epoch": 78,
+       "train_loss": 0.6345543462460436,
+       "val_acc": 0.7498549042367962
+      },
+      {
+       "epoch": 79,
+       "train_loss": 0.6322137793218057,
+       "val_acc": 0.7500483652544012
+      },
+      {
+       "epoch": 80,
+       "train_loss": 0.6347593242727866,
+       "val_acc": 0.7500483652544012
+      }
+     ]
+    }
+   ],
+   "accuracy": 0.7572911517548195,
+   "accuracy_ci": [
+    0.7375298417787476,
+    0.7765853772297051
+   ],
+   "macro_f1": 0.6950096972066332,
+   "macro_f1_ci": [
+    0.6718800676578908,
+    0.7150362008604817
+   ],
+   "per_class": {
+    "cabinet": {
+     "support": 772,
+     "n_predicted": 749,
+     "recall": 0.7772020725388601,
+     "recall_ci": [
+      0.745832078313253,
+      0.8072983403702952
+     ],
+     "precision": 0.8010680907877169,
+     "precision_ci": [
+      0.7718574336888452,
+      0.8287237969271466
+     ],
+     "boot_reps_with_support": 10000
+    },
+    "refrigerator": {
+     "support": 28,
+     "n_predicted": 33,
+     "recall": 0.8571428571428571,
+     "recall_ci": [
+      0.7142857142857143,
+      0.96875
+     ],
+     "precision": 0.7272727272727273,
+     "precision_ci": [
+      0.5769230769230769,
+      0.8709677419354839
+     ],
+     "boot_reps_with_support": 10000
+    },
+    "shelf": {
+     "support": 62,
+     "n_predicted": 58,
+     "recall": 0.3548387096774194,
+     "recall_ci": [
+      0.23076923076923078,
+      0.48484848484848486
+     ],
+     "precision": 0.3793103448275862,
+     "precision_ci": [
+      0.2444308943089431,
+      0.5185185185185185
+     ],
+     "boot_reps_with_support": 10000
+    },
+    "stove": {
+     "support": 35,
+     "n_predicted": 34,
+     "recall": 0.9428571428571428,
+     "recall_ci": [
+      0.8529411764705882,
+      1.0
+     ],
+     "precision": 0.9705882352941176,
+     "precision_ci": [
+      0.9024390243902439,
+      1.0
+     ],
+     "boot_reps_with_support": 10000
+    },
+    "bed": {
+     "support": 58,
+     "n_predicted": 53,
+     "recall": 0.9137931034482759,
+     "recall_ci": [
+      0.8181818181818182,
+      0.9836065573770492
+     ],
+     "precision": 1.0,
+     "precision_ci": [
+      1.0,
+      1.0
+     ],
+     "boot_reps_with_support": 10000
+    },
+    "sink": {
+     "support": 107,
+     "n_predicted": 109,
+     "recall": 0.9906542056074766,
+     "recall_ci": [
+      0.9690721649484536,
+      1.0
+     ],
+     "precision": 0.9724770642201835,
+     "precision_ci": [
+      0.9396551724137931,
+      1.0
+     ],
+     "boot_reps_with_support": 10000
+    },
+    "washer": {
+     "support": 38,
+     "n_predicted": 26,
+     "recall": 0.3684210526315789,
+     "recall_ci": [
+      0.21621621621621623,
+      0.5294417767106838
+     ],
+     "precision": 0.5384615384615384,
+     "precision_ci": [
+      0.3333333333333333,
+      0.7407407407407407
+     ],
+     "boot_reps_with_support": 10000
+    },
+    "toilet": {
+     "support": 38,
+     "n_predicted": 42,
+     "recall": 0.631578947368421,
+     "recall_ci": [
+      0.46875,
+      0.7894736842105263
+     ],
+     "precision": 0.5714285714285714,
+     "precision_ci": [
+      0.43243243243243246,
+      0.7115384615384616
+     ],
+     "boot_reps_with_support": 10000
+    },
+    "bathtub": {
+     "support": 33,
+     "n_predicted": 35,
+     "recall": 0.9393939393939394,
+     "recall_ci": [
+      0.84375,
+      1.0
+     ],
+     "precision": 0.8857142857142857,
+     "precision_ci": [
+      0.7692307692307693,
+      0.9743589743589743
+     ],
+     "boot_reps_with_support": 10000
+    },
+    "oven": {
+     "support": 57,
+     "n_predicted": 58,
+     "recall": 0.6140350877192983,
+     "recall_ci": [
+      0.4915254237288136,
+      0.7307692307692307
+     ],
+     "precision": 0.603448275862069,
+     "precision_ci": [
+      0.5,
+      0.7101544622425628
+     ],
+     "boot_reps_with_support": 10000
+    },
+    "dishwasher": {
+     "support": 8,
+     "n_predicted": 0,
+     "recall": 0.0,
+     "recall_ci": [
+      0.0,
+      0.0
+     ],
+     "precision": null,
+     "precision_ci": [
+      null,
+      null
+     ],
+     "boot_reps_with_support": 9998
+    },
+    "fireplace": {
+     "support": 19,
+     "n_predicted": 20,
+     "recall": 0.7368421052631579,
+     "recall_ci": [
+      0.5,
+      0.9473684210526315
+     ],
+     "precision": 0.7,
+     "precision_ci": [
+      0.5,
+      0.8888888888888888
+     ],
+     "boot_reps_with_support": 10000
+    },
+    "stool": {
+     "support": 64,
+     "n_predicted": 54,
+     "recall": 0.53125,
+     "recall_ci": [
+      0.38235294117647056,
+      0.6857142857142857
+     ],
+     "precision": 0.6296296296296297,
+     "precision_ci": [
+      0.49090051457975986,
+      0.7647058823529411
+     ],
+     "boot_reps_with_support": 10000
+    },
+    "chair": {
+     "support": 276,
+     "n_predicted": 306,
+     "recall": 0.822463768115942,
+     "recall_ci": [
+      0.7552433044134289,
+      0.87890625
+     ],
+     "precision": 0.7418300653594772,
+     "precision_ci": [
+      0.6790112067787345,
+      0.7966706349206348
+     ],
+     "boot_reps_with_support": 10000
+    },
+    "table": {
+     "support": 207,
+     "n_predicted": 232,
+     "recall": 0.6038647342995169,
+     "recall_ci": [
+      0.5368421052631579,
+      0.6716417910447762
+     ],
+     "precision": 0.5387931034482759,
+     "precision_ci": [
+      0.48174931360075,
+      0.5956521739130435
+     ],
+     "boot_reps_with_support": 10000
+    },
+    "tv_monitor": {
+     "support": 92,
+     "n_predicted": 92,
+     "recall": 0.9891304347826086,
+     "recall_ci": [
+      0.9651162790697675,
+      1.0
+     ],
+     "precision": 0.9891304347826086,
+     "precision_ci": [
+      0.9647058823529412,
+      1.0
+     ],
+     "boot_reps_with_support": 10000
+    },
+    "sofa": {
+     "support": 129,
+     "n_predicted": 122,
+     "recall": 0.7674418604651163,
+     "recall_ci": [
+      0.6854838709677419,
+      0.8434797397219758
+     ],
+     "precision": 0.8114754098360656,
+     "precision_ci": [
+      0.7373715973292244,
+      0.8809523809523809
+     ],
+     "boot_reps_with_support": 10000
+    }
+   },
+   "room_level": {
+    "bedroom (bed)": {
+     "n_scenes": 183,
+     "n_true": 54,
+     "n_predicted": 50,
+     "n_true_positive": 50,
+     "prevalence": 0.29508196721311475,
+     "precision": 1.0,
+     "precision_ci": [
+      1.0,
+      1.0
+     ],
+     "recall": 0.9259259259259259,
+     "recall_ci": [
+      0.8461538461538461,
+      0.9830508474576272
+     ]
+    },
+    "bathroom (toilet or bathtub)": {
+     "n_scenes": 183,
+     "n_true": 43,
+     "n_predicted": 56,
+     "n_true_positive": 40,
+     "prevalence": 0.23497267759562843,
+     "precision": 0.7142857142857143,
+     "precision_ci": [
+      0.5961538461538461,
+      0.8292682926829268
+     ],
+     "recall": 0.9302325581395349,
+     "recall_ci": [
+      0.8461538461538461,
+      1.0
+     ]
+    }
+   }
+  }
+ },
+ "context_check": {
+  "q0.50": {
+   "per_seed": [
+    {
+     "accuracy": 0.7567968363816114,
+     "accuracy_ci": [
+      0.7334281077587131,
+      0.7783559286793391
+     ],
+     "macro_f1": 0.6766981366857372,
+     "macro_f1_ci": [
+      0.6499949655270577,
+      0.700028373327102
+     ],
+     "per_class": {
+      "cabinet": {
+       "support": 772,
+       "n_predicted": 797,
+       "recall": 0.8160621761658031,
+       "recall_ci": [
+        0.7848907895637425,
+        0.8462415246986856
+       ],
+       "precision": 0.7904642409033877,
+       "precision_ci": [
+        0.7567550352900672,
+        0.8215723219734797
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "refrigerator": {
+       "support": 28,
+       "n_predicted": 33,
+       "recall": 0.8214285714285714,
+       "recall_ci": [
+        0.6764705882352942,
+        0.9565217391304348
+       ],
+       "precision": 0.696969696969697,
+       "precision_ci": [
+        0.5454545454545454,
+        0.8387419354838705
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "shelf": {
+       "support": 62,
+       "n_predicted": 36,
+       "recall": 0.16129032258064516,
+       "recall_ci": [
+        0.07936507936507936,
+        0.25
+       ],
+       "precision": 0.2777777777777778,
+       "precision_ci": [
+        0.14285714285714285,
+        0.42857142857142855
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "stove": {
+       "support": 35,
+       "n_predicted": 35,
+       "recall": 0.8857142857142857,
+       "recall_ci": [
+        0.7666666666666667,
+        0.9736842105263158
+       ],
+       "precision": 0.8857142857142857,
+       "precision_ci": [
+        0.7714136904761906,
+        0.9736842105263158
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "bed": {
+       "support": 58,
+       "n_predicted": 52,
+       "recall": 0.896551724137931,
+       "recall_ci": [
+        0.8135593220338984,
+        0.9666666666666667
+       ],
+       "precision": 1.0,
+       "precision_ci": [
+        1.0,
+        1.0
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "sink": {
+       "support": 107,
+       "n_predicted": 117,
+       "recall": 0.9626168224299065,
+       "recall_ci": [
+        0.9223300970873787,
+        0.9915254237288136
+       ],
+       "precision": 0.8803418803418803,
+       "precision_ci": [
+        0.811965811965812,
+        0.9401709401709402
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "washer": {
+       "support": 38,
+       "n_predicted": 23,
+       "recall": 0.2894736842105263,
+       "recall_ci": [
+        0.15555555555555556,
+        0.4358974358974359
+       ],
+       "precision": 0.4782608695652174,
+       "precision_ci": [
+        0.3103448275862069,
+        0.6666666666666666
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "toilet": {
+       "support": 38,
+       "n_predicted": 46,
+       "recall": 0.868421052631579,
+       "recall_ci": [
+        0.75,
+        0.9714285714285714
+       ],
+       "precision": 0.717391304347826,
+       "precision_ci": [
+        0.5952380952380952,
+        0.8378378378378378
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "bathtub": {
+       "support": 33,
+       "n_predicted": 33,
+       "recall": 0.9090909090909091,
+       "recall_ci": [
+        0.8,
+        1.0
+       ],
+       "precision": 0.9090909090909091,
+       "precision_ci": [
+        0.8,
+        1.0
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "oven": {
+       "support": 57,
+       "n_predicted": 58,
+       "recall": 0.7017543859649122,
+       "recall_ci": [
+        0.5810701830863121,
+        0.8163265306122449
+       ],
+       "precision": 0.6896551724137931,
+       "precision_ci": [
+        0.58,
+        0.8035714285714286
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "dishwasher": {
+       "support": 8,
+       "n_predicted": 2,
+       "recall": 0.0,
+       "recall_ci": [
+        0.0,
+        0.0
+       ],
+       "precision": 0.0,
+       "precision_ci": [
+        0.0,
+        0.0
+       ],
+       "boot_reps_with_support": 9998
+      },
+      "fireplace": {
+       "support": 19,
+       "n_predicted": 19,
+       "recall": 0.7368421052631579,
+       "recall_ci": [
+        0.5384615384615384,
+        0.9285714285714286
+       ],
+       "precision": 0.7368421052631579,
+       "precision_ci": [
+        0.5216956521739131,
+        0.9285714285714286
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "stool": {
+       "support": 64,
+       "n_predicted": 49,
+       "recall": 0.46875,
+       "recall_ci": [
+        0.3333333333333333,
+        0.6101930320150656
+       ],
+       "precision": 0.6122448979591837,
+       "precision_ci": [
+        0.46938775510204084,
+        0.7619047619047619
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "chair": {
+       "support": 276,
+       "n_predicted": 294,
+       "recall": 0.8115942028985508,
+       "recall_ci": [
+        0.7472527472527473,
+        0.8666666666666667
+       ],
+       "precision": 0.7619047619047619,
+       "precision_ci": [
+        0.7007866559293724,
+        0.8169944949588668
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "table": {
+       "support": 207,
+       "n_predicted": 199,
+       "recall": 0.5845410628019324,
+       "recall_ci": [
+        0.5185142711518858,
+        0.649746192893401
+       ],
+       "precision": 0.6080402010050251,
+       "precision_ci": [
+        0.5463917525773195,
+        0.6736870250492542
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "tv_monitor": {
+       "support": 92,
+       "n_predicted": 92,
+       "recall": 0.8043478260869565,
+       "recall_ci": [
+        0.709991935483871,
+        0.891566265060241
+       ],
+       "precision": 0.8043478260869565,
+       "precision_ci": [
+        0.71875,
+        0.8854166666666666
+       ],
+       "boot_reps_with_support": 10000
+      },
+      "sofa": {
+       "support": 129,
+       "n_predicted": 138,
+       "recall": 0.813953488372093,
+       "recall_ci": [
+        0.75,
+        0.8740740740740741
+       ],
+       "precision": 0.7608695652173914,
+       "precision_ci": [
+        0.6736111111111112,
+        0.8450704225352113
+       ],
+       "boot_reps_with_support": 10000
+      }
+     },
+     "room_level": {
+      "bedroom (bed)": {
+       "n_scenes": 183,
+       "n_true": 54,
+       "n_predicted": 49,
+       "n_true_positive": 49,
+       "prevalence": 0.29508196721311475,
+       "precision": 1.0,
+       "precision_ci": [
+        1.0,
+        1.0
+       ],
+       "recall": 0.9074074074074074,
+       "recall_ci": [
+        0.8235294117647058,
+        0.9796020408163264
+       ]
+      },
+      "bathroom (toilet or bathtub)": {
+       "n_scenes": 183,
+       "n_true": 43,
+       "n_predicted": 45,
+       "n_true_positive": 37,
+       "prevalence": 0.23497267759562843,
+       "precision": 0.8222222222222222,
+       "precision_ci": [
+        0.7037037037037037,
+        0.9302325581395349
+       ],
+       "recall": 0.8604651162790697,
+       "recall_ci": [
+        0.7450980392156863,
+        0.9555555555555556
+       ]
+      }
+     },
+     "seed": 0,
+     "train_log": [
+      {
+       "epoch": 1,
+       "train_loss": 1.8178079315996545,
+       "val_acc": 0.5531050493325594
+      },
+      {
+       "epoch": 2,
+       "train_loss": 1.2891124768519964,
+       "val_acc": 0.6132714258076998
+      },
+      {
+       "epoch": 3,
+       "train_loss": 1.1387498571178105,
+       "val_acc": 0.6254594699168118
+      },
+      {
+       "epoch": 4,
+       "train_loss": 1.064036753233962,
+       "val_acc": 0.6678274327722964
+      },
+      {
+       "epoch": 5,
+       "train_loss": 1.0204162743147902,
+       "val_acc": 0.6720835751596054
+      },
+      {
+       "epoch": 6,
+       "train_loss": 0.9773703968431068,
+       "val_acc": 0.6929773650609402
+      },
+      {
+       "epoch": 7,
+       "train_loss": 0.9468159469093863,
+       "val_acc": 0.697813890501064
+      },
+      {
+       "epoch": 8,
+       "train_loss": 0.9256694734565855,
+       "val_acc": 0.71406461597988
+      },
+      {
+       "epoch": 9,
+       "train_loss": 0.911424038447733,
+       "val_acc": 0.705745792222867
+      },
+      {
+       "epoch": 10,
+       "train_loss": 0.8819543644199221,
+       "val_acc": 0.7179338363319792
+      },
+      {
+       "epoch": 11,
+       "train_loss": 0.8658382779969944,
+       "val_acc": 0.730508802476301
+      },
+      {
+       "epoch": 12,
+       "train_loss": 0.8490340883337607,
+       "val_acc": 0.7233507448249178
+      },
+      {
+       "epoch": 13,
+       "train_loss": 0.830688763791182,
+       "val_acc": 0.7252853550009674
+      },
+      {
+       "epoch": 14,
+       "train_loss": 0.8241885144879498,
+       "val_acc": 0.7339911007931902
+      },
+      {
+       "epoch": 15,
+       "train_loss": 0.8083133772602231,
+       "val_acc": 0.7359257109692396
+      },
+      {
+       "epoch": 16,
+       "train_loss": 0.7887239043168196,
+       "val_acc": 0.7394080092861288
+      },
+      {
+       "epoch": 17,
+       "train_loss": 0.782908580434604,
+       "val_acc": 0.7378603211452892
+      },
+      {
+       "epoch": 18,
+       "train_loss": 0.7686776945910115,
+       "val_acc": 0.7411491584445734
+      },
+      {
+       "epoch": 19,
+       "train_loss": 0.7633322036172462,
+       "val_acc": 0.7314761075643258
+      },
+      {
+       "epoch": 20,
+       "train_loss": 0.7621027644224992,
+       "val_acc": 0.7450183787966724
+      },
+      {
+       "epoch": 21,
+       "train_loss": 0.7435758794386556,
+       "val_acc": 0.7423099245502032
+      },
+      {
+       "epoch": 22,
+       "train_loss": 0.7350860303781164,
+       "val_acc": 0.7376668601276842
+      },
+      {
+       "epoch": 23,
+       "train_loss": 0.7301304293429758,
+       "val_acc": 0.738634165215709
+      },
+      {
+       "epoch": 24,
+       "train_loss": 0.7167754656686558,
+       "val_acc": 0.7496614432191914
+      },
+      {
+       "epoch": 25,
+       "train_loss": 0.7189240741917468,
+       "val_acc": 0.747146449990327
+      },
+      {
+       "epoch": 26,
+       "train_loss": 0.7107926109644371,
+       "val_acc": 0.7448249177790676
+      },
+      {
+       "epoch": 27,
+       "train_loss": 0.7007229689538009,
+       "val_acc": 0.7485006771135616
+      },
+      {
+       "epoch": 28,
+       "train_loss": 0.694538764831588,
+       "val_acc": 0.746952988972722
+      },
+      {
+       "epoch": 29,
+       "train_loss": 0.6929623090376066,
+       "val_acc": 0.7523698974656606
+      },
+      {
+       "epoch": 30,
+       "train_loss": 0.6764912211050199,
+       "val_acc": 0.7479202940607468
+      },
+      {
+       "epoch": 31,
+       "train_loss": 0.6787717483175082,
+       "val_acc": 0.7479202940607468
+      },
+      {
+       "epoch": 32,
+       "train_loss": 0.6687701241237911,
+       "val_acc": 0.7498549042367962
+      },
+      {
+       "epoch": 33,
+       "train_loss": 0.6606852292545199,
+       "val_acc": 0.7500483652544012
+      },
+      {
+       "epoch": 34,
+       "train_loss": 0.6547182793692341,
+       "val_acc": 0.7485006771135616
+      },
+      {
+       "epoch": 35,
+       "train_loss": 0.657385203782029,
+       "val_acc": 0.7492745211839814
+      },
+      {
+       "epoch": 36,
+       "train_loss": 0.6482647272545522,
+       "val_acc": 0.7459856838846972
+      },
+      {
+       "epoch": 37,
+       "train_loss": 0.6442324322039686,
+       "val_acc": 0.750628748307216
+      },
+      {
+       "epoch": 38,
+       "train_loss": 0.6383583855441236,
+       "val_acc": 0.7479202940607468
+      },
+      {
+       "epoch": 39,
+       "train_loss": 0.6340717631062185,
+       "val_acc": 0.7519829754304508
+      },
+      {
+       "epoch": 40,
+       "train_loss": 0.6257966543276479,
+       "val_acc": 0.7543045076417102
+      },
+      {
+       "epoch": 41,
+       "train_loss": 0.631009440487764,
+       "val_acc": 0.7498549042367962
+      },
+      {
+       "epoch": 42,
+       "train_loss": 0.6295421203290383,
+       "val_acc": 0.7525633584832656
+      },
+      {
+       "epoch": 43,
+       "train_loss": 0.620325542810395,
+       "val_acc": 0.7525633584832656
+      },
+      {
+       "epoch": 44,
+       "train_loss": 0.6089151980370049,
+       "val_acc": 0.7488875991487716
+      },
+      {
+       "epoch": 45,
+       "train_loss": 0.6050993152490751,
+       "val_acc": 0.746566066937512
+      },
+      {
+       "epoch": 46,
+       "train_loss": 0.6000701590316502,
+       "val_acc": 0.7525633584832656
+      },
+      {
+       "epoch": 47,
+       "train_loss": 0.6006698969780929,
+       "val_acc": 0.7537241245888954
+      },
+      {
+       "epoch": 48,
+       "train_loss": 0.59563976385462,
+       "val_acc": 0.7515960533952408
+      },
+      {
+       "epoch": 49,
+       "train_loss": 0.5946154556875154,
+       "val_acc": 0.7521764364480558
+      },
+      {
+       "epoch": 50,
+       "train_loss": 0.5860779908463711,
+       "val_acc": 0.754884890694525
+      },
+      {
+       "epoch": 51,
+       "train_loss": 0.5873934875323078,
+       "val_acc": 0.7562391178177598
+      },
+      {
+       "epoch": 52,
+       "train_loss": 0.5785902726837969,
+       "val_acc": 0.7568195008705746
+      },
+      {
+       "epoch": 53,
+       "train_loss": 0.5801171446879079,
+       "val_acc": 0.7531437415360804
+      },
+      {
+       "epoch": 54,
+       "train_loss": 0.5727550049466411,
+       "val_acc": 0.7537241245888954
+      },
+      {
+       "epoch": 55,
+       "train_loss": 0.5653261033099467,
+       "val_acc": 0.7525633584832656
+      },
+      {
+       "epoch": 56,
+       "train_loss": 0.5706503578997034,
+       "val_acc": 0.754884890694525
+      },
+      {
+       "epoch": 57,
+       "train_loss": 0.5624238897965649,
+       "val_acc": 0.7490810601663764
+      },
+      {
+       "epoch": 58,
+       "train_loss": 0.5600081517940431,
+       "val_acc": 0.7562391178177598
+      },
+      {
+       "epoch": 59,
+       "train_loss": 0.5615468520348467,
+       "val_acc": 0.7517895144128458
+      },
+      {
+       "epoch": 60,
+       "train_loss": 0.5607758199605416,
+       "val_acc": 0.7531437415360804
+      },
+      {
+       "epoch": 61,
+       "train_loss": 0.5541775718214005,
+       "val_acc": 0.7535306635712904
+      },
+      {
+       "epoch": 62,
+       "train_loss": 0.5531399785064337,
+       "val_acc": 0.7558521957825498
+      },
+      {
+       "epoch": 63,
+       "train_loss": 0.5570795909156949,
+       "val_acc": 0.7527568195008706
+      },
+      {
+       "epoch": 64,
+       "train_loss": 0.553595850082833,
+       "val_acc": 0.75546527374734
+      },
+      {
+       "epoch": 65,
+       "train_loss": 0.5527902698422981,
+       "val_acc": 0.7544979686593152
+      },
+      {
+       "epoch": 66,
+       "train_loss": 0.5497797162044705,
+       "val_acc": 0.7533372025536854
+      },
+      {
+       "epoch": 67,
+       "train_loss": 0.5509851614790638,
+       "val_acc": 0.7541110466241052
+      },
+      {
+       "epoch": 68,
+       "train_loss": 0.5460317550212379,
+       "val_acc": 0.7546914296769202
+      },
+      {
+       "epoch": 69,
+       "train_loss": 0.5491050730540058,
+       "val_acc": 0.7579802669762042
+      },
+      {
+       "epoch": 70,
+       "train_loss": 0.5444329031339781,
+       "val_acc": 0.754884890694525
+      },
+      {
+       "epoch": 71,
+       "train_loss": 0.537963516834214,
+       "val_acc": 0.7558521957825498
+      },
+      {
+       "epoch": 72,
+       "train_loss": 0.5416692319348102,
+       "val_acc": 0.7558521957825498
+      },
+      {
+       "epoch": 73,
+       "train_loss": 0.5469817448788741,
+       "val_acc": 0.7544979686593152
+      },
+      {
+       "epoch": 74,
+       "train_loss": 0.5415430026730215,
+       "val_acc": 0.754884890694525
+      },
+      {
+       "epoch": 75,
+       "train_loss": 0.5403934696058589,
+       "val_acc": 0.7556587347649448
+      },
+      {
+       "epoch": 76,
+       "train_loss": 0.541668675781235,
+       "val_acc": 0.7560456568001548
+      },
+      {
+       "epoch": 77,
+       "train_loss": 0.5445116103634121,
+       "val_acc": 0.755271812729735
+      },
+      {
+       "epoch": 78,
+       "train_loss": 0.5360563916014874,
+       "val_acc": 0.755271812729735
+      },
+      {
+       "epoch": 79,
+       "train_loss": 0.5433941530430411,
+       "val_acc": 0.755271812729735
+      },
+      {
+       "epoch": 80,
+       "train_loss": 0.5378459957171613,
+       "val_acc": 0.755271812729735
+      }
+     ]
+    }
+   ],
+   "accuracy": 0.7567968363816114,
+   "accuracy_ci": [
+    0.7334281077587131,
+    0.7783559286793391
+   ],
+   "macro_f1": 0.6766981366857372,
+   "macro_f1_ci": [
+    0.6499949655270577,
+    0.700028373327102
+   ],
+   "per_class": {
+    "cabinet": {
+     "support": 772,
+     "n_predicted": 797,
+     "recall": 0.8160621761658031,
+     "recall_ci": [
+      0.7848907895637425,
+      0.8462415246986856
+     ],
+     "precision": 0.7904642409033877,
+     "precision_ci": [
+      0.7567550352900672,
+      0.8215723219734797
+     ],
+     "boot_reps_with_support": 10000
+    },
+    "refrigerator": {
+     "support": 28,
+     "n_predicted": 33,
+     "recall": 0.8214285714285714,
+     "recall_ci": [
+      0.6764705882352942,
+      0.9565217391304348
+     ],
+     "precision": 0.696969696969697,
+     "precision_ci": [
+      0.5454545454545454,
+      0.8387419354838705
+     ],
+     "boot_reps_with_support": 10000
+    },
+    "shelf": {
+     "support": 62,
+     "n_predicted": 36,
+     "recall": 0.16129032258064516,
+     "recall_ci": [
+      0.07936507936507936,
+      0.25
+     ],
+     "precision": 0.2777777777777778,
+     "precision_ci": [
+      0.14285714285714285,
+      0.42857142857142855
+     ],
+     "boot_reps_with_support": 10000
+    },
+    "stove": {
+     "support": 35,
+     "n_predicted": 35,
+     "recall": 0.8857142857142857,
+     "recall_ci": [
+      0.7666666666666667,
+      0.9736842105263158
+     ],
+     "precision": 0.8857142857142857,
+     "precision_ci": [
+      0.7714136904761906,
+      0.9736842105263158
+     ],
+     "boot_reps_with_support": 10000
+    },
+    "bed": {
+     "support": 58,
+     "n_predicted": 52,
+     "recall": 0.896551724137931,
+     "recall_ci": [
+      0.8135593220338984,
+      0.9666666666666667
+     ],
+     "precision": 1.0,
+     "precision_ci": [
+      1.0,
+      1.0
+     ],
+     "boot_reps_with_support": 10000
+    },
+    "sink": {
+     "support": 107,
+     "n_predicted": 117,
+     "recall": 0.9626168224299065,
+     "recall_ci": [
+      0.9223300970873787,
+      0.9915254237288136
+     ],
+     "precision": 0.8803418803418803,
+     "precision_ci": [
+      0.811965811965812,
+      0.9401709401709402
+     ],
+     "boot_reps_with_support": 10000
+    },
+    "washer": {
+     "support": 38,
+     "n_predicted": 23,
+     "recall": 0.2894736842105263,
+     "recall_ci": [
+      0.15555555555555556,
+      0.4358974358974359
+     ],
+     "precision": 0.4782608695652174,
+     "precision_ci": [
+      0.3103448275862069,
+      0.6666666666666666
+     ],
+     "boot_reps_with_support": 10000
+    },
+    "toilet": {
+     "support": 38,
+     "n_predicted": 46,
+     "recall": 0.868421052631579,
+     "recall_ci": [
+      0.75,
+      0.9714285714285714
+     ],
+     "precision": 0.717391304347826,
+     "precision_ci": [
+      0.5952380952380952,
+      0.8378378378378378
+     ],
+     "boot_reps_with_support": 10000
+    },
+    "bathtub": {
+     "support": 33,
+     "n_predicted": 33,
+     "recall": 0.9090909090909091,
+     "recall_ci": [
+      0.8,
+      1.0
+     ],
+     "precision": 0.9090909090909091,
+     "precision_ci": [
+      0.8,
+      1.0
+     ],
+     "boot_reps_with_support": 10000
+    },
+    "oven": {
+     "support": 57,
+     "n_predicted": 58,
+     "recall": 0.7017543859649122,
+     "recall_ci": [
+      0.5810701830863121,
+      0.8163265306122449
+     ],
+     "precision": 0.6896551724137931,
+     "precision_ci": [
+      0.58,
+      0.8035714285714286
+     ],
+     "boot_reps_with_support": 10000
+    },
+    "dishwasher": {
+     "support": 8,
+     "n_predicted": 2,
+     "recall": 0.0,
+     "recall_ci": [
+      0.0,
+      0.0
+     ],
+     "precision": 0.0,
+     "precision_ci": [
+      0.0,
+      0.0
+     ],
+     "boot_reps_with_support": 9998
+    },
+    "fireplace": {
+     "support": 19,
+     "n_predicted": 19,
+     "recall": 0.7368421052631579,
+     "recall_ci": [
+      0.5384615384615384,
+      0.9285714285714286
+     ],
+     "precision": 0.7368421052631579,
+     "precision_ci": [
+      0.5216956521739131,
+      0.9285714285714286
+     ],
+     "boot_reps_with_support": 10000
+    },
+    "stool": {
+     "support": 64,
+     "n_predicted": 49,
+     "recall": 0.46875,
+     "recall_ci": [
+      0.3333333333333333,
+      0.6101930320150656
+     ],
+     "precision": 0.6122448979591837,
+     "precision_ci": [
+      0.46938775510204084,
+      0.7619047619047619
+     ],
+     "boot_reps_with_support": 10000
+    },
+    "chair": {
+     "support": 276,
+     "n_predicted": 294,
+     "recall": 0.8115942028985508,
+     "recall_ci": [
+      0.7472527472527473,
+      0.8666666666666667
+     ],
+     "precision": 0.7619047619047619,
+     "precision_ci": [
+      0.7007866559293724,
+      0.8169944949588668
+     ],
+     "boot_reps_with_support": 10000
+    },
+    "table": {
+     "support": 207,
+     "n_predicted": 199,
+     "recall": 0.5845410628019324,
+     "recall_ci": [
+      0.5185142711518858,
+      0.649746192893401
+     ],
+     "precision": 0.6080402010050251,
+     "precision_ci": [
+      0.5463917525773195,
+      0.6736870250492542
+     ],
+     "boot_reps_with_support": 10000
+    },
+    "tv_monitor": {
+     "support": 92,
+     "n_predicted": 92,
+     "recall": 0.8043478260869565,
+     "recall_ci": [
+      0.709991935483871,
+      0.891566265060241
+     ],
+     "precision": 0.8043478260869565,
+     "precision_ci": [
+      0.71875,
+      0.8854166666666666
+     ],
+     "boot_reps_with_support": 10000
+    },
+    "sofa": {
+     "support": 129,
+     "n_predicted": 138,
+     "recall": 0.813953488372093,
+     "recall_ci": [
+      0.75,
+      0.8740740740740741
+     ],
+     "precision": 0.7608695652173914,
+     "precision_ci": [
+      0.6736111111111112,
+      0.8450704225352113
+     ],
+     "boot_reps_with_support": 10000
+    }
+   },
+   "room_level": {
+    "bedroom (bed)": {
+     "n_scenes": 183,
+     "n_true": 54,
+     "n_predicted": 49,
+     "n_true_positive": 49,
+     "prevalence": 0.29508196721311475,
+     "precision": 1.0,
+     "precision_ci": [
+      1.0,
+      1.0
+     ],
+     "recall": 0.9074074074074074,
+     "recall_ci": [
+      0.8235294117647058,
+      0.9796020408163264
+     ]
+    },
+    "bathroom (toilet or bathtub)": {
+     "n_scenes": 183,
+     "n_true": 43,
+     "n_predicted": 45,
+     "n_true_positive": 37,
+     "prevalence": 0.23497267759562843,
+     "precision": 0.8222222222222222,
+     "precision_ci": [
+      0.7037037037037037,
+      0.9302325581395349
+     ],
+     "recall": 0.8604651162790697,
+     "recall_ci": [
+      0.7450980392156863,
+      0.9555555555555556
+     ]
+    }
+   }
+  }
+ },
+ "runtime_s": 980.062319278717
+}

@@ -1,0 +1,90 @@
+Room study (label hiding x geometry quantization), ARKitScenes 3DOD boxes
+Analysis plan, frozen 2026-11-08 (local time) BEFORE any classifier was trained or any test-split result was seen.
+Choices below that the task specification left open are marked [choice]. analysis.py records the sha256 of this
+file in results/rooms.json.
+
+QUESTION (from the task, unchanged): When a room's labeled furniture volumes are released with their labels
+generalized to OTHER (label hiding), can an attacker recover each volume's hidden label from its geometry alone, and how
+much does coarsening the geometry (quantization) reduce that?
+
+DATA
+- Official threedod/3dod_train_val_splits.csv (5,047 videos: 4,498 Training, 549 Validation). Only the per-video
+  {video_id}_3dod_annotation.json files (box annotations), fetched by fetch_arkitscenes.py.
+- Box geometry: segments.obbAligned (centroid, axesLengths, normalizedAxes), the representation the official
+  loader (tenFpsDataLoader.extract_gt) and visualizer (show_3d_bbox_annotation.py) read. Units: metres.
+- Labels: the official loader's normalization (replace " ", "-", "/" by "_"); keep the 17 official classes; count
+  and drop anything else.
+- [choice] A video is excluded if its annotation has skipped == true (as the official data_prepare_offline.py
+  does) or has no valid box. A box is invalid if any value is non-finite, any extent <= 0, or normalizedAxes is
+  not orthonormal (max |R R^T - I| > 1e-3). Counts are reported.
+
+UP AXIS (checked, not assumed)
+- Documentation: the official box code rotates boxes about z (boxes_to_corners_3d -> rotate_points_along_z) and
+  the visualizer sets the camera view-up to (0.1, 0, 1). The tool-frame representation (segments.obb) is y-up with
+  dominantNormal (0, 1, 0), the ARKit gravity convention.
+- Data: (a) for every box, the angle between each world axis and the nearest box axis; the up axis is the world
+  axis that is (to within 1 degree) a box axis for at least 99% of boxes; (b) the sign is the one under which box
+  bottoms cluster at a common floor level: per video, the fraction of boxes whose bottom lies within 5 cm of the
+  lowest bottom versus the fraction whose top lies within 5 cm of the highest top (the opposite-sign "floor");
+  (c) sanity check by class (not used for any feature): median base height of floor-standing classes (bed, sofa,
+  toilet, bathtub, refrigerator) should be near 0 and tv_monitor higher.
+
+FEATURES (per box; one example per annotated box)
+- Vertical extent = the extent of the box axis most aligned with up; the other two extents sorted into
+  (largest horizontal, smaller horizontal).
+- Base height = the box's lowest corner along up minus the video's floor.
+- Floor = the lowest box bottom (lowest corner along up) over all valid boxes of that video, as specified. No
+  better documented floor estimate exists in the annotation files; the mesh and trajectory are not used.
+- Primary feature set = (largest horizontal, smaller horizontal, vertical, base height). Secondary = the three
+  extents only. Baseline = base height only.
+
+LEAKAGE CONTROL
+- Scene = visit_id. Videos are assigned to scenes from the official CSV. Split by scene, never by video.
+- Training = official Training fold; test = official Validation fold.
+- Any visit_id present in both folds is dropped from TRAINING (its validation videos stay in test). Videos whose
+  visit_id is NA cannot be assigned to a scene, so they cannot be checked for overlap: [choice] they are dropped
+  from training (all 8 are Training-fold).
+- [choice] Deduplication: the test set keeps ONE video per test scene, the eligible video with the lowest
+  video_id (deterministic, label-blind). Training keeps all eligible videos of every training scene: repeated
+  boxes there are separate annotations of training-scene objects and cannot leak into test, because no
+  training scene is a test scene. Pre-specified sensitivity check: RF trained on one video per training scene
+  (lowest video_id), primary features, raw and 0.25 m.
+
+CONDITIONS (applied identically to every feature, in training and test; the attacker is retrained per condition)
+- raw.
+- Quantization q_s(v) = s * floor(v / s + 1e-9), s = 0.10, 0.25, 0.50 m.
+- Quantization at 0.25 m plus jitter: q_0.25(v) + u, u ~ Uniform(-0.125, +0.125) m, independent per feature and box.
+  Training draws from numpy default_rng(1001), test draws from default_rng(1002) (drawn in the fixed order of
+  the training and test tables).
+- Supplementary, not in the specification (added and labeled as such): dithered quantization
+  q_0.25(v + u), u ~ Uniform(-0.125, +0.125), rngs 2001 (training) and 2002 (test). Reason: jitter added after
+  quantization can be removed by rounding to the 0.25 m grid, so a defense-aware attacker should be unaffected;
+  dithering before quantization randomizes the bin edges instead.
+
+ATTACKERS (hyperparameters fixed here; no tuning on the test split; nothing is tuned at all)
+- Primary: RandomForestClassifier(n_estimators=500, max_features="sqrt", min_samples_leaf=1, random_state=0,
+  n_jobs=40) (scikit-learn), the same settings as the body-motion pilot.
+- Secondary (pre-specified robustness check): HistGradientBoostingClassifier(learning_rate=0.05, max_iter=300,
+  max_leaf_nodes=31, min_samples_leaf=20, l2_regularization=0.0, early_stopping=False, random_state=0).
+- Baselines: majority class (most frequent training label); the same RF given base height only (under each
+  condition's processing).
+- Headline numbers are the primary attacker on the primary feature set; the secondary attacker is reported
+  next to it.
+
+METRICS AND UNCERTAINTY
+- Top-1 accuracy and macro-F1 (sklearn convention: mean F1 over the classes present in the true or predicted
+  labels of the evaluated sample; F1 = 0 when undefined) on the test boxes.
+- 95% percentile bootstrap CIs, 10,000 resamples of test scenes with replacement (clustered; all boxes of a
+  resampled scene enter together), numpy default_rng(20261108); models are not refit. Paired differences between
+  conditions use the same resamples.
+- Per-class recall (with the same CIs) for bed, sofa, table, chair, toilet, bathtub in the raw condition (all
+  classes and conditions go to the JSON).
+- Room-level consequence (secondary): per test scene, predicted bedroom = some box predicted bed; predicted
+  bathroom = some box predicted toilet or bathtub; truth from the true labels. Precision and recall with the same
+  scene bootstrap, raw and 0.25 m, primary features, both attackers; prevalence reported alongside.
+
+DIAGNOSTICS (descriptive, do not change the analysis)
+- Counts of videos, scenes and boxes per split and class; dropped items by reason.
+- Whether box uids repeat across the videos of a scene.
+- Venue-level leakage cannot be checked (no venue id is released). Label-free hint: Training videos whose
+  nearest video_ids on both sides are Validation videos.

@@ -1,0 +1,3744 @@
+{
+ "note": "level sweep (neural/SWEEP_PLAN.md); post hoc; aggregate results only",
+ "sweep_plan_sha256": "cd98def9650f250fc3e6b266181d4de2491f28d2f622b07f99b40e206d708c7b",
+ "steps_m": [
+  0.05,
+  0.1,
+  0.25,
+  0.5,
+  0.75,
+  1.0
+ ],
+ "results": {
+  "q0.05": {
+   "RF": {
+    "accuracy": 0.7256549678695008,
+    "accuracy_ci": [
+     0.7055128102542612,
+     0.7452086663833883
+    ],
+    "macro_f1": 0.6753951824883103,
+    "macro_f1_ci": [
+     0.6518207395983621,
+     0.6954191652741945
+    ],
+    "per_class": {
+     "cabinet": {
+      "support": 772,
+      "n_predicted": 731,
+      "recall": 0.7331606217616581,
+      "recall_ci": [
+       0.6984111895708853,
+       0.7666666666666667
+      ],
+      "precision": 0.774281805745554,
+      "precision_ci": [
+       0.7395496222624333,
+       0.8065797123623011
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "refrigerator": {
+      "support": 28,
+      "n_predicted": 31,
+      "recall": 0.8214285714285714,
+      "recall_ci": [
+       0.6666666666666666,
+       0.9565217391304348
+      ],
+      "precision": 0.7419354838709677,
+      "precision_ci": [
+       0.5675675675675675,
+       0.90625
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "shelf": {
+      "support": 62,
+      "n_predicted": 73,
+      "recall": 0.4032258064516129,
+      "recall_ci": [
+       0.284083230958231,
+       0.5223880597014925
+      ],
+      "precision": 0.3424657534246575,
+      "precision_ci": [
+       0.22727272727272727,
+       0.4666666666666667
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "stove": {
+      "support": 35,
+      "n_predicted": 35,
+      "recall": 0.9428571428571428,
+      "recall_ci": [
+       0.8536585365853658,
+       1.0
+      ],
+      "precision": 0.9428571428571428,
+      "precision_ci": [
+       0.8536585365853658,
+       1.0
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "bed": {
+      "support": 58,
+      "n_predicted": 53,
+      "recall": 0.9137931034482759,
+      "recall_ci": [
+       0.8181818181818182,
+       0.9836065573770492
+      ],
+      "precision": 1.0,
+      "precision_ci": [
+       1.0,
+       1.0
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "sink": {
+      "support": 107,
+      "n_predicted": 108,
+      "recall": 0.9719626168224299,
+      "recall_ci": [
+       0.9361702127659575,
+       1.0
+      ],
+      "precision": 0.9629629629629629,
+      "precision_ci": [
+       0.9252336448598131,
+       0.991304347826087
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "washer": {
+      "support": 38,
+      "n_predicted": 28,
+      "recall": 0.3684210526315789,
+      "recall_ci": [
+       0.21621621621621623,
+       0.5294417767106838
+      ],
+      "precision": 0.5,
+      "precision_ci": [
+       0.30434782608695654,
+       0.6923076923076923
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "toilet": {
+      "support": 38,
+      "n_predicted": 39,
+      "recall": 0.631578947368421,
+      "recall_ci": [
+       0.46937181122448984,
+       0.7906976744186046
+      ],
+      "precision": 0.6153846153846154,
+      "precision_ci": [
+       0.475,
+       0.7575757575757576
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "bathtub": {
+      "support": 33,
+      "n_predicted": 31,
+      "recall": 0.9090909090909091,
+      "recall_ci": [
+       0.8,
+       1.0
+      ],
+      "precision": 0.967741935483871,
+      "precision_ci": [
+       0.8928571428571429,
+       1.0
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "oven": {
+      "support": 57,
+      "n_predicted": 58,
+      "recall": 0.5614035087719298,
+      "recall_ci": [
+       0.4375,
+       0.6833333333333333
+      ],
+      "precision": 0.5517241379310345,
+      "precision_ci": [
+       0.43333333333333335,
+       0.6666666666666666
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "dishwasher": {
+      "support": 8,
+      "n_predicted": 1,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": 0.0,
+      "precision_ci": [
+       0.0,
+       0.0
+      ],
+      "boot_reps_with_support": 9998
+     },
+     "fireplace": {
+      "support": 19,
+      "n_predicted": 22,
+      "recall": 0.7368421052631579,
+      "recall_ci": [
+       0.5384615384615384,
+       0.9231481481481472
+      ],
+      "precision": 0.6363636363636364,
+      "precision_ci": [
+       0.4444444444444444,
+       0.8260869565217391
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "stool": {
+      "support": 64,
+      "n_predicted": 59,
+      "recall": 0.484375,
+      "recall_ci": [
+       0.3392857142857143,
+       0.6349259974259973
+      ],
+      "precision": 0.5254237288135594,
+      "precision_ci": [
+       0.38461538461538464,
+       0.6607142857142857
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "chair": {
+      "support": 276,
+      "n_predicted": 317,
+      "recall": 0.8333333333333334,
+      "recall_ci": [
+       0.7698744769874477,
+       0.8862895256916995
+      ],
+      "precision": 0.7255520504731862,
+      "precision_ci": [
+       0.6640625,
+       0.7792216427189832
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "table": {
+      "support": 207,
+      "n_predicted": 216,
+      "recall": 0.5024154589371981,
+      "recall_ci": [
+       0.43137254901960786,
+       0.5747721962616822
+      ],
+      "precision": 0.48148148148148145,
+      "precision_ci": [
+       0.42105263157894735,
+       0.5435922330097086
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "tv_monitor": {
+      "support": 92,
+      "n_predicted": 91,
+      "recall": 0.9782608695652174,
+      "recall_ci": [
+       0.9444444444444444,
+       1.0
+      ],
+      "precision": 0.989010989010989,
+      "precision_ci": [
+       0.9642857142857143,
+       1.0
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "sofa": {
+      "support": 129,
+      "n_predicted": 130,
+      "recall": 0.7364341085271318,
+      "recall_ci": [
+       0.656,
+       0.8161764705882353
+      ],
+      "precision": 0.7307692307692307,
+      "precision_ci": [
+       0.6511627906976745,
+       0.8086988491048592
+      ],
+      "boot_reps_with_support": 10000
+     }
+    },
+    "room_level": {
+     "bedroom (bed)": {
+      "n_scenes": 183,
+      "n_true": 54,
+      "n_predicted": 50,
+      "n_true_positive": 50,
+      "prevalence": 0.29508196721311475,
+      "precision": 1.0,
+      "precision_ci": [
+       1.0,
+       1.0
+      ],
+      "recall": 0.9259259259259259,
+      "recall_ci": [
+       0.8461538461538461,
+       0.9830508474576272
+      ]
+     },
+     "bathroom (toilet or bathtub)": {
+      "n_scenes": 183,
+      "n_true": 43,
+      "n_predicted": 50,
+      "n_true_positive": 39,
+      "prevalence": 0.23497267759562843,
+      "precision": 0.78,
+      "precision_ci": [
+       0.660377358490566,
+       0.8888888888888888
+      ],
+      "recall": 0.9069767441860465,
+      "recall_ci": [
+       0.811308006119327,
+       0.9791666666666666
+      ]
+     }
+    }
+   },
+   "GBT": {
+    "accuracy": 0.7474048442906575,
+    "accuracy_ci": [
+     0.7272238571776194,
+     0.7667308161901909
+    ],
+    "macro_f1": 0.6824175025977515,
+    "macro_f1_ci": [
+     0.6576933181963176,
+     0.7033210392080551
+    ],
+    "per_class": {
+     "cabinet": {
+      "support": 772,
+      "n_predicted": 763,
+      "recall": 0.7733160621761658,
+      "recall_ci": [
+       0.7406512315654306,
+       0.8038411255218315
+      ],
+      "precision": 0.7824377457404981,
+      "precision_ci": [
+       0.7513577970439383,
+       0.812411942843982
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "refrigerator": {
+      "support": 28,
+      "n_predicted": 30,
+      "recall": 0.8571428571428571,
+      "recall_ci": [
+       0.7142857142857143,
+       0.96875
+      ],
+      "precision": 0.8,
+      "precision_ci": [
+       0.6428571428571429,
+       0.9375
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "shelf": {
+      "support": 62,
+      "n_predicted": 56,
+      "recall": 0.3225806451612903,
+      "recall_ci": [
+       0.2077922077922078,
+       0.4473684210526316
+      ],
+      "precision": 0.35714285714285715,
+      "precision_ci": [
+       0.23255813953488372,
+       0.49057461406518
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "stove": {
+      "support": 35,
+      "n_predicted": 32,
+      "recall": 0.8857142857142857,
+      "recall_ci": [
+       0.7714285714285715,
+       0.9743589743589743
+      ],
+      "precision": 0.96875,
+      "precision_ci": [
+       0.896551724137931,
+       1.0
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "bed": {
+      "support": 58,
+      "n_predicted": 53,
+      "recall": 0.9137931034482759,
+      "recall_ci": [
+       0.8181818181818182,
+       0.9836065573770492
+      ],
+      "precision": 1.0,
+      "precision_ci": [
+       1.0,
+       1.0
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "sink": {
+      "support": 107,
+      "n_predicted": 110,
+      "recall": 0.9719626168224299,
+      "recall_ci": [
+       0.9368421052631579,
+       1.0
+      ],
+      "precision": 0.9454545454545454,
+      "precision_ci": [
+       0.9038425925925926,
+       0.9821468078381794
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "washer": {
+      "support": 38,
+      "n_predicted": 27,
+      "recall": 0.3684210526315789,
+      "recall_ci": [
+       0.21621621621621623,
+       0.5294417767106838
+      ],
+      "precision": 0.5185185185185185,
+      "precision_ci": [
+       0.32,
+       0.7142857142857143
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "toilet": {
+      "support": 38,
+      "n_predicted": 40,
+      "recall": 0.6578947368421053,
+      "recall_ci": [
+       0.5116279069767442,
+       0.8048780487804879
+      ],
+      "precision": 0.625,
+      "precision_ci": [
+       0.4857142857142857,
+       0.7659751773049642
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "bathtub": {
+      "support": 33,
+      "n_predicted": 32,
+      "recall": 0.9393939393939394,
+      "recall_ci": [
+       0.84375,
+       1.0
+      ],
+      "precision": 0.96875,
+      "precision_ci": [
+       0.896551724137931,
+       1.0
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "oven": {
+      "support": 57,
+      "n_predicted": 60,
+      "recall": 0.5964912280701754,
+      "recall_ci": [
+       0.4696969696969697,
+       0.7213114754098361
+      ],
+      "precision": 0.5666666666666667,
+      "precision_ci": [
+       0.463768115942029,
+       0.6727272727272727
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "dishwasher": {
+      "support": 8,
+      "n_predicted": 0,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "boot_reps_with_support": 9998
+     },
+     "fireplace": {
+      "support": 19,
+      "n_predicted": 25,
+      "recall": 0.6842105263157895,
+      "recall_ci": [
+       0.4444444444444444,
+       0.9090909090909091
+      ],
+      "precision": 0.52,
+      "precision_ci": [
+       0.3333333333333333,
+       0.7143973214285698
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "stool": {
+      "support": 64,
+      "n_predicted": 51,
+      "recall": 0.484375,
+      "recall_ci": [
+       0.3333333333333333,
+       0.6363636363636364
+      ],
+      "precision": 0.6078431372549019,
+      "precision_ci": [
+       0.4523809523809524,
+       0.7560975609756098
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "chair": {
+      "support": 276,
+      "n_predicted": 307,
+      "recall": 0.8260869565217391,
+      "recall_ci": [
+       0.7590361445783133,
+       0.8819917602526297
+      ],
+      "precision": 0.742671009771987,
+      "precision_ci": [
+       0.6810018409271579,
+       0.7954545454545454
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "table": {
+      "support": 207,
+      "n_predicted": 213,
+      "recall": 0.5700483091787439,
+      "recall_ci": [
+       0.49746192893401014,
+       0.6439812760670867
+      ],
+      "precision": 0.5539906103286385,
+      "precision_ci": [
+       0.4897959183673469,
+       0.6184244438415627
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "tv_monitor": {
+      "support": 92,
+      "n_predicted": 92,
+      "recall": 0.9782608695652174,
+      "recall_ci": [
+       0.9444444444444444,
+       1.0
+      ],
+      "precision": 0.9782608695652174,
+      "precision_ci": [
+       0.9444444444444444,
+       1.0
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "sofa": {
+      "support": 129,
+      "n_predicted": 132,
+      "recall": 0.7674418604651163,
+      "recall_ci": [
+       0.6923076923076923,
+       0.8389830508474576
+      ],
+      "precision": 0.75,
+      "precision_ci": [
+       0.6721311475409836,
+       0.8235294117647058
+      ],
+      "boot_reps_with_support": 10000
+     }
+    },
+    "room_level": {
+     "bedroom (bed)": {
+      "n_scenes": 183,
+      "n_true": 54,
+      "n_predicted": 50,
+      "n_true_positive": 50,
+      "prevalence": 0.29508196721311475,
+      "precision": 1.0,
+      "precision_ci": [
+       1.0,
+       1.0
+      ],
+      "recall": 0.9259259259259259,
+      "recall_ci": [
+       0.8461538461538461,
+       0.9830508474576272
+      ]
+     },
+     "bathroom (toilet or bathtub)": {
+      "n_scenes": 183,
+      "n_true": 43,
+      "n_predicted": 51,
+      "n_true_positive": 40,
+      "prevalence": 0.23497267759562843,
+      "precision": 0.7843137254901961,
+      "precision_ci": [
+       0.6666666666666666,
+       0.8913043478260869
+      ],
+      "recall": 0.9302325581395349,
+      "recall_ci": [
+       0.8461538461538461,
+       1.0
+      ]
+     }
+    }
+   }
+  },
+  "q0.10": {
+   "RF": {
+    "accuracy": 0.7212061295106278,
+    "accuracy_ci": [
+     0.7005548648567436,
+     0.7413548400545649
+    ],
+    "macro_f1": 0.6512064963136289,
+    "macro_f1_ci": [
+     0.6280743413323351,
+     0.6709092996449447
+    ],
+    "per_class": {
+     "cabinet": {
+      "support": 772,
+      "n_predicted": 747,
+      "recall": 0.7370466321243523,
+      "recall_ci": [
+       0.7060284954592658,
+       0.7655369061210152
+      ],
+      "precision": 0.7617135207496654,
+      "precision_ci": [
+       0.7274073011318348,
+       0.7931479627486777
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "refrigerator": {
+      "support": 28,
+      "n_predicted": 33,
+      "recall": 0.8214285714285714,
+      "recall_ci": [
+       0.6666666666666666,
+       0.9565217391304348
+      ],
+      "precision": 0.696969696969697,
+      "precision_ci": [
+       0.5454545454545454,
+       0.8461538461538461
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "shelf": {
+      "support": 62,
+      "n_predicted": 61,
+      "recall": 0.3064516129032258,
+      "recall_ci": [
+       0.1935342388228636,
+       0.42857142857142855
+      ],
+      "precision": 0.3114754098360656,
+      "precision_ci": [
+       0.18867924528301888,
+       0.45614035087719296
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "stove": {
+      "support": 35,
+      "n_predicted": 35,
+      "recall": 0.9428571428571428,
+      "recall_ci": [
+       0.8536585365853658,
+       1.0
+      ],
+      "precision": 0.9428571428571428,
+      "precision_ci": [
+       0.8536585365853658,
+       1.0
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "bed": {
+      "support": 58,
+      "n_predicted": 55,
+      "recall": 0.9310344827586207,
+      "recall_ci": [
+       0.8571428571428571,
+       0.984375
+      ],
+      "precision": 0.9818181818181818,
+      "precision_ci": [
+       0.9384615384615385,
+       1.0
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "sink": {
+      "support": 107,
+      "n_predicted": 110,
+      "recall": 0.9813084112149533,
+      "recall_ci": [
+       0.9514563106796117,
+       1.0
+      ],
+      "precision": 0.9545454545454546,
+      "precision_ci": [
+       0.9142857142857143,
+       0.9901960784313726
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "washer": {
+      "support": 38,
+      "n_predicted": 27,
+      "recall": 0.2631578947368421,
+      "recall_ci": [
+       0.13333333333333333,
+       0.40625
+      ],
+      "precision": 0.37037037037037035,
+      "precision_ci": [
+       0.2,
+       0.5714285714285714
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "toilet": {
+      "support": 38,
+      "n_predicted": 34,
+      "recall": 0.47368421052631576,
+      "recall_ci": [
+       0.3142857142857143,
+       0.6410256410256411
+      ],
+      "precision": 0.5294117647058824,
+      "precision_ci": [
+       0.375,
+       0.6905219780219773
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "bathtub": {
+      "support": 33,
+      "n_predicted": 32,
+      "recall": 0.8787878787878788,
+      "recall_ci": [
+       0.7575757575757576,
+       0.9722222222222222
+      ],
+      "precision": 0.90625,
+      "precision_ci": [
+       0.7941176470588235,
+       1.0
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "oven": {
+      "support": 57,
+      "n_predicted": 40,
+      "recall": 0.42105263157894735,
+      "recall_ci": [
+       0.305066322770818,
+       0.5306122448979592
+      ],
+      "precision": 0.6,
+      "precision_ci": [
+       0.46,
+       0.7368421052631579
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "dishwasher": {
+      "support": 8,
+      "n_predicted": 0,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "boot_reps_with_support": 9998
+     },
+     "fireplace": {
+      "support": 19,
+      "n_predicted": 23,
+      "recall": 0.6842105263157895,
+      "recall_ci": [
+       0.47368421052631576,
+       0.8823529411764706
+      ],
+      "precision": 0.5652173913043478,
+      "precision_ci": [
+       0.36363636363636365,
+       0.7619047619047619
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "stool": {
+      "support": 64,
+      "n_predicted": 51,
+      "recall": 0.5,
+      "recall_ci": [
+       0.35384615384615387,
+       0.6470588235294118
+      ],
+      "precision": 0.6274509803921569,
+      "precision_ci": [
+       0.47368421052631576,
+       0.775
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "chair": {
+      "support": 276,
+      "n_predicted": 336,
+      "recall": 0.8297101449275363,
+      "recall_ci": [
+       0.7601439114391144,
+       0.8867945872107914
+      ],
+      "precision": 0.6815476190476191,
+      "precision_ci": [
+       0.6132404181184669,
+       0.7419380521882063
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "table": {
+      "support": 207,
+      "n_predicted": 220,
+      "recall": 0.5458937198067633,
+      "recall_ci": [
+       0.47596153846153844,
+       0.6195158432353554
+      ],
+      "precision": 0.5136363636363637,
+      "precision_ci": [
+       0.44975527852157504,
+       0.57847533632287
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "tv_monitor": {
+      "support": 92,
+      "n_predicted": 92,
+      "recall": 0.9782608695652174,
+      "recall_ci": [
+       0.9444444444444444,
+       1.0
+      ],
+      "precision": 0.9782608695652174,
+      "precision_ci": [
+       0.9438202247191011,
+       1.0
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "sofa": {
+      "support": 129,
+      "n_predicted": 127,
+      "recall": 0.7596899224806202,
+      "recall_ci": [
+       0.676923076923077,
+       0.8376068376068376
+      ],
+      "precision": 0.7716535433070866,
+      "precision_ci": [
+       0.6981132075471698,
+       0.84251968503937
+      ],
+      "boot_reps_with_support": 10000
+     }
+    },
+    "room_level": {
+     "bedroom (bed)": {
+      "n_scenes": 183,
+      "n_true": 54,
+      "n_predicted": 51,
+      "n_true_positive": 50,
+      "prevalence": 0.29508196721311475,
+      "precision": 0.9803921568627451,
+      "precision_ci": [
+       0.9333333333333333,
+       1.0
+      ],
+      "recall": 0.9259259259259259,
+      "recall_ci": [
+       0.8484848484848485,
+       0.9830508474576272
+      ]
+     },
+     "bathroom (toilet or bathtub)": {
+      "n_scenes": 183,
+      "n_true": 43,
+      "n_predicted": 52,
+      "n_true_positive": 36,
+      "prevalence": 0.23497267759562843,
+      "precision": 0.6923076923076923,
+      "precision_ci": [
+       0.5660377358490566,
+       0.8148148148148148
+      ],
+      "recall": 0.8372093023255814,
+      "recall_ci": [
+       0.717948717948718,
+       0.9411764705882353
+      ]
+     }
+    }
+   },
+   "GBT": {
+    "accuracy": 0.7335640138408305,
+    "accuracy_ci": [
+     0.7135845439222518,
+     0.7527343788890106
+    ],
+    "macro_f1": 0.6604520589814067,
+    "macro_f1_ci": [
+     0.636951678777122,
+     0.6801527420376668
+    ],
+    "per_class": {
+     "cabinet": {
+      "support": 772,
+      "n_predicted": 765,
+      "recall": 0.7629533678756477,
+      "recall_ci": [
+       0.7324269225656517,
+       0.791667899408284
+      ],
+      "precision": 0.7699346405228759,
+      "precision_ci": [
+       0.7357907507850414,
+       0.8017625343550762
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "refrigerator": {
+      "support": 28,
+      "n_predicted": 33,
+      "recall": 0.8214285714285714,
+      "recall_ci": [
+       0.6666666666666666,
+       0.9565217391304348
+      ],
+      "precision": 0.696969696969697,
+      "precision_ci": [
+       0.5454545454545454,
+       0.8461538461538461
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "shelf": {
+      "support": 62,
+      "n_predicted": 52,
+      "recall": 0.3225806451612903,
+      "recall_ci": [
+       0.2,
+       0.4528301886792453
+      ],
+      "precision": 0.38461538461538464,
+      "precision_ci": [
+       0.24527339237581827,
+       0.5333620689655169
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "stove": {
+      "support": 35,
+      "n_predicted": 35,
+      "recall": 0.9428571428571428,
+      "recall_ci": [
+       0.8536585365853658,
+       1.0
+      ],
+      "precision": 0.9428571428571428,
+      "precision_ci": [
+       0.8536585365853658,
+       1.0
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "bed": {
+      "support": 58,
+      "n_predicted": 55,
+      "recall": 0.9310344827586207,
+      "recall_ci": [
+       0.8571428571428571,
+       0.984375
+      ],
+      "precision": 0.9818181818181818,
+      "precision_ci": [
+       0.9384615384615385,
+       1.0
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "sink": {
+      "support": 107,
+      "n_predicted": 110,
+      "recall": 0.9813084112149533,
+      "recall_ci": [
+       0.9514563106796117,
+       1.0
+      ],
+      "precision": 0.9545454545454546,
+      "precision_ci": [
+       0.9142857142857143,
+       0.9901960784313726
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "washer": {
+      "support": 38,
+      "n_predicted": 41,
+      "recall": 0.39473684210526316,
+      "recall_ci": [
+       0.24242424242424243,
+       0.5555555555555556
+      ],
+      "precision": 0.36585365853658536,
+      "precision_ci": [
+       0.21875,
+       0.5238095238095238
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "toilet": {
+      "support": 38,
+      "n_predicted": 35,
+      "recall": 0.47368421052631576,
+      "recall_ci": [
+       0.3142857142857143,
+       0.6410256410256411
+      ],
+      "precision": 0.5142857142857142,
+      "precision_ci": [
+       0.3611111111111111,
+       0.6756756756756757
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "bathtub": {
+      "support": 33,
+      "n_predicted": 31,
+      "recall": 0.8484848484848485,
+      "recall_ci": [
+       0.71875,
+       0.9642857142857143
+      ],
+      "precision": 0.9032258064516129,
+      "precision_ci": [
+       0.7878246753246754,
+       1.0
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "oven": {
+      "support": 57,
+      "n_predicted": 38,
+      "recall": 0.42105263157894735,
+      "recall_ci": [
+       0.305066322770818,
+       0.5306122448979592
+      ],
+      "precision": 0.631578947368421,
+      "precision_ci": [
+       0.5,
+       0.7631965944272441
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "dishwasher": {
+      "support": 8,
+      "n_predicted": 0,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "boot_reps_with_support": 9998
+     },
+     "fireplace": {
+      "support": 19,
+      "n_predicted": 24,
+      "recall": 0.7368421052631579,
+      "recall_ci": [
+       0.5384615384615384,
+       0.9231481481481472
+      ],
+      "precision": 0.5833333333333334,
+      "precision_ci": [
+       0.38461538461538464,
+       0.7777777777777778
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "stool": {
+      "support": 64,
+      "n_predicted": 51,
+      "recall": 0.484375,
+      "recall_ci": [
+       0.3392857142857143,
+       0.6296296296296297
+      ],
+      "precision": 0.6078431372549019,
+      "precision_ci": [
+       0.45311762971698116,
+       0.7555555555555555
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "chair": {
+      "support": 276,
+      "n_predicted": 317,
+      "recall": 0.8260869565217391,
+      "recall_ci": [
+       0.7570093457943925,
+       0.8823529411764706
+      ],
+      "precision": 0.7192429022082019,
+      "precision_ci": [
+       0.6518943692710607,
+       0.7777777777777778
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "table": {
+      "support": 207,
+      "n_predicted": 211,
+      "recall": 0.5410628019323671,
+      "recall_ci": [
+       0.4642857142857143,
+       0.6225490196078431
+      ],
+      "precision": 0.5308056872037915,
+      "precision_ci": [
+       0.46788990825688076,
+       0.5944731597957403
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "tv_monitor": {
+      "support": 92,
+      "n_predicted": 92,
+      "recall": 0.9782608695652174,
+      "recall_ci": [
+       0.9444444444444444,
+       1.0
+      ],
+      "precision": 0.9782608695652174,
+      "precision_ci": [
+       0.9438202247191011,
+       1.0
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "sofa": {
+      "support": 129,
+      "n_predicted": 133,
+      "recall": 0.7751937984496124,
+      "recall_ci": [
+       0.6929824561403509,
+       0.8510682257780903
+      ],
+      "precision": 0.7518796992481203,
+      "precision_ci": [
+       0.6754329734592892,
+       0.824008108108108
+      ],
+      "boot_reps_with_support": 10000
+     }
+    },
+    "room_level": {
+     "bedroom (bed)": {
+      "n_scenes": 183,
+      "n_true": 54,
+      "n_predicted": 51,
+      "n_true_positive": 50,
+      "prevalence": 0.29508196721311475,
+      "precision": 0.9803921568627451,
+      "precision_ci": [
+       0.9333333333333333,
+       1.0
+      ],
+      "recall": 0.9259259259259259,
+      "recall_ci": [
+       0.8484848484848485,
+       0.9830508474576272
+      ]
+     },
+     "bathroom (toilet or bathtub)": {
+      "n_scenes": 183,
+      "n_true": 43,
+      "n_predicted": 53,
+      "n_true_positive": 36,
+      "prevalence": 0.23497267759562843,
+      "precision": 0.6792452830188679,
+      "precision_ci": [
+       0.5531914893617021,
+       0.8030365126676601
+      ],
+      "recall": 0.8372093023255814,
+      "recall_ci": [
+       0.717948717948718,
+       0.9411764705882353
+      ]
+     }
+    }
+   }
+  },
+  "q0.25": {
+   "RF": {
+    "accuracy": 0.6846267918932278,
+    "accuracy_ci": [
+     0.6635160210056635,
+     0.7049026294653282
+    ],
+    "macro_f1": 0.5879125654934492,
+    "macro_f1_ci": [
+     0.5619644026838088,
+     0.6100138325560055
+    ],
+    "per_class": {
+     "cabinet": {
+      "support": 772,
+      "n_predicted": 747,
+      "recall": 0.7305699481865285,
+      "recall_ci": [
+       0.6998753461711338,
+       0.7615659610786961
+      ],
+      "precision": 0.7550200803212851,
+      "precision_ci": [
+       0.7194767441860465,
+       0.7891420149518612
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "refrigerator": {
+      "support": 28,
+      "n_predicted": 28,
+      "recall": 0.75,
+      "recall_ci": [
+       0.5789473684210527,
+       0.9070295983086673
+      ],
+      "precision": 0.75,
+      "precision_ci": [
+       0.6,
+       0.9
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "shelf": {
+      "support": 62,
+      "n_predicted": 44,
+      "recall": 0.20967741935483872,
+      "recall_ci": [
+       0.109375,
+       0.32075471698113206
+      ],
+      "precision": 0.29545454545454547,
+      "precision_ci": [
+       0.15625,
+       0.45
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "stove": {
+      "support": 35,
+      "n_predicted": 37,
+      "recall": 0.9142857142857143,
+      "recall_ci": [
+       0.8064516129032258,
+       1.0
+      ],
+      "precision": 0.8648648648648649,
+      "precision_ci": [
+       0.75,
+       0.967741935483871
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "bed": {
+      "support": 58,
+      "n_predicted": 57,
+      "recall": 0.9137931034482759,
+      "recall_ci": [
+       0.8333333333333334,
+       0.9814814814814815
+      ],
+      "precision": 0.9298245614035088,
+      "precision_ci": [
+       0.8387096774193549,
+       1.0
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "sink": {
+      "support": 107,
+      "n_predicted": 106,
+      "recall": 0.9532710280373832,
+      "recall_ci": [
+       0.91,
+       0.9901960784313726
+      ],
+      "precision": 0.9622641509433962,
+      "precision_ci": [
+       0.9239104554865425,
+       0.9910714285714286
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "washer": {
+      "support": 38,
+      "n_predicted": 0,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "toilet": {
+      "support": 38,
+      "n_predicted": 27,
+      "recall": 0.2894736842105263,
+      "recall_ci": [
+       0.15625,
+       0.4358974358974359
+      ],
+      "precision": 0.4074074074074074,
+      "precision_ci": [
+       0.22727272727272727,
+       0.6086956521739131
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "bathtub": {
+      "support": 33,
+      "n_predicted": 40,
+      "recall": 0.8484848484848485,
+      "recall_ci": [
+       0.71875,
+       0.9642857142857143
+      ],
+      "precision": 0.7,
+      "precision_ci": [
+       0.5454545454545454,
+       0.85
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "oven": {
+      "support": 57,
+      "n_predicted": 17,
+      "recall": 0.2807017543859649,
+      "recall_ci": [
+       0.15215744400527012,
+       0.4166666666666667
+      ],
+      "precision": 0.9411764705882353,
+      "precision_ci": [
+       0.8125,
+       1.0
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "dishwasher": {
+      "support": 8,
+      "n_predicted": 0,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "boot_reps_with_support": 9998
+     },
+     "fireplace": {
+      "support": 19,
+      "n_predicted": 22,
+      "recall": 0.6842105263157895,
+      "recall_ci": [
+       0.45,
+       0.9166666666666666
+      ],
+      "precision": 0.5909090909090909,
+      "precision_ci": [
+       0.42857142857142855,
+       0.7647058823529411
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "stool": {
+      "support": 64,
+      "n_predicted": 53,
+      "recall": 0.5,
+      "recall_ci": [
+       0.3548387096774194,
+       0.6451612903225806
+      ],
+      "precision": 0.6037735849056604,
+      "precision_ci": [
+       0.44642170329670333,
+       0.75
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "chair": {
+      "support": 276,
+      "n_predicted": 444,
+      "recall": 0.8514492753623188,
+      "recall_ci": [
+       0.7797822007347445,
+       0.9100740501348921
+      ],
+      "precision": 0.5292792792792793,
+      "precision_ci": [
+       0.46115288220551376,
+       0.5923586950703847
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "table": {
+      "support": 207,
+      "n_predicted": 184,
+      "recall": 0.4106280193236715,
+      "recall_ci": [
+       0.34146341463414637,
+       0.48020287322849925
+      ],
+      "precision": 0.46195652173913043,
+      "precision_ci": [
+       0.39583054812834223,
+       0.5273659176644251
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "tv_monitor": {
+      "support": 92,
+      "n_predicted": 93,
+      "recall": 0.967391304347826,
+      "recall_ci": [
+       0.9285714285714286,
+       1.0
+      ],
+      "precision": 0.956989247311828,
+      "precision_ci": [
+       0.9130434782608695,
+       0.9900990099009901
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "sofa": {
+      "support": 129,
+      "n_predicted": 124,
+      "recall": 0.7054263565891473,
+      "recall_ci": [
+       0.6287878787878788,
+       0.7794117647058824
+      ],
+      "precision": 0.7338709677419355,
+      "precision_ci": [
+       0.6559095716552089,
+       0.8083333333333333
+      ],
+      "boot_reps_with_support": 10000
+     }
+    },
+    "room_level": {
+     "bedroom (bed)": {
+      "n_scenes": 183,
+      "n_true": 54,
+      "n_predicted": 52,
+      "n_true_positive": 49,
+      "prevalence": 0.29508196721311475,
+      "precision": 0.9423076923076923,
+      "precision_ci": [
+       0.8688524590163934,
+       1.0
+      ],
+      "recall": 0.9074074074074074,
+      "recall_ci": [
+       0.8222222222222222,
+       0.98
+      ]
+     },
+     "bathroom (toilet or bathtub)": {
+      "n_scenes": 183,
+      "n_true": 43,
+      "n_predicted": 55,
+      "n_true_positive": 32,
+      "prevalence": 0.23497267759562843,
+      "precision": 0.5818181818181818,
+      "precision_ci": [
+       0.45,
+       0.7121212121212122
+      ],
+      "recall": 0.7441860465116279,
+      "recall_ci": [
+       0.6097560975609756,
+       0.868421052631579
+      ]
+     }
+    }
+   },
+   "GBT": {
+    "accuracy": 0.6866040533860603,
+    "accuracy_ci": [
+     0.6654654938473775,
+     0.7068336839641994
+    ],
+    "macro_f1": 0.5942864080523423,
+    "macro_f1_ci": [
+     0.5686017202167039,
+     0.616303830282676
+    ],
+    "per_class": {
+     "cabinet": {
+      "support": 772,
+      "n_predicted": 753,
+      "recall": 0.7344559585492227,
+      "recall_ci": [
+       0.7030625832223701,
+       0.7657792977561495
+      ],
+      "precision": 0.7529880478087649,
+      "precision_ci": [
+       0.7148237746258833,
+       0.788714855859067
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "refrigerator": {
+      "support": 28,
+      "n_predicted": 28,
+      "recall": 0.75,
+      "recall_ci": [
+       0.5789473684210527,
+       0.9070295983086673
+      ],
+      "precision": 0.75,
+      "precision_ci": [
+       0.6,
+       0.9
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "shelf": {
+      "support": 62,
+      "n_predicted": 43,
+      "recall": 0.1935483870967742,
+      "recall_ci": [
+       0.1016949152542373,
+       0.2978723404255319
+      ],
+      "precision": 0.27906976744186046,
+      "precision_ci": [
+       0.14705882352941177,
+       0.42857142857142855
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "stove": {
+      "support": 35,
+      "n_predicted": 37,
+      "recall": 0.9142857142857143,
+      "recall_ci": [
+       0.8064516129032258,
+       1.0
+      ],
+      "precision": 0.8648648648648649,
+      "precision_ci": [
+       0.75,
+       0.967741935483871
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "bed": {
+      "support": 58,
+      "n_predicted": 57,
+      "recall": 0.9137931034482759,
+      "recall_ci": [
+       0.8333333333333334,
+       0.9814814814814815
+      ],
+      "precision": 0.9298245614035088,
+      "precision_ci": [
+       0.8387096774193549,
+       1.0
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "sink": {
+      "support": 107,
+      "n_predicted": 106,
+      "recall": 0.9532710280373832,
+      "recall_ci": [
+       0.91,
+       0.9901960784313726
+      ],
+      "precision": 0.9622641509433962,
+      "precision_ci": [
+       0.9239104554865425,
+       0.9910714285714286
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "washer": {
+      "support": 38,
+      "n_predicted": 0,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "toilet": {
+      "support": 38,
+      "n_predicted": 27,
+      "recall": 0.2894736842105263,
+      "recall_ci": [
+       0.15625,
+       0.4358974358974359
+      ],
+      "precision": 0.4074074074074074,
+      "precision_ci": [
+       0.22727272727272727,
+       0.6086956521739131
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "bathtub": {
+      "support": 33,
+      "n_predicted": 40,
+      "recall": 0.8484848484848485,
+      "recall_ci": [
+       0.71875,
+       0.9642857142857143
+      ],
+      "precision": 0.7,
+      "precision_ci": [
+       0.5454545454545454,
+       0.85
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "oven": {
+      "support": 57,
+      "n_predicted": 17,
+      "recall": 0.2807017543859649,
+      "recall_ci": [
+       0.15215744400527012,
+       0.4166666666666667
+      ],
+      "precision": 0.9411764705882353,
+      "precision_ci": [
+       0.8125,
+       1.0
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "dishwasher": {
+      "support": 8,
+      "n_predicted": 0,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "boot_reps_with_support": 9998
+     },
+     "fireplace": {
+      "support": 19,
+      "n_predicted": 18,
+      "recall": 0.7368421052631579,
+      "recall_ci": [
+       0.5384615384615384,
+       0.9230769230769231
+      ],
+      "precision": 0.7777777777777778,
+      "precision_ci": [
+       0.5833333333333334,
+       0.9473684210526315
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "stool": {
+      "support": 64,
+      "n_predicted": 55,
+      "recall": 0.5,
+      "recall_ci": [
+       0.3548387096774194,
+       0.6451612903225806
+      ],
+      "precision": 0.5818181818181818,
+      "precision_ci": [
+       0.425531914893617,
+       0.7272727272727273
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "chair": {
+      "support": 276,
+      "n_predicted": 444,
+      "recall": 0.8514492753623188,
+      "recall_ci": [
+       0.7797822007347445,
+       0.9100740501348921
+      ],
+      "precision": 0.5292792792792793,
+      "precision_ci": [
+       0.46115288220551376,
+       0.5923586950703847
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "table": {
+      "support": 207,
+      "n_predicted": 181,
+      "recall": 0.4106280193236715,
+      "recall_ci": [
+       0.34146341463414637,
+       0.48020287322849925
+      ],
+      "precision": 0.4696132596685083,
+      "precision_ci": [
+       0.40350877192982454,
+       0.5352997428479588
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "tv_monitor": {
+      "support": 92,
+      "n_predicted": 92,
+      "recall": 0.9565217391304348,
+      "recall_ci": [
+       0.913968538430904,
+       0.9897959183673469
+      ],
+      "precision": 0.9565217391304348,
+      "precision_ci": [
+       0.9120879120879121,
+       0.99
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "sofa": {
+      "support": 129,
+      "n_predicted": 125,
+      "recall": 0.7209302325581395,
+      "recall_ci": [
+       0.6423828974718422,
+       0.7966101694915254
+      ],
+      "precision": 0.744,
+      "precision_ci": [
+       0.6637148028962189,
+       0.8181818181818182
+      ],
+      "boot_reps_with_support": 10000
+     }
+    },
+    "room_level": {
+     "bedroom (bed)": {
+      "n_scenes": 183,
+      "n_true": 54,
+      "n_predicted": 52,
+      "n_true_positive": 49,
+      "prevalence": 0.29508196721311475,
+      "precision": 0.9423076923076923,
+      "precision_ci": [
+       0.8695652173913043,
+       1.0
+      ],
+      "recall": 0.9074074074074074,
+      "recall_ci": [
+       0.8222222222222222,
+       0.98
+      ]
+     },
+     "bathroom (toilet or bathtub)": {
+      "n_scenes": 183,
+      "n_true": 43,
+      "n_predicted": 55,
+      "n_true_positive": 32,
+      "prevalence": 0.23497267759562843,
+      "precision": 0.5818181818181818,
+      "precision_ci": [
+       0.45,
+       0.7121212121212122
+      ],
+      "recall": 0.7441860465116279,
+      "recall_ci": [
+       0.6097560975609756,
+       0.868421052631579
+      ]
+     }
+    }
+   }
+  },
+  "q0.50": {
+   "RF": {
+    "accuracy": 0.5635195254572417,
+    "accuracy_ci": [
+     0.5344095478730515,
+     0.5890736948295158
+    ],
+    "macro_f1": 0.43094026822935133,
+    "macro_f1_ci": [
+     0.40385745663840245,
+     0.4541444668630519
+    ],
+    "per_class": {
+     "cabinet": {
+      "support": 772,
+      "n_predicted": 861,
+      "recall": 0.6619170984455959,
+      "recall_ci": [
+       0.6197834552444752,
+       0.7017938660702964
+      ],
+      "precision": 0.5934959349593496,
+      "precision_ci": [
+       0.5584379185836584,
+       0.625
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "refrigerator": {
+      "support": 28,
+      "n_predicted": 34,
+      "recall": 0.7857142857142857,
+      "recall_ci": [
+       0.6206896551724138,
+       0.9310344827586207
+      ],
+      "precision": 0.6470588235294118,
+      "precision_ci": [
+       0.4838709677419355,
+       0.8055555555555556
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "shelf": {
+      "support": 62,
+      "n_predicted": 12,
+      "recall": 0.08064516129032258,
+      "recall_ci": [
+       0.0,
+       0.1896551724137931
+      ],
+      "precision": 0.4166666666666667,
+      "precision_ci": [
+       0.0,
+       0.7857142857142857
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "stove": {
+      "support": 35,
+      "n_predicted": 38,
+      "recall": 0.8571428571428571,
+      "recall_ci": [
+       0.7272727272727273,
+       0.967741935483871
+      ],
+      "precision": 0.7894736842105263,
+      "precision_ci": [
+       0.6551392572944297,
+       0.9090909090909091
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "bed": {
+      "support": 58,
+      "n_predicted": 41,
+      "recall": 0.7068965517241379,
+      "recall_ci": [
+       0.5818181818181818,
+       0.8269230769230769
+      ],
+      "precision": 1.0,
+      "precision_ci": [
+       1.0,
+       1.0
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "sink": {
+      "support": 107,
+      "n_predicted": 133,
+      "recall": 0.9439252336448598,
+      "recall_ci": [
+       0.8962264150943396,
+       0.981651376146789
+      ],
+      "precision": 0.7593984962406015,
+      "precision_ci": [
+       0.6821692592022177,
+       0.8321167883211679
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "washer": {
+      "support": 38,
+      "n_predicted": 0,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "toilet": {
+      "support": 38,
+      "n_predicted": 0,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "bathtub": {
+      "support": 33,
+      "n_predicted": 0,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "oven": {
+      "support": 57,
+      "n_predicted": 13,
+      "recall": 0.17543859649122806,
+      "recall_ci": [
+       0.07692307692307693,
+       0.2830188679245283
+      ],
+      "precision": 0.7692307692307693,
+      "precision_ci": [
+       0.5,
+       1.0
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "dishwasher": {
+      "support": 8,
+      "n_predicted": 0,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "boot_reps_with_support": 9998
+     },
+     "fireplace": {
+      "support": 19,
+      "n_predicted": 25,
+      "recall": 0.7368421052631579,
+      "recall_ci": [
+       0.5,
+       0.9473684210526315
+      ],
+      "precision": 0.56,
+      "precision_ci": [
+       0.38095238095238093,
+       0.75
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "stool": {
+      "support": 64,
+      "n_predicted": 52,
+      "recall": 0.5,
+      "recall_ci": [
+       0.3548387096774194,
+       0.6451612903225806
+      ],
+      "precision": 0.6153846153846154,
+      "precision_ci": [
+       0.46,
+       0.7592592592592593
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "chair": {
+      "support": 276,
+      "n_predicted": 545,
+      "recall": 0.8297101449275363,
+      "recall_ci": [
+       0.7704878814024629,
+       0.8811896658415841
+      ],
+      "precision": 0.42018348623853213,
+      "precision_ci": [
+       0.3583180987202925,
+       0.4769244935543278
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "table": {
+      "support": 207,
+      "n_predicted": 115,
+      "recall": 0.21739130434782608,
+      "recall_ci": [
+       0.16267647960025455,
+       0.27391304347826084
+      ],
+      "precision": 0.391304347826087,
+      "precision_ci": [
+       0.3076923076923077,
+       0.4761997767857141
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "tv_monitor": {
+      "support": 92,
+      "n_predicted": 44,
+      "recall": 0.3695652173913043,
+      "recall_ci": [
+       0.27058823529411763,
+       0.4725274725274725
+      ],
+      "precision": 0.7727272727272727,
+      "precision_ci": [
+       0.627906976744186,
+       0.9090909090909091
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "sofa": {
+      "support": 129,
+      "n_predicted": 110,
+      "recall": 0.5116279069767442,
+      "recall_ci": [
+       0.424,
+       0.5985414310681608
+      ],
+      "precision": 0.6,
+      "precision_ci": [
+       0.5,
+       0.6989247311827957
+      ],
+      "boot_reps_with_support": 10000
+     }
+    },
+    "room_level": {
+     "bedroom (bed)": {
+      "n_scenes": 183,
+      "n_true": 54,
+      "n_predicted": 39,
+      "n_true_positive": 39,
+      "prevalence": 0.29508196721311475,
+      "precision": 1.0,
+      "precision_ci": [
+       1.0,
+       1.0
+      ],
+      "recall": 0.7222222222222222,
+      "recall_ci": [
+       0.5964912280701754,
+       0.8393035714285711
+      ]
+     },
+     "bathroom (toilet or bathtub)": {
+      "n_scenes": 183,
+      "n_true": 43,
+      "n_predicted": 0,
+      "n_true_positive": 0,
+      "prevalence": 0.23497267759562843,
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ]
+     }
+    }
+   },
+   "GBT": {
+    "accuracy": 0.5645081562036579,
+    "accuracy_ci": [
+     0.5357498540785058,
+     0.5899212142462493
+    ],
+    "macro_f1": 0.4312599553446685,
+    "macro_f1_ci": [
+     0.4042760339761498,
+     0.45431972040508983
+    ],
+    "per_class": {
+     "cabinet": {
+      "support": 772,
+      "n_predicted": 863,
+      "recall": 0.6645077720207254,
+      "recall_ci": [
+       0.6225621721178314,
+       0.7038016899717447
+      ],
+      "precision": 0.5944380069524913,
+      "precision_ci": [
+       0.5597538418999942,
+       0.6257682136096978
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "refrigerator": {
+      "support": 28,
+      "n_predicted": 34,
+      "recall": 0.7857142857142857,
+      "recall_ci": [
+       0.6206896551724138,
+       0.9310344827586207
+      ],
+      "precision": 0.6470588235294118,
+      "precision_ci": [
+       0.4838709677419355,
+       0.8055555555555556
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "shelf": {
+      "support": 62,
+      "n_predicted": 10,
+      "recall": 0.08064516129032258,
+      "recall_ci": [
+       0.0,
+       0.1896551724137931
+      ],
+      "precision": 0.5,
+      "precision_ci": [
+       0.0,
+       0.875
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "stove": {
+      "support": 35,
+      "n_predicted": 38,
+      "recall": 0.8571428571428571,
+      "recall_ci": [
+       0.7272727272727273,
+       0.967741935483871
+      ],
+      "precision": 0.7894736842105263,
+      "precision_ci": [
+       0.6551392572944297,
+       0.9090909090909091
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "bed": {
+      "support": 58,
+      "n_predicted": 41,
+      "recall": 0.7068965517241379,
+      "recall_ci": [
+       0.5818181818181818,
+       0.8269230769230769
+      ],
+      "precision": 1.0,
+      "precision_ci": [
+       1.0,
+       1.0
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "sink": {
+      "support": 107,
+      "n_predicted": 133,
+      "recall": 0.9439252336448598,
+      "recall_ci": [
+       0.8962264150943396,
+       0.981651376146789
+      ],
+      "precision": 0.7593984962406015,
+      "precision_ci": [
+       0.6821692592022177,
+       0.8321167883211679
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "washer": {
+      "support": 38,
+      "n_predicted": 0,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "toilet": {
+      "support": 38,
+      "n_predicted": 0,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "bathtub": {
+      "support": 33,
+      "n_predicted": 0,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "oven": {
+      "support": 57,
+      "n_predicted": 13,
+      "recall": 0.17543859649122806,
+      "recall_ci": [
+       0.07692307692307693,
+       0.2830188679245283
+      ],
+      "precision": 0.7692307692307693,
+      "precision_ci": [
+       0.5,
+       1.0
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "dishwasher": {
+      "support": 8,
+      "n_predicted": 0,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "boot_reps_with_support": 9998
+     },
+     "fireplace": {
+      "support": 19,
+      "n_predicted": 25,
+      "recall": 0.7368421052631579,
+      "recall_ci": [
+       0.5,
+       0.9473684210526315
+      ],
+      "precision": 0.56,
+      "precision_ci": [
+       0.38095238095238093,
+       0.75
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "stool": {
+      "support": 64,
+      "n_predicted": 52,
+      "recall": 0.5,
+      "recall_ci": [
+       0.3548387096774194,
+       0.6451612903225806
+      ],
+      "precision": 0.6153846153846154,
+      "precision_ci": [
+       0.46,
+       0.7592592592592593
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "chair": {
+      "support": 276,
+      "n_predicted": 545,
+      "recall": 0.8297101449275363,
+      "recall_ci": [
+       0.7704878814024629,
+       0.8811896658415841
+      ],
+      "precision": 0.42018348623853213,
+      "precision_ci": [
+       0.3583180987202925,
+       0.4769244935543278
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "table": {
+      "support": 207,
+      "n_predicted": 115,
+      "recall": 0.21739130434782608,
+      "recall_ci": [
+       0.16267647960025455,
+       0.27391304347826084
+      ],
+      "precision": 0.391304347826087,
+      "precision_ci": [
+       0.3076923076923077,
+       0.4761997767857141
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "tv_monitor": {
+      "support": 92,
+      "n_predicted": 44,
+      "recall": 0.3695652173913043,
+      "recall_ci": [
+       0.27058823529411763,
+       0.4725274725274725
+      ],
+      "precision": 0.7727272727272727,
+      "precision_ci": [
+       0.627906976744186,
+       0.9090909090909091
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "sofa": {
+      "support": 129,
+      "n_predicted": 110,
+      "recall": 0.5116279069767442,
+      "recall_ci": [
+       0.424,
+       0.5985414310681608
+      ],
+      "precision": 0.6,
+      "precision_ci": [
+       0.5,
+       0.6989247311827957
+      ],
+      "boot_reps_with_support": 10000
+     }
+    },
+    "room_level": {
+     "bedroom (bed)": {
+      "n_scenes": 183,
+      "n_true": 54,
+      "n_predicted": 39,
+      "n_true_positive": 39,
+      "prevalence": 0.29508196721311475,
+      "precision": 1.0,
+      "precision_ci": [
+       1.0,
+       1.0
+      ],
+      "recall": 0.7222222222222222,
+      "recall_ci": [
+       0.5964912280701754,
+       0.8393035714285711
+      ]
+     },
+     "bathroom (toilet or bathtub)": {
+      "n_scenes": 183,
+      "n_true": 43,
+      "n_predicted": 0,
+      "n_true_positive": 0,
+      "prevalence": 0.23497267759562843,
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ]
+     }
+    }
+   }
+  },
+  "q0.75": {
+   "RF": {
+    "accuracy": 0.5224913494809689,
+    "accuracy_ci": [
+     0.4959879437670959,
+     0.5477835228919153
+    ],
+    "macro_f1": 0.27095905522597286,
+    "macro_f1_ci": [
+     0.24934778424250412,
+     0.2906011788379141
+    ],
+    "per_class": {
+     "cabinet": {
+      "support": 772,
+      "n_predicted": 607,
+      "recall": 0.6113989637305699,
+      "recall_ci": [
+       0.5764687614176105,
+       0.6445506686388747
+      ],
+      "precision": 0.7775947281713345,
+      "precision_ci": [
+       0.7435005192360458,
+       0.8106804785020804
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "refrigerator": {
+      "support": 28,
+      "n_predicted": 5,
+      "recall": 0.10714285714285714,
+      "recall_ci": [
+       0.0,
+       0.24
+      ],
+      "precision": 0.6,
+      "precision_ci": [
+       0.0,
+       1.0
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "shelf": {
+      "support": 62,
+      "n_predicted": 6,
+      "recall": 0.04838709677419355,
+      "recall_ci": [
+       0.0,
+       0.125
+      ],
+      "precision": 0.5,
+      "precision_ci": [
+       0.0,
+       1.0
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "stove": {
+      "support": 35,
+      "n_predicted": 1,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": 0.0,
+      "precision_ci": [
+       0.0,
+       0.0
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "bed": {
+      "support": 58,
+      "n_predicted": 71,
+      "recall": 0.896551724137931,
+      "recall_ci": [
+       0.8103243021346469,
+       0.9661016949152542
+      ],
+      "precision": 0.7323943661971831,
+      "precision_ci": [
+       0.6176470588235294,
+       0.8387096774193549
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "sink": {
+      "support": 107,
+      "n_predicted": 93,
+      "recall": 0.19626168224299065,
+      "recall_ci": [
+       0.11702127659574468,
+       0.2843159740960604
+      ],
+      "precision": 0.22580645161290322,
+      "precision_ci": [
+       0.1401822429906542,
+       0.3176470588235294
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "washer": {
+      "support": 38,
+      "n_predicted": 0,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "toilet": {
+      "support": 38,
+      "n_predicted": 0,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "bathtub": {
+      "support": 33,
+      "n_predicted": 36,
+      "recall": 0.48484848484848486,
+      "recall_ci": [
+       0.3125,
+       0.6578947368421053
+      ],
+      "precision": 0.4444444444444444,
+      "precision_ci": [
+       0.2727272727272727,
+       0.6333333333333333
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "oven": {
+      "support": 57,
+      "n_predicted": 0,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "dishwasher": {
+      "support": 8,
+      "n_predicted": 0,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "boot_reps_with_support": 9998
+     },
+     "fireplace": {
+      "support": 19,
+      "n_predicted": 3,
+      "recall": 0.05263157894736842,
+      "recall_ci": [
+       0.0,
+       0.18181818181818182
+      ],
+      "precision": 0.3333333333333333,
+      "precision_ci": [
+       0.0,
+       1.0
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "stool": {
+      "support": 64,
+      "n_predicted": 0,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "chair": {
+      "support": 276,
+      "n_predicted": 471,
+      "recall": 0.855072463768116,
+      "recall_ci": [
+       0.7841726618705036,
+       0.9132075471698113
+      ],
+      "precision": 0.5010615711252654,
+      "precision_ci": [
+       0.434780160595378,
+       0.562503106361829
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "table": {
+      "support": 207,
+      "n_predicted": 554,
+      "recall": 0.6521739130434783,
+      "recall_ci": [
+       0.5833333333333334,
+       0.7168949771689498
+      ],
+      "precision": 0.24368231046931407,
+      "precision_ci": [
+       0.20653997979495622,
+       0.28136999899054477
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "tv_monitor": {
+      "support": 92,
+      "n_predicted": 45,
+      "recall": 0.29347826086956524,
+      "recall_ci": [
+       0.2,
+       0.39285714285714285
+      ],
+      "precision": 0.6,
+      "precision_ci": [
+       0.4528301886792453,
+       0.7450980392156863
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "sofa": {
+      "support": 129,
+      "n_predicted": 131,
+      "recall": 0.7054263565891473,
+      "recall_ci": [
+       0.6241121420572708,
+       0.7851239669421488
+      ],
+      "precision": 0.6946564885496184,
+      "precision_ci": [
+       0.6209664242040902,
+       0.7674418604651163
+      ],
+      "boot_reps_with_support": 10000
+     }
+    },
+    "room_level": {
+     "bedroom (bed)": {
+      "n_scenes": 183,
+      "n_true": 54,
+      "n_predicted": 64,
+      "n_true_positive": 48,
+      "prevalence": 0.29508196721311475,
+      "precision": 0.75,
+      "precision_ci": [
+       0.639344262295082,
+       0.8507462686567164
+      ],
+      "recall": 0.8888888888888888,
+      "recall_ci": [
+       0.7966101694915254,
+       0.9629629629629629
+      ]
+     },
+     "bathroom (toilet or bathtub)": {
+      "n_scenes": 183,
+      "n_true": 43,
+      "n_predicted": 32,
+      "n_true_positive": 17,
+      "prevalence": 0.23497267759562843,
+      "precision": 0.53125,
+      "precision_ci": [
+       0.3548387096774194,
+       0.7037037037037037
+      ],
+      "recall": 0.3953488372093023,
+      "recall_ci": [
+       0.25,
+       0.5454545454545454
+      ]
+     }
+    }
+   },
+   "GBT": {
+    "accuracy": 0.5224913494809689,
+    "accuracy_ci": [
+     0.4959879437670959,
+     0.5477835228919153
+    ],
+    "macro_f1": 0.2710888581119521,
+    "macro_f1_ci": [
+     0.24944563305661513,
+     0.29084155127850075
+    ],
+    "per_class": {
+     "cabinet": {
+      "support": 772,
+      "n_predicted": 608,
+      "recall": 0.6113989637305699,
+      "recall_ci": [
+       0.5764687614176105,
+       0.6445506686388747
+      ],
+      "precision": 0.7763157894736842,
+      "precision_ci": [
+       0.7417746653118398,
+       0.8095238095238095
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "refrigerator": {
+      "support": 28,
+      "n_predicted": 5,
+      "recall": 0.10714285714285714,
+      "recall_ci": [
+       0.0,
+       0.24
+      ],
+      "precision": 0.6,
+      "precision_ci": [
+       0.0,
+       1.0
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "shelf": {
+      "support": 62,
+      "n_predicted": 6,
+      "recall": 0.04838709677419355,
+      "recall_ci": [
+       0.0,
+       0.125
+      ],
+      "precision": 0.5,
+      "precision_ci": [
+       0.0,
+       1.0
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "stove": {
+      "support": 35,
+      "n_predicted": 1,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": 0.0,
+      "precision_ci": [
+       0.0,
+       0.0
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "bed": {
+      "support": 58,
+      "n_predicted": 71,
+      "recall": 0.896551724137931,
+      "recall_ci": [
+       0.8103243021346469,
+       0.9661016949152542
+      ],
+      "precision": 0.7323943661971831,
+      "precision_ci": [
+       0.6176470588235294,
+       0.8387096774193549
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "sink": {
+      "support": 107,
+      "n_predicted": 93,
+      "recall": 0.19626168224299065,
+      "recall_ci": [
+       0.11702127659574468,
+       0.2843159740960604
+      ],
+      "precision": 0.22580645161290322,
+      "precision_ci": [
+       0.1401822429906542,
+       0.3176470588235294
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "washer": {
+      "support": 38,
+      "n_predicted": 0,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "toilet": {
+      "support": 38,
+      "n_predicted": 0,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "bathtub": {
+      "support": 33,
+      "n_predicted": 36,
+      "recall": 0.48484848484848486,
+      "recall_ci": [
+       0.3125,
+       0.6578947368421053
+      ],
+      "precision": 0.4444444444444444,
+      "precision_ci": [
+       0.2727272727272727,
+       0.6333333333333333
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "oven": {
+      "support": 57,
+      "n_predicted": 0,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "dishwasher": {
+      "support": 8,
+      "n_predicted": 0,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "boot_reps_with_support": 9998
+     },
+     "fireplace": {
+      "support": 19,
+      "n_predicted": 3,
+      "recall": 0.05263157894736842,
+      "recall_ci": [
+       0.0,
+       0.18181818181818182
+      ],
+      "precision": 0.3333333333333333,
+      "precision_ci": [
+       0.0,
+       1.0
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "stool": {
+      "support": 64,
+      "n_predicted": 0,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "chair": {
+      "support": 276,
+      "n_predicted": 471,
+      "recall": 0.855072463768116,
+      "recall_ci": [
+       0.7841726618705036,
+       0.9132075471698113
+      ],
+      "precision": 0.5010615711252654,
+      "precision_ci": [
+       0.434780160595378,
+       0.562503106361829
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "table": {
+      "support": 207,
+      "n_predicted": 554,
+      "recall": 0.6521739130434783,
+      "recall_ci": [
+       0.5833333333333334,
+       0.7168949771689498
+      ],
+      "precision": 0.24368231046931407,
+      "precision_ci": [
+       0.20653997979495622,
+       0.28136999899054477
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "tv_monitor": {
+      "support": 92,
+      "n_predicted": 45,
+      "recall": 0.29347826086956524,
+      "recall_ci": [
+       0.2,
+       0.39285714285714285
+      ],
+      "precision": 0.6,
+      "precision_ci": [
+       0.4528301886792453,
+       0.7450980392156863
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "sofa": {
+      "support": 129,
+      "n_predicted": 130,
+      "recall": 0.7054263565891473,
+      "recall_ci": [
+       0.6241121420572708,
+       0.7851239669421488
+      ],
+      "precision": 0.7,
+      "precision_ci": [
+       0.625,
+       0.7734375
+      ],
+      "boot_reps_with_support": 10000
+     }
+    },
+    "room_level": {
+     "bedroom (bed)": {
+      "n_scenes": 183,
+      "n_true": 54,
+      "n_predicted": 64,
+      "n_true_positive": 48,
+      "prevalence": 0.29508196721311475,
+      "precision": 0.75,
+      "precision_ci": [
+       0.639344262295082,
+       0.8507462686567164
+      ],
+      "recall": 0.8888888888888888,
+      "recall_ci": [
+       0.7966101694915254,
+       0.9629629629629629
+      ]
+     },
+     "bathroom (toilet or bathtub)": {
+      "n_scenes": 183,
+      "n_true": 43,
+      "n_predicted": 32,
+      "n_true_positive": 17,
+      "prevalence": 0.23497267759562843,
+      "precision": 0.53125,
+      "precision_ci": [
+       0.3548387096774194,
+       0.7037037037037037
+      ],
+      "recall": 0.3953488372093023,
+      "recall_ci": [
+       0.25,
+       0.5454545454545454
+      ]
+     }
+    }
+   }
+  },
+  "q1.00": {
+   "RF": {
+    "accuracy": 0.39594661393969355,
+    "accuracy_ci": [
+     0.37234987482803616,
+     0.4185702951467599
+    ],
+    "macro_f1": 0.1049071012667299,
+    "macro_f1_ci": [
+     0.09203278777282475,
+     0.11772627035674077
+    ],
+    "per_class": {
+     "cabinet": {
+      "support": 772,
+      "n_predicted": 1707,
+      "recall": 0.883419689119171,
+      "recall_ci": [
+       0.8562417138407795,
+       0.9083065294624983
+      ],
+      "precision": 0.3995313415348565,
+      "precision_ci": [
+       0.3745496103567119,
+       0.4241908473036946
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "refrigerator": {
+      "support": 28,
+      "n_predicted": 0,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "shelf": {
+      "support": 62,
+      "n_predicted": 4,
+      "recall": 0.04838709677419355,
+      "recall_ci": [
+       0.0,
+       0.15254237288135594
+      ],
+      "precision": 0.75,
+      "precision_ci": [
+       0.0,
+       1.0
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "stove": {
+      "support": 35,
+      "n_predicted": 0,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "bed": {
+      "support": 58,
+      "n_predicted": 71,
+      "recall": 0.7413793103448276,
+      "recall_ci": [
+       0.625,
+       0.8524590163934426
+      ],
+      "precision": 0.6056338028169014,
+      "precision_ci": [
+       0.4782608695652174,
+       0.7375
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "sink": {
+      "support": 107,
+      "n_predicted": 0,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "washer": {
+      "support": 38,
+      "n_predicted": 0,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "toilet": {
+      "support": 38,
+      "n_predicted": 0,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "bathtub": {
+      "support": 33,
+      "n_predicted": 0,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "oven": {
+      "support": 57,
+      "n_predicted": 0,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "dishwasher": {
+      "support": 8,
+      "n_predicted": 0,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "boot_reps_with_support": 9998
+     },
+     "fireplace": {
+      "support": 19,
+      "n_predicted": 1,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": 0.0,
+      "precision_ci": [
+       0.0,
+       0.0
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "stool": {
+      "support": 64,
+      "n_predicted": 0,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "chair": {
+      "support": 276,
+      "n_predicted": 194,
+      "recall": 0.18115942028985507,
+      "recall_ci": [
+       0.10276679841897234,
+       0.26693227091633465
+      ],
+      "precision": 0.25773195876288657,
+      "precision_ci": [
+       0.1566265060240964,
+       0.3532115797160984
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "table": {
+      "support": 207,
+      "n_predicted": 0,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "tv_monitor": {
+      "support": 92,
+      "n_predicted": 0,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "sofa": {
+      "support": 129,
+      "n_predicted": 46,
+      "recall": 0.17829457364341086,
+      "recall_ci": [
+       0.1125807119205298,
+       0.24812167279512648
+      ],
+      "precision": 0.5,
+      "precision_ci": [
+       0.3469387755102041,
+       0.6444444444444445
+      ],
+      "boot_reps_with_support": 10000
+     }
+    },
+    "room_level": {
+     "bedroom (bed)": {
+      "n_scenes": 183,
+      "n_true": 54,
+      "n_predicted": 63,
+      "n_true_positive": 41,
+      "prevalence": 0.29508196721311475,
+      "precision": 0.6507936507936508,
+      "precision_ci": [
+       0.53125,
+       0.7678571428571429
+      ],
+      "recall": 0.7592592592592593,
+      "recall_ci": [
+       0.64,
+       0.8709677419354839
+      ]
+     },
+     "bathroom (toilet or bathtub)": {
+      "n_scenes": 183,
+      "n_true": 43,
+      "n_predicted": 0,
+      "n_true_positive": 0,
+      "prevalence": 0.23497267759562843,
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ]
+     }
+    }
+   },
+   "GBT": {
+    "accuracy": 0.3949579831932773,
+    "accuracy_ci": [
+     0.371263313243571,
+     0.41806246480629305
+    ],
+    "macro_f1": 0.10137165189212374,
+    "macro_f1_ci": [
+     0.09125378009589764,
+     0.11076680401929194
+    ],
+    "per_class": {
+     "cabinet": {
+      "support": 772,
+      "n_predicted": 1709,
+      "recall": 0.883419689119171,
+      "recall_ci": [
+       0.8562417138407795,
+       0.9083065294624983
+      ],
+      "precision": 0.39906377998829723,
+      "precision_ci": [
+       0.37397249402043925,
+       0.423718471810089
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "refrigerator": {
+      "support": 28,
+      "n_predicted": 0,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "shelf": {
+      "support": 62,
+      "n_predicted": 2,
+      "recall": 0.016129032258064516,
+      "recall_ci": [
+       0.0,
+       0.05084745762711865
+      ],
+      "precision": 0.5,
+      "precision_ci": [
+       0.0,
+       1.0
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "stove": {
+      "support": 35,
+      "n_predicted": 0,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "bed": {
+      "support": 58,
+      "n_predicted": 71,
+      "recall": 0.7413793103448276,
+      "recall_ci": [
+       0.625,
+       0.8524590163934426
+      ],
+      "precision": 0.6056338028169014,
+      "precision_ci": [
+       0.4782608695652174,
+       0.7375
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "sink": {
+      "support": 107,
+      "n_predicted": 0,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "washer": {
+      "support": 38,
+      "n_predicted": 0,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "toilet": {
+      "support": 38,
+      "n_predicted": 0,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "bathtub": {
+      "support": 33,
+      "n_predicted": 0,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "oven": {
+      "support": 57,
+      "n_predicted": 0,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "dishwasher": {
+      "support": 8,
+      "n_predicted": 0,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "boot_reps_with_support": 9998
+     },
+     "fireplace": {
+      "support": 19,
+      "n_predicted": 1,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": 0.0,
+      "precision_ci": [
+       0.0,
+       0.0
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "stool": {
+      "support": 64,
+      "n_predicted": 0,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "chair": {
+      "support": 276,
+      "n_predicted": 194,
+      "recall": 0.18115942028985507,
+      "recall_ci": [
+       0.10276679841897234,
+       0.26693227091633465
+      ],
+      "precision": 0.25773195876288657,
+      "precision_ci": [
+       0.1566265060240964,
+       0.3532115797160984
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "table": {
+      "support": 207,
+      "n_predicted": 0,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "tv_monitor": {
+      "support": 92,
+      "n_predicted": 0,
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ],
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "boot_reps_with_support": 10000
+     },
+     "sofa": {
+      "support": 129,
+      "n_predicted": 46,
+      "recall": 0.17829457364341086,
+      "recall_ci": [
+       0.1125807119205298,
+       0.24812167279512648
+      ],
+      "precision": 0.5,
+      "precision_ci": [
+       0.3469387755102041,
+       0.6444444444444445
+      ],
+      "boot_reps_with_support": 10000
+     }
+    },
+    "room_level": {
+     "bedroom (bed)": {
+      "n_scenes": 183,
+      "n_true": 54,
+      "n_predicted": 63,
+      "n_true_positive": 41,
+      "prevalence": 0.29508196721311475,
+      "precision": 0.6507936507936508,
+      "precision_ci": [
+       0.53125,
+       0.7678571428571429
+      ],
+      "recall": 0.7592592592592593,
+      "recall_ci": [
+       0.64,
+       0.8709677419354839
+      ]
+     },
+     "bathroom (toilet or bathtub)": {
+      "n_scenes": 183,
+      "n_true": 43,
+      "n_predicted": 0,
+      "n_true_positive": 0,
+      "prevalence": 0.23497267759562843,
+      "precision": null,
+      "precision_ci": [
+       null,
+       null
+      ],
+      "recall": 0.0,
+      "recall_ci": [
+       0.0,
+       0.0
+      ]
+     }
+    }
+   }
+  }
+ },
+ "distortion": {
+  "q0.05": {
+   "top_height_mae_cm": 4.200562876728598,
+   "footprint_area_rel_err": 0.11119523730713593,
+   "boxes_with_zero_footprint": 41
+  },
+  "q0.10": {
+   "top_height_mae_cm": 7.737389372032601,
+   "footprint_area_rel_err": 0.20719102989632027,
+   "boxes_with_zero_footprint": 91
+  },
+  "q0.25": {
+   "top_height_mae_cm": 17.905456598923365,
+   "footprint_area_rel_err": 0.4238126106342818,
+   "boxes_with_zero_footprint": 144
+  },
+  "q0.50": {
+   "top_height_mae_cm": 36.24455694494412,
+   "footprint_area_rel_err": 0.72250483394454,
+   "boxes_with_zero_footprint": 1151
+  },
+  "q0.75": {
+   "top_height_mae_cm": 44.9321496290766,
+   "footprint_area_rel_err": 0.9278627162998113,
+   "boxes_with_zero_footprint": 1782
+  },
+  "q1.00": {
+   "top_height_mae_cm": 78.01420598102915,
+   "footprint_area_rel_err": 0.9614180548521811,
+   "boxes_with_zero_footprint": 1905
+  }
+ },
+ "checks": {
+  "q0.05|RF": 0.0,
+  "q0.10|RF": 0.0,
+  "q0.10|GBT": 0.0,
+  "q0.25|RF": 0.0,
+  "q0.25|GBT": 0.0,
+  "q0.50|RF": 0.0,
+  "q0.50|GBT": 0.0
+ },
+ "provenance": {
+  "argv": [
+   "results/sweep_rooms_shallow.json"
+  ],
+  "started_utc": "2026-11-10T05:40:12+00:00",
+  "finished_utc": "2026-11-10T05:59:14+00:00",
+  "code_sha256": {
+   "rooms/sweep.py": "d309652622283f709279f33f4e7710c35b9f4d5239716f562e5ef965bfb94b22",
+   "rooms/analysis.py": "cb85aeae2f5dea16476b40e0d2630a87fa99a9d64b83ee04671f82214b5a5cf6"
+  },
+  "software": {
+   "python": "3.14.4",
+   "numpy": "2.5.4",
+   "scipy": "1.18.1",
+   "scikit-learn": "1.9.1"
+  }
+ }
+}

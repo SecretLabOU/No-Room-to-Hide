@@ -1,0 +1,458 @@
+{
+ "note": "post hoc",
+ "oblivious": {
+  "raw": {
+   "accuracy": 0.7577854671280276,
+   "accuracy_ci": [
+    0.7359676461719569,
+    0.7793242293617227
+   ],
+   "macro_f1": 0.700327346235337,
+   "macro_f1_ci": [
+    0.676661774499561,
+    0.721460908994684
+   ],
+   "room_level": {
+    "bedroom (bed)": {
+     "n_scenes": 183,
+     "n_true": 54,
+     "n_predicted": 50,
+     "n_true_positive": 50,
+     "prevalence": 0.29508196721311475,
+     "precision": 1.0,
+     "precision_ci": [
+      1.0,
+      1.0
+     ],
+     "recall": 0.9259259259259259,
+     "recall_ci": [
+      0.8461538461538461,
+      0.9830508474576272
+     ]
+    },
+    "bathroom (toilet or bathtub)": {
+     "n_scenes": 183,
+     "n_true": 43,
+     "n_predicted": 47,
+     "n_true_positive": 40,
+     "prevalence": 0.23497267759562843,
+     "precision": 0.851063829787234,
+     "precision_ci": [
+      0.7419215795328142,
+      0.9433962264150944
+     ],
+     "recall": 0.9302325581395349,
+     "recall_ci": [
+      0.8461538461538461,
+      1.0
+     ]
+    }
+   }
+  },
+  "q0.10": {
+   "accuracy": 0.6510133465150766,
+   "accuracy_ci": [
+    0.6272099998462124,
+    0.6747221123018209
+   ],
+   "macro_f1": 0.5542224811371816,
+   "macro_f1_ci": [
+    0.5297268654469242,
+    0.5759845536960798
+   ],
+   "room_level": {
+    "bedroom (bed)": {
+     "n_scenes": 183,
+     "n_true": 54,
+     "n_predicted": 57,
+     "n_true_positive": 52,
+     "prevalence": 0.29508196721311475,
+     "precision": 0.9122807017543859,
+     "precision_ci": [
+      0.8305084745762712,
+      0.9811320754716981
+     ],
+     "recall": 0.9629629629629629,
+     "recall_ci": [
+      0.9047619047619048,
+      1.0
+     ]
+    },
+    "bathroom (toilet or bathtub)": {
+     "n_scenes": 183,
+     "n_true": 43,
+     "n_predicted": 47,
+     "n_true_positive": 23,
+     "prevalence": 0.23497267759562843,
+     "precision": 0.48936170212765956,
+     "precision_ci": [
+      0.3469387755102041,
+      0.6341463414634146
+     ],
+     "recall": 0.5348837209302325,
+     "recall_ci": [
+      0.3829787234042553,
+      0.6829268292682927
+     ]
+    }
+   }
+  },
+  "q0.25": {
+   "accuracy": 0.4181908057340583,
+   "accuracy_ci": [
+    0.3964754271202446,
+    0.439907551015067
+   ],
+   "macro_f1": 0.321038627498068,
+   "macro_f1_ci": [
+    0.29722485282628097,
+    0.34295043673406184
+   ],
+   "room_level": {
+    "bedroom (bed)": {
+     "n_scenes": 183,
+     "n_true": 54,
+     "n_predicted": 54,
+     "n_true_positive": 48,
+     "prevalence": 0.29508196721311475,
+     "precision": 0.8888888888888888,
+     "precision_ci": [
+      0.7966023226616447,
+      0.9636363636363636
+     ],
+     "recall": 0.8888888888888888,
+     "recall_ci": [
+      0.7966101694915254,
+      0.9636363636363636
+     ]
+    },
+    "bathroom (toilet or bathtub)": {
+     "n_scenes": 183,
+     "n_true": 43,
+     "n_predicted": 17,
+     "n_true_positive": 9,
+     "prevalence": 0.23497267759562843,
+     "precision": 0.5294117647058824,
+     "precision_ci": [
+      0.2777777777777778,
+      0.7692307692307693
+     ],
+     "recall": 0.20930232558139536,
+     "recall_ci": [
+      0.09302325581395349,
+      0.3334745762711844
+     ]
+    }
+   }
+  },
+  "q0.50": {
+   "accuracy": 0.22095897182402371,
+   "accuracy_ci": [
+    0.2020675998624881,
+    0.2400872319915678
+   ],
+   "macro_f1": 0.16392347530411547,
+   "macro_f1_ci": [
+    0.1468963160646879,
+    0.1812375732564582
+   ],
+   "room_level": {
+    "bedroom (bed)": {
+     "n_scenes": 183,
+     "n_true": 54,
+     "n_predicted": 64,
+     "n_true_positive": 41,
+     "prevalence": 0.29508196721311475,
+     "precision": 0.640625,
+     "precision_ci": [
+      0.5217238211879975,
+      0.7575757575757576
+     ],
+     "recall": 0.7592592592592593,
+     "recall_ci": [
+      0.64,
+      0.8709677419354839
+     ]
+    },
+    "bathroom (toilet or bathtub)": {
+     "n_scenes": 183,
+     "n_true": 43,
+     "n_predicted": 3,
+     "n_true_positive": 1,
+     "prevalence": 0.23497267759562843,
+     "precision": 0.3333333333333333,
+     "precision_ci": [
+      0.0,
+      1.0
+     ],
+     "recall": 0.023255813953488372,
+     "recall_ci": [
+      0.0,
+      0.07692307692307693
+     ]
+    }
+   }
+  },
+  "q0.25+jitter": {
+   "accuracy": 0.444389520514088,
+   "accuracy_ci": [
+    0.4217409544868973,
+    0.4667003027245207
+   ],
+   "macro_f1": 0.35461760029575773,
+   "macro_f1_ci": [
+    0.3293535053862356,
+    0.37662362230671975
+   ],
+   "room_level": {
+    "bedroom (bed)": {
+     "n_scenes": 183,
+     "n_true": 54,
+     "n_predicted": 59,
+     "n_true_positive": 49,
+     "prevalence": 0.29508196721311475,
+     "precision": 0.8305084745762712,
+     "precision_ci": [
+      0.7288135593220338,
+      0.9215686274509803
+     ],
+     "recall": 0.9074074074074074,
+     "recall_ci": [
+      0.8222222222222222,
+      0.9796020408163264
+     ]
+    },
+    "bathroom (toilet or bathtub)": {
+     "n_scenes": 183,
+     "n_true": 43,
+     "n_predicted": 31,
+     "n_true_positive": 9,
+     "prevalence": 0.23497267759562843,
+     "precision": 0.2903225806451613,
+     "precision_ci": [
+      0.13333333333333333,
+      0.4642857142857143
+     ],
+     "recall": 0.20930232558139536,
+     "recall_ci": [
+      0.09375,
+      0.3404255319148936
+     ]
+    }
+   }
+  },
+  "dither0.25_suppl": {
+   "accuracy": 0.42758279782501235,
+   "accuracy_ci": [
+    0.4050759781413044,
+    0.4496162260987876
+   ],
+   "macro_f1": 0.31162952627500884,
+   "macro_f1_ci": [
+    0.2875545018477112,
+    0.33306473349182675
+   ],
+   "room_level": {
+    "bedroom (bed)": {
+     "n_scenes": 183,
+     "n_true": 54,
+     "n_predicted": 66,
+     "n_true_positive": 48,
+     "prevalence": 0.29508196721311475,
+     "precision": 0.7272727272727273,
+     "precision_ci": [
+      0.6142857142857143,
+      0.8307692307692308
+     ],
+     "recall": 0.8888888888888888,
+     "recall_ci": [
+      0.8,
+      0.9642857142857143
+     ]
+    },
+    "bathroom (toilet or bathtub)": {
+     "n_scenes": 183,
+     "n_true": 43,
+     "n_predicted": 22,
+     "n_true_positive": 7,
+     "prevalence": 0.23497267759562843,
+     "precision": 0.3181818181818182,
+     "precision_ci": [
+      0.125,
+      0.5238095238095238
+     ],
+     "recall": 0.16279069767441862,
+     "recall_ci": [
+      0.058823529411764705,
+      0.28003124999999957
+     ]
+    }
+   }
+  }
+ },
+ "retrained_extra": {
+  "q0.05": {
+   "accuracy": 0.7256549678695008,
+   "accuracy_ci": [
+    0.7055128102542612,
+    0.7452086663833883
+   ],
+   "macro_f1": 0.6753951824883103,
+   "macro_f1_ci": [
+    0.6518207395983621,
+    0.6954191652741945
+   ]
+  }
+ },
+ "meta_labels": {
+  "mapping": {
+   "cabinet": "STORAGE",
+   "refrigerator": "OTHER",
+   "shelf": "STORAGE",
+   "stove": "OTHER",
+   "bed": "BED",
+   "sink": "OTHER",
+   "washer": "OTHER",
+   "toilet": "OTHER",
+   "bathtub": "OTHER",
+   "oven": "OTHER",
+   "dishwasher": "OTHER",
+   "fireplace": "OTHER",
+   "stool": "OTHER",
+   "chair": "OTHER",
+   "table": "TABLE",
+   "tv_monitor": "SCREEN",
+   "sofa": "COUCH"
+  },
+  "majority_class": "STORAGE",
+  "majority_accuracy": 0.4122590212555611,
+  "raw": {
+   "accuracy": 0.8131487889273357,
+   "accuracy_ci": [
+    0.79313824419778,
+    0.8326346631124184
+   ],
+   "macro_f1": 0.8204293659540425,
+   "macro_f1_ci": [
+    0.7986842099022815,
+    0.8407384408149994
+   ],
+   "bed_scenes": {
+    "true": 54,
+    "flagged": 50,
+    "correct": 50
+   }
+  },
+  "q0.25": {
+   "accuracy": 0.7716262975778547,
+   "accuracy_ci": [
+    0.7517757928463755,
+    0.7913707344558869
+   ],
+   "macro_f1": 0.7706318996553292,
+   "macro_f1_ci": [
+    0.747489319861135,
+    0.7922789149426119
+   ],
+   "bed_scenes": {
+    "true": 54,
+    "flagged": 52,
+    "correct": 49
+   }
+  }
+ },
+ "dither_averaging": {
+  "step_m": 0.25,
+  "persistent_dither_note": "equals the pilot's dither0.25_suppl row",
+  "1": {
+   "accuracy": 0.5442412259021255,
+   "accuracy_ci": [
+    0.5207661618913243,
+    0.5671223510003339
+   ],
+   "macro_f1": 0.45471626868204307,
+   "macro_f1_ci": [
+    0.4282286219082459,
+    0.4774152159388357
+   ]
+  },
+  "2": {
+   "accuracy": 0.6238260009886307,
+   "accuracy_ci": [
+    0.6023165515406441,
+    0.6443283590591382
+   ],
+   "macro_f1": 0.5403229738228371,
+   "macro_f1_ci": [
+    0.5116486192223226,
+    0.564693163046411
+   ]
+  },
+  "5": {
+   "accuracy": 0.6836381611468116,
+   "accuracy_ci": [
+    0.6658363705702178,
+    0.7013124450673445
+   ],
+   "macro_f1": 0.6044488226824236,
+   "macro_f1_ci": [
+    0.5802872036434241,
+    0.625144184965932
+   ]
+  },
+  "10": {
+   "accuracy": 0.7162629757785467,
+   "accuracy_ci": [
+    0.696601910961367,
+    0.7348264360018092
+   ],
+   "macro_f1": 0.6516543122603959,
+   "macro_f1_ci": [
+    0.6248362353297997,
+    0.6742720295196366
+   ]
+  },
+  "25": {
+   "accuracy": 0.7394957983193278,
+   "accuracy_ci": [
+    0.7180142974823346,
+    0.7599800460685332
+   ],
+   "macro_f1": 0.6732370994273686,
+   "macro_f1_ci": [
+    0.6477376533295008,
+    0.6956424341774045
+   ]
+  }
+ },
+ "top_height_error_cm": {
+  "q0.05": {
+   "all_mean": 4.200562876728597,
+   "all_median": 4.209362777779657,
+   "table_mean": 4.076118227910126,
+   "table_median_true_top_m": 0.7336713077425995,
+   "table_median_released_top_m": 0.7000000000000001
+  },
+  "q0.10": {
+   "all_mean": 7.7373893720326015,
+   "all_median": 7.4311413450146695,
+   "table_mean": 7.09544189940771,
+   "table_median_true_top_m": 0.7336713077425995,
+   "table_median_released_top_m": 0.7000000000000001
+  },
+  "q0.25": {
+   "all_mean": 17.905456598923365,
+   "all_median": 17.29886023009207,
+   "table_mean": 15.259693107137183,
+   "table_median_true_top_m": 0.7336713077425995,
+   "table_median_released_top_m": 0.5
+  },
+  "q0.50": {
+   "all_mean": 36.24455694494412,
+   "all_median": 37.03978689438922,
+   "table_mean": 29.993992624045394,
+   "table_median_true_top_m": 0.7336713077425995,
+   "table_median_released_top_m": 0.5
+  }
+ }
+}
