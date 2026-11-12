@@ -1,0 +1,13 @@
+.generated-by-export_public_code
+venv/
+__pycache__/
+private/
+data/*
+motion/data/
+!data/.gitkeep
+neural/data/
+neural/private/
+paper/generated/*
+!paper/generated/.gitkeep
+paper/figures/*
+!paper/figures/.gitkeep
